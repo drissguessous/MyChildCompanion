@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Oustadati</title>
+    <meta name="description" content="Oustadati — accompagnement scolaire bienveillant (programme Massar), du CP au bac. Français, arabe, amazigh." />
+    <link rel="manifest" href="./manifest.json" />
+    <link rel="apple-touch-icon" href="./apple-touch-icon.png" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="apple-mobile-web-app-title" content="Oustadati" />
+    <style id="expo-reset">
+      html, body { height: 100%; background: #FFF8EE; }
+      body { overflow: hidden; }
+      #root { display: flex; height: 100%; flex: 1; }
+    </style>
+  <meta name="theme-color" content="#5B4BDB">
+<link rel="icon" href="/MyChildCompanion/favicon.ico"/></head>
+  <body>
+    <noscript>Oustadati nécessite JavaScript.</noscript>
+    <div id="root"></div>
+    <script>if ('serviceWorker' in navigator) addEventListener('load', () => navigator.serviceWorker.register('./sw.js').then(() => navigator.serviceWorker.ready).then((r) => r.active.postMessage([location.href.split(/[?#]/)[0], ...performance.getEntriesByType('resource').map((x) => x.name)])).catch(() => {}));</script>
+  <script src="/MyChildCompanion/_expo/static/js/web/index-e4ce083c1d2223aa6d2ab034537ba268.js" defer></script>
+</body>
+</html>
