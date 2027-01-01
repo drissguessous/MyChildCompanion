@@ -20,6 +20,7 @@ export function isolateCalc(raw: string, rtl = false): string {
     while (/^[(\[]/.test(s) && n('(') + n('[') > n(')') + n(']')) { head += s[0]; s = s.slice(1); }
     const end = s.match(/[\s]+$/)?.[0] ?? '';
     if (end) { s = s.slice(0, -end.length); tail = end + tail; }
+    if (s.length <= 24) s = s.replace(/ /g, '\u00a0'); // un calcul court ne se coupe pas en fin de ligne
     return OPERATOR.test(s) ? `${head}${LRI}${s}${PDI}${tail}` : run;
   });
 }
