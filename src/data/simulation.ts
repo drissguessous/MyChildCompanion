@@ -80,19 +80,19 @@ export function buildDemoState(parent: AppState['parent']): AppState {
   const now = new Date().toISOString();
   const children: Child[] = [
     {
-      id: 'demo-yasmine', name: 'Yasmine', gender: 'f', levelId: '4AP', scienceLang: 'fr', chronoEnabled: false, createdAt: now,
+      id: 'demo-yasmine', name: 'Yasmine', gender: 'f', levelId: '4AP', scienceLang: 'fr', pioneer: false, chronoEnabled: false, createdAt: now,
       reminder: { enabled: true, hour: 18, minute: 0 },
       avatar: { kind: 'illus', id: 'k5', bg: '#FDE68A' },
       teacher: { name: 'Oustadati Nadia', gender: 'f', avatar: { kind: 'illus', id: 't1', bg: '#DDD6FE' } },
     },
     {
-      id: 'demo-adam', name: 'Adam', gender: 'm', levelId: '2AC', scienceLang: 'fr', chronoEnabled: true, createdAt: now,
+      id: 'demo-adam', name: 'Adam', gender: 'm', levelId: '2AC', scienceLang: 'fr', pioneer: false, chronoEnabled: true, createdAt: now,
       reminder: { enabled: true, hour: 18, minute: 0 },
       avatar: { kind: 'illus', id: 'k2', bg: '#BFDBFE' },
       teacher: { name: 'Ustad Karim', gender: 'm', avatar: { kind: 'illus', id: 't2', bg: '#BBF7D0' } },
     },
     {
-      id: 'demo-salma', name: 'Salma', gender: 'f', levelId: '2BAC', scienceLang: 'fr', chronoEnabled: true, createdAt: now,
+      id: 'demo-salma', name: 'Salma', gender: 'f', levelId: '2BAC', scienceLang: 'fr', pioneer: false, chronoEnabled: true, createdAt: now,
       reminder: { enabled: true, hour: 18, minute: 0 },
       avatar: { kind: 'illus', id: 'k7', bg: '#FBCFE8' },
       teacher: { name: 'Oustadati', gender: 'f', avatar: { kind: 'illus', id: 't3', bg: '#FED7AA' } },

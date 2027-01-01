@@ -19,6 +19,9 @@ import { AppProvider, useApp } from './src/store/AppContext';
 import { NavProvider, useNav, type Route } from './src/ui/nav';
 import { IllustratedAvatar } from './src/ui/Illustrated';
 import { C } from './src/ui/theme';
+import { hasPioneer } from './src/data/programme';
+import { Screen } from './src/ui/kit';
+import { SchoolChoice } from './src/ui/SchoolChoice';
 import { NeedContent } from './src/ui/NeedContent';
 import { levelPacks, getChapter } from './src/data';
 import { loadPacks, packOf } from './src/data/chapters';
@@ -27,12 +30,16 @@ import { optionsOf } from './src/lib/options';
 
 function Router() {
   const { route } = useNav();
-  const { child, state } = useApp();
+  const { child, state, saveChild } = useApp();
   const ofAttempt = (id?: string) => { const a = state.attempts.find((x) => x.id === id); return a ? packsForActivity(a.kind, a.refId) : []; };
   // un bilan ou un examen commencé peut porter sur d'autres cours que celui qui s'ouvre
   const ofDrafts = (mode: string) => Object.entries((child && state.drafts?.[child.id]) ?? {}).flatMap(([k, d]) => (mode === 'bilan' && k.startsWith('bilan:') ? packsForActivity('bilan', d.refId) : []));
   const needsChild = ['Home', 'Subject', 'Lesson', 'Quiz', 'Result', 'Exams', 'Search', 'Personalize', 'Breathing', 'Practice', 'Plan', 'Badges', 'Family'];
   if (needsChild.includes(route.name) && !child) return <Profiles />;
+  // Profil créé avant cette question : le type d'école se choisit d'abord
+  if (needsChild.includes(route.name) && child && child.pioneer === undefined && hasPioneer(child.levelId)) return (
+    <Screen title={child.name} back={false}><SchoolChoice onChange={(pioneer) => saveChild({ ...child, pioneer })} /></Screen>
+  );
   switch (route.name) {
     case 'Welcome': return <Welcome />;
     case 'ParentSetup': return <ParentSetup />;

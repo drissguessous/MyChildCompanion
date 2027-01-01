@@ -12,6 +12,7 @@ import { LanguagePicker } from '../ui/LanguagePicker';
 import { VoicePicker } from '../ui/VoicePicker';
 import { useNav } from '../ui/nav';
 import { ParentGate } from '../ui/ParentGate';
+import { SchoolChoice } from '../ui/SchoolChoice';
 import { C, EMOJI_AVATARS, TEACHER_EMOJIS } from '../ui/theme';
 
 const DEFAULT_TEACHER: Teacher = { name: 'Oustadati', gender: 'f', avatar: { kind: 'illus', id: 't1', bg: '#DDD6FE' } };
@@ -61,9 +62,18 @@ function ChildForm({ initial, onboarding }: { initial?: Child; onboarding?: bool
     } else nav.back();
   }
 
+  // Le type d'école se choisit avant tout le reste : il détermine le programme
+  if (c.pioneer === undefined) return (
+    <>
+      {onboarding && <LanguagePicker />}
+      <SchoolChoice onChange={(pioneer) => set({ pioneer })} />
+    </>
+  );
+
   return (
     <>
       {onboarding && <LanguagePicker />}
+      <SchoolChoice value={c.pioneer} onChange={(pioneer) => set({ pioneer })} />
       <Card>
         <H style={{ fontSize: 18 }}>👧 {t('L’enfant')}</H>
         <Field label={t('Prénom')} value={c.name} onChangeText={(name) => set({ name })} placeholder="Yasmine" maxLength={24} />
@@ -93,14 +103,8 @@ function ChildForm({ initial, onboarding }: { initial?: Child; onboarding?: bool
             </Row>
           </View>
         )}
-        {lvl && hasPioneer(lvl.id) && (
-          <Row style={{ justifyContent: 'space-between', marginBottom: 12 }}>
-            <View style={{ flex: 1 }}>
-              <P style={{ fontWeight: '700' }}>{t('École pionnière')}</P>
-              <Muted>{t('Les leçons suivent l’ordre de l’année dans les écoles pionnières.')}</Muted>
-            </View>
-            <Switch value={!!c.pioneer} onValueChange={(v) => set({ pioneer: v })} trackColor={{ true: C.primary }} />
-          </Row>
+        {lvl && c.pioneer && !hasPioneer(lvl.id) && (
+          <Muted style={{ marginBottom: 12 }}>{t('À ce niveau, l’application suit le programme national, commun aux deux types d’école.')}</Muted>
         )}
         <Row style={{ justifyContent: 'space-between', marginTop: 4 }}>
           <View style={{ flex: 1 }}>
