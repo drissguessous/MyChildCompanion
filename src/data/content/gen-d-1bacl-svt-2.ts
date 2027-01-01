@@ -91,7 +91,7 @@ export const GEN_D_1BACL_SVT_2: Chapter[] = [
     ],
     lesson: [
       { type: "h", text: "Pour commencer : fille ou garçon ?" },
-      { type: "p", text: "À Berkane, la famille de Ourida attend un bébé. La grand-mère observe la forme du ventre, la voisine consulte ses souvenirs… mais la réponse se trouve déjà dans le noyau de chaque cellule du bébé, rangée dans de petits bâtonnets : les chromosomes. Comment les observe-t-on, et que nous apprennent-ils ?" },
+      { type: "p", text: "À Berkane, la famille d’Ourida attend un bébé. La grand-mère observe la forme du ventre, la voisine consulte ses souvenirs… mais la réponse se trouve déjà dans le noyau de chaque cellule du bébé, rangée dans de petits bâtonnets : les chromosomes. Comment les observe-t-on, et que nous apprennent-ils ?" },
       { type: "h", text: "1. Du noyau au gène" },
       { type: "p", text: "Le noyau contient de longs filaments d’ADN associés à des protéines : c’est la chromatine. Quand la cellule se divise, chaque filament se pelotonne et s’épaissit ; il devient visible au microscope sous la forme d’un chromosome." },
       { type: "rule", text: "Un chromosome est une molécule d’ADN très longue, enroulée autour de protéines. Un gène est un fragment d’ADN qui occupe un emplacement précis, appelé locus, et qui intervient dans la réalisation d’un caractère héréditaire. Chaque chromosome porte de nombreux gènes." },

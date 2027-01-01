@@ -468,7 +468,7 @@ export const GEN_O_5AP_MATH_1: Chapter[] = [
     lesson: [
       { type: 'h', text: 'La moyenne' },
       { type: 'rule', text: 'Moyenne = somme des valeurs ÷ nombre de valeurs.' },
-      { type: 'example', text: 'Notes de Amine : 7, 8 et 9 (sur 10). Moyenne = (7 + 8 + 9) ÷ 3 = 24 ÷ 3 = 8.' },
+      { type: 'example', text: 'Notes d’Amine : 7, 8 et 9 (sur 10). Moyenne = (7 + 8 + 9) ÷ 3 = 24 ÷ 3 = 8.' },
       { type: 'p', text: 'On peut aussi lire un graphique en ligne (courbe) pour suivre une évolution, par exemple la température jour après jour.' },
       { type: 'list', items: ['Repère la plus grande et la plus petite valeur.', 'Calcule des écarts par soustraction.', 'Calcule la moyenne pour résumer les données.'] },
       { type: 'tip', text: 'La moyenne est toujours comprise entre la plus petite et la plus grande valeur : bon moyen de vérifier ton calcul !' },

@@ -293,7 +293,7 @@ export const GEN_D_2AP_MATH_1: Chapter[] = [
         '4. J’écris le nombre avec l’unité : 12 cm.',
       ] },
       { type: 'h', text: 'Exemples résolus' },
-      { type: 'example', text: 'Le crayon de Ourida commence au 0 et finit au 14. Il mesure 14 cm.' },
+      { type: 'example', text: 'Le crayon d’Ourida commence au 0 et finit au 14. Il mesure 14 cm.' },
       { type: 'example', text: 'Combien de cm dans 3 dm ? 1 dm, c’est 10 cm. 10 + 10 + 10 = 30. Donc 3 dm = 30 cm.' },
       { type: 'example', text: 'Un ruban mesure 1 m. On coupe 40 cm. Combien reste-t-il ? 1 m = 100 cm. 100 − 40 = 60. Il reste 60 cm.' },
       { type: 'h', text: 'Attention aux pièges' },

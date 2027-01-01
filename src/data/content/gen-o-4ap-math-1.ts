@@ -465,7 +465,7 @@ export const GEN_O_4AP_MATH_1: Chapter[] = [
       { type: 'h', text: 'Le plan et son échelle' },
       { type: 'p', text: 'Un plan représente un lieu en plus petit (une maison, un quartier, une ville). L’échelle indique à quelle distance réelle correspond 1 cm sur le plan.' },
       { type: 'rule', text: 'Si 1 cm sur le plan représente 100 m en réalité, alors une distance de 4 cm sur le plan représente 4 × 100 = 400 m. Distances sur le plan et distances réelles sont proportionnelles.' },
-      { type: 'example', text: 'Sur le plan du quartier, 1 cm représente 50 m. L’école est à 6 cm de la maison de Aya sur le plan : en réalité, 6 × 50 = 300 m.' },
+      { type: 'example', text: 'Sur le plan du quartier, 1 cm représente 50 m. L’école est à 6 cm de la maison d’Aya sur le plan : en réalité, 6 × 50 = 300 m.' },
       { type: 'list', items: ['Je mesure la distance sur le plan avec la règle.', 'Je multiplie par la valeur de 1 cm.', 'Je n’oublie pas l’unité réelle (m ou km).'] },
       { type: 'tip', text: 'Trace un petit tableau « plan → réalité » : 1 cm → 50 m, 2 cm → 100 m… tu verras vite les correspondances.' },
     ],

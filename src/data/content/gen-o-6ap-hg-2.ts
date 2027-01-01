@@ -48,7 +48,7 @@ export const GEN_O_6AP_HG_2: Chapter[] = [
       { type: 'p', text: 'La Convention internationale des droits de l’enfant reconnaît à l’enfant le droit d’exprimer librement son opinion sur les questions qui le concernent, et que cette opinion soit prise en compte selon son âge et sa maturité.' },
       { type: 'list', items: ['En famille : donner son avis sur une sortie, l’organisation de la maison.', 'À l’école : élire des délégués de classe, participer au conseil ou aux clubs.', 'Dans la société : le Parlement de l’enfant au Maroc permet à des enfants de débattre de leurs droits.'] },
       { type: 'rule', text: 'À retenir : participer, c’est exprimer son avis avec respect, écouter celui des autres et accepter la décision prise ensemble, souvent par vote.' },
-      { type: 'example', text: 'Dans la classe de Omar à Agadir, les élèves votent pour choisir le thème de la fête de fin d’année. Le choix qui a le plus de voix est adopté.' },
+      { type: 'example', text: 'Dans la classe d’Omar à Agadir, les élèves votent pour choisir le thème de la fête de fin d’année. Le choix qui a le plus de voix est adopté.' },
       { type: 'tip', text: 'Ton avis compte ! Prépare tes idées, explique-les calmement et écoute aussi tes camarades : c’est comme ça qu’on construit de bonnes décisions.' },
     ],
     exercises: [

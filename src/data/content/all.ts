@@ -868,6 +868,7 @@ import { GEN_X_6AP_PROVINCIAL } from './gen-x-6ap-provincial';
 import { GEN_X_BAC_CONTROLES } from './gen-x-bac-controles';
 import { GEN_X_ECO_EXAMENS } from './gen-x-eco-examens';
 import { GEN_X_LETTRES_EXAMENS } from './gen-x-lettres-examens';
+import { GEN_X_ORIGINEL_EXAMENS } from './gen-x-originel-examens';
 import { GEN_X_SM_EXAMENS } from './gen-x-sm-examens';
 import { GEN_X_TC_CONTROLES } from './gen-x-tc-controles';
 import { GEN_X_TECHNO_EXAMENS } from './gen-x-techno-examens';
@@ -881,4 +882,4 @@ for (const lot of [PRIMAIRE_CHAPTERS, COLLEGE_CHAPTERS, LYCEE_CHAPTERS, EXTRA_CH
   for (const c of lot) if (!REMOVED.has(c.id)) BY_ID.set(c.id, c);
 
 export const ALL_CHAPTERS: Chapter[] = [...BY_ID.values()];
-export const ALL_EXAMS: Exam[] = [...BASE_EXAMS, ...GEN_X_1AC_CONTROLES, ...GEN_X_1BAC_REGIONAL, ...GEN_X_2AC_CONTROLES, ...GEN_X_2BAC_NATIONAL, ...GEN_X_3AC_LOCAL, ...GEN_X_3AC_REGIONAL, ...GEN_X_3AP2AP1AP_CONTROLES, ...GEN_X_5AP4AP_CONTROLES, ...GEN_X_6AP_PROVINCIAL, ...GEN_X_BAC_CONTROLES, ...GEN_X_ECO_EXAMENS, ...GEN_X_LETTRES_EXAMENS, ...GEN_X_SM_EXAMENS, ...GEN_X_TC_CONTROLES, ...GEN_X_TECHNO_EXAMENS];
+export const ALL_EXAMS: Exam[] = [...BASE_EXAMS, ...GEN_X_1AC_CONTROLES, ...GEN_X_1BAC_REGIONAL, ...GEN_X_2AC_CONTROLES, ...GEN_X_2BAC_NATIONAL, ...GEN_X_3AC_LOCAL, ...GEN_X_3AC_REGIONAL, ...GEN_X_3AP2AP1AP_CONTROLES, ...GEN_X_5AP4AP_CONTROLES, ...GEN_X_6AP_PROVINCIAL, ...GEN_X_BAC_CONTROLES, ...GEN_X_ECO_EXAMENS, ...GEN_X_LETTRES_EXAMENS, ...GEN_X_ORIGINEL_EXAMENS, ...GEN_X_SM_EXAMENS, ...GEN_X_TC_CONTROLES, ...GEN_X_TECHNO_EXAMENS];

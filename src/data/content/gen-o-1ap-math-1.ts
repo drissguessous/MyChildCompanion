@@ -177,7 +177,7 @@ export const GEN_O_1AP_MATH_1: Chapter[] = [
     ],
     exercises: [
       { id: 'q1', type: 'qcm', prompt: 'Qu’est-ce qui est le plus long ?', choices: ['un crayon', 'un autobus', 'une gomme'], answer: 1, explanation: 'Un autobus est bien plus long qu’un crayon ou une gomme.' },
-      { id: 'q2', type: 'qcm', prompt: 'Le ruban de Sara mesure 5 trombones, celui de Ali 8 trombones. Quel ruban est le plus court ?', choices: ['celui d’Ali', 'ils sont égaux', 'celui de Sara'], answer: 2, explanation: '5 < 8 : le ruban de Sara est le plus court.' },
+      { id: 'q2', type: 'qcm', prompt: 'Le ruban de Sara mesure 5 trombones, celui d’Ali 8 trombones. Quel ruban est le plus court ?', choices: ['celui d’Ali', 'ils sont égaux', 'celui de Sara'], answer: 2, explanation: '5 < 8 : le ruban de Sara est le plus court.' },
       { id: 'q3', type: 'tf', prompt: 'Vrai ou faux : pour comparer deux crayons, on les place en partant du même point.', answer: true, explanation: 'Vrai : sinon la comparaison n’est pas juste.' },
       { id: 'q4', type: 'number', prompt: 'Un tapis mesure 3 pas, un autre 7 pas. De combien de pas le second est-il plus long ?', answer: 4, unit: 'pas', explanation: 'De 3 à 7, il y a 4 pas : 3 + 4 = 7.' },
       { id: 'q5', type: 'qcm', prompt: 'Qu’est-ce qui est le plus court ?', choices: ['une fourmi', 'une porte', 'un arbre'], answer: 0, explanation: 'La fourmi est toute petite.' },

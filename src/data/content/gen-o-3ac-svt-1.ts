@@ -157,7 +157,7 @@ export const GEN_O_3AC_SVT_1: Chapter[] = [
       { type: 'h', text: 'Facteurs de risque' },
       { type: 'p', text: 'Le tabac, la sédentarité, une alimentation trop grasse, trop salée ou trop sucrée, l’obésité, le diabète et le stress augmentent le risque de maladies cardiovasculaires.' },
       { type: 'rule', text: 'Pour protéger son cœur : bouger régulièrement, manger équilibré (moins de sel et de graisses, plus de fruits et légumes), ne pas fumer, dormir suffisamment et faire contrôler sa tension.' },
-      { type: 'example', text: 'Le grand-père de Ayoub marche 30 minutes chaque matin à Marrakech et a réduit le sel dans ses plats : sa tension s’est améliorée.' },
+      { type: 'example', text: 'Le grand-père d’Ayoub marche 30 minutes chaque matin à Marrakech et a réduit le sel dans ses plats : sa tension s’est améliorée.' },
       { type: 'tip', text: 'Monter les escaliers au lieu de l’ascenseur, c’est déjà un petit entraînement pour ton cœur.' },
     ],
     exercises: [

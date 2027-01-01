@@ -196,7 +196,7 @@ export const GEN_MATH_PRIMAIRE: Chapter[] = [
       { type: 'p', text: 'On mesure les petits objets en centimètres avec la règle. On mesure les grandes longueurs (une salle, une cour) en mètres.' },
       { type: 'h', text: 'Bien mesurer' },
       { type: 'list', items: ['Placer le 0 de la règle au bout de l’objet', 'Lire le nombre à l’autre bout', 'Écrire l’unité : 12 cm'] },
-      { type: 'example', text: 'Le crayon de Ayoub mesure 15 cm. La porte de la classe mesure environ 2 m.' },
+      { type: 'example', text: 'Le crayon d’Ayoub mesure 15 cm. La porte de la classe mesure environ 2 m.' },
       { type: 'tip', text: 'Ton pas mesure à peu près 50 cm : deux pas, c’est environ 1 mètre. Essaie dans la cour !' },
     ],
     exercises: [
