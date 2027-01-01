@@ -17,8 +17,6 @@ export const getExam = (id: string): Exam | undefined => EX.get(id);
 
 export const packOf = (x: { levelId: string; subjectId: string }) => `${x.levelId}.${x.subjectId}`;
 export const ALL_PACKS = Object.keys(INDEX.packs);
-export const packSize = (key: string) => INDEX.packs[key]?.[1] ?? 0;
-export const packVersion = (key: string) => INDEX.packs[key]?.[0];
 const loaded = new Set<string>();
 const pending = new Map<string, Promise<void>>();
 
@@ -28,7 +26,7 @@ function loadPack(key: string): Promise<void> {
   if (loaded.has(key) || !INDEX.packs[key]) return Promise.resolve();
   let p = pending.get(key);
   if (!p) {
-    p = readPack(key, INDEX.packs[key][0]).then((pack) => {
+    p = readPack(key).then((pack) => {
       // le paquet peut être plus récent que l'application : ce qu'elle ne connaît pas est ignoré
       for (const c of pack.chapters) { const x = CH.get(c.id); if (x) Object.assign(x, c); }
       for (const e of pack.exams) { const x = EX.get(e.id); if (x) Object.assign(x, e); }
@@ -38,8 +36,5 @@ function loadPack(key: string): Promise<void> {
   }
   return p;
 }
-
-/** À appeler quand un paquet est retiré de l'appareil. */
-export const forgetPack = (key: string) => { loaded.delete(key); };
 
 export const loadPacks = (keys: string[]) => Promise.all(keys.map(loadPack)).then(() => undefined);

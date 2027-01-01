@@ -1,5 +1,7 @@
 /** Interface en arabe (clé : phrase française source). */
 export const AR: Record<string, string> = {
+  'Ouvrez une première fois l’application avec Internet et laissez-la ouverte une minute : les cours du niveau de chaque élève restent ensuite disponibles sans connexion.': 'افتحوا التطبيق أول مرة مع الإنترنت واتركوه مفتوحا لمدة دقيقة: تبقى بعد ذلك دروس مستوى كل تلميذ متاحة دون اتصال.',
+  'Tous les cours et examens sont dans l’application. Internet n’est pas nécessaire.': 'جميع الدروس والامتحانات موجودة داخل التطبيق. لا حاجة إلى الإنترنت.',
   '* note provisoire : une réponse rédigée sera lue avec ton parent.': '* نقطة مؤقتة: سيقرأ أحد والديك جوابا مكتوبا.',
   '1re année bac (Sciences expérimentales)': 'الأولى باكالوريا (علوم تجريبية)',
   '1re année collège': 'الأولى إعدادي',

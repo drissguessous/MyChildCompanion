@@ -28,8 +28,7 @@ export type Route =
   | { name: 'Badges' }
   | { name: 'Family' }
   | { name: 'BulkAdd' }
-  | { name: 'Sessions' }
-  | { name: 'Offline' };
+  | { name: 'Sessions' };
 
 interface Nav {
   route: Route;

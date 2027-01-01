@@ -3,7 +3,7 @@ import { StatusBar } from 'expo-status-bar';
 import React, { useEffect } from 'react';
 import { syncReminders } from './src/lib/reminders';
 import { loadVoices, setVoicePrefs } from './src/lib/voice';
-import { ActivityIndicator, View } from 'react-native';
+import { ActivityIndicator, Platform, View } from 'react-native';
 import { SafeAreaProvider } from 'react-native-safe-area-context';
 import { ChildEditor, Personalize } from './src/screens/ChildEditor';
 import { Correction } from './src/screens/Correction';
@@ -22,7 +22,6 @@ import { hasPioneer } from './src/data/programme';
 import { Screen } from './src/ui/kit';
 import { SchoolChoice } from './src/ui/SchoolChoice';
 import { BulkAdd, Sessions } from './src/screens/Center';
-import { Offline } from './src/screens/Offline';
 import { NeedContent } from './src/ui/NeedContent';
 import { levelPacks, getChapter } from './src/data';
 import { loadPacks, packOf } from './src/data/chapters';
@@ -74,7 +73,6 @@ function Router() {
     case 'Family': return <Family />;
     case 'BulkAdd': return <BulkAdd />;
     case 'Sessions': return <Sessions />;
-    case 'Offline': return <Offline />;
   }
 }
 
@@ -90,12 +88,12 @@ function ReminderSync() {
   return null;
 }
 
-/** Récupère en arrière-plan les cours du niveau de l'élève pour qu'ils restent disponibles sans connexion. */
+/** Navigateur : récupère en arrière-plan les cours du niveau de l'élève pour qu'ils restent disponibles sans connexion. */
 function ContentPrefetch() {
   const { child } = useApp();
   const packs = child ? levelPacks(child.levelId, optionsOf(child)).join('|') : '';
   useEffect(() => {
-    if (!packs) return;
+    if (!packs || Platform.OS !== 'web') return;
     let on = true;
     const id = setTimeout(async () => { for (const k of packs.split('|')) { if (!on) return; await loadPacks([k]).catch(() => undefined); } }, 3000);
     return () => { on = false; clearTimeout(id); };

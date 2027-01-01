@@ -1,9 +1,8 @@
 import React, { useState } from 'react';
-import { Text, View } from 'react-native';
+import { Platform, Text, View } from 'react-native';
 import { needsAdult } from '../coach/coach';
 import { MOODS } from '../coach/messages';
 import { catalogStats } from '../data';
-import { canStore } from '../data/source';
 import { CenterBody } from './Center';
 import { getLevel, SUBJECTS } from '../data/curriculum';
 import type { SubjectId } from '../data/types';
@@ -212,9 +211,7 @@ function SettingsBody() {
       <Card><VoicePicker /></Card>
       <Card>
         <H style={{ fontSize: 17 }}>📚 {t('Cours sans connexion')}</H>
-        {canStore ? (
-          <Btn small kind="soft" icon="⬇️" label={t('Choisir les niveaux à garder')} onPress={() => nav.push({ name: 'Offline' })} />
-        ) : <Muted>{t('Dans le navigateur, les cours du niveau de chaque élève se gardent tout seuls après une première ouverture. Pour choisir les niveaux, installez l’application Android.')}</Muted>}
+        <Muted>{Platform.OS === 'web' ? t('Ouvrez une première fois l’application avec Internet et laissez-la ouverte une minute : les cours du niveau de chaque élève restent ensuite disponibles sans connexion.') : t('Tous les cours et examens sont dans l’application. Internet n’est pas nécessaire.')}</Muted>
       </Card>
       <Card>
         <H style={{ fontSize: 17 }}>{t('Utilisation')}</H>

@@ -2,7 +2,4 @@
 import { LOADERS } from './packs/loaders';
 import type { Pack } from './packs';
 
-export const canStore = false;
-export const readPack = async (key: string, _hash: string): Promise<Pack> => { const m = await LOADERS[key](); return (m.default ?? m) as Pack; };
-export const storedPacks = async (): Promise<Map<string, string>> => new Map();
-export const removePack = async (_key: string): Promise<void> => undefined;
+export const readPack = async (key: string): Promise<Pack> => { const m = await LOADERS[key](); return (m.default ?? m) as Pack; };
