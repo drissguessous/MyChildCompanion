@@ -201,7 +201,7 @@ export const GEN_D_1AC_MATH_3: Chapter[] = [
       { type: 'h', text: '1. La droite graduée' },
       { type: 'rule', text: 'Une droite graduée est une droite munie d’une origine O, d’un sens et d’une unité de longueur. À chaque point correspond un nombre relatif, son abscisse. On note A(−3) : « A a pour abscisse −3 ». L’abscisse de l’origine est 0.' },
       { type: 'p', text: 'Quand la droite est orientée vers la droite, les points à droite de O ont une abscisse positive et les points à gauche une abscisse négative. Plus un point est à droite, plus son abscisse est grande : on peut donc comparer des nombres en regardant leur place. Deux points d’abscisses opposées, comme 4 et −4, sont symétriques par rapport à O.' },
-      { type: 'rule', text: 'Distance entre deux points d’une droite graduée = plus grande abscisse − plus petite abscisse. Une distance est toujours positive ou nulle.' },
+      { type: 'rule', text: 'Distance entre deux points d’une droite graduée = plus grande abscisse − plus petite abscisse. Une distance n’est jamais négative.' },
       { type: 'h', text: '2. Le repère du plan' },
       { type: 'p', text: 'On trace deux droites graduées perpendiculaires de même origine O. La droite horizontale est l’axe des abscisses, la droite verticale est l’axe des ordonnées. Si l’unité est la même sur les deux axes, le repère est orthonormé.' },
       { type: 'rule', text: 'Dans un repère, chaque point est repéré par deux nombres, ses coordonnées : d’abord l’abscisse (lecture horizontale), ensuite l’ordonnée (lecture verticale). On note M(x ; y). L’origine est O(0 ; 0).' },
