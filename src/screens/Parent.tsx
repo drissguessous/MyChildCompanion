@@ -3,9 +3,12 @@ import { Text, View } from 'react-native';
 import { needsAdult } from '../coach/coach';
 import { MOODS } from '../coach/messages';
 import { catalogStats } from '../data';
+import { canStore } from '../data/source';
+import { CenterBody } from './Center';
 import { getLevel, SUBJECTS } from '../data/curriculum';
 import type { SubjectId } from '../data/types';
 import { formatGrade } from '../lib/grading';
+import { UsageChoice } from '../ui/UsageChoice';
 import { hashSecret, randomHex } from '../lib/security';
 import { useI18n } from '../i18n';
 import { planProgress } from '../lib/plan';
@@ -84,9 +87,10 @@ function ParentHomeBody() {
 
 export function ParentHome() {
   const { t } = useI18n();
+  const { state } = useApp();
   return (
     <Screen title={t('Espace parent')}>
-      <ParentGate><ParentHomeBody /></ParentGate>
+      <ParentGate>{state.center ? <CenterBody /> : <ParentHomeBody />}</ParentGate>
     </Screen>
   );
 }
@@ -207,6 +211,16 @@ function SettingsBody() {
       </Card>
       <Card><VoicePicker /></Card>
       <Card>
+        <H style={{ fontSize: 17 }}>📚 {t('Cours sans connexion')}</H>
+        {canStore ? (
+          <Btn small kind="soft" icon="⬇️" label={t('Choisir les niveaux à garder')} onPress={() => nav.push({ name: 'Offline' })} />
+        ) : <Muted>{t('Dans le navigateur, les cours du niveau de chaque élève se gardent tout seuls après une première ouverture. Pour choisir les niveaux, installez l’application Android.')}</Muted>}
+      </Card>
+      <Card>
+        <H style={{ fontSize: 17 }}>{t('Utilisation')}</H>
+        <UsageChoice />
+      </Card>
+      <Card>
         <H style={{ fontSize: 17 }}>{t('Mot de passe parent')}</H>
         <Field label={t('Nouveau mot de passe')} value={pwd} onChangeText={setPwd} secureTextEntry />
         {!!msg && <Muted style={{ marginBottom: 8 }}>{msg}</Muted>}
@@ -232,7 +246,7 @@ function SettingsBody() {
             <Row gap={10}>
               <Btn small kind="soft" label={t('Annuler')} onPress={() => setConfirm(null)} />
               <Btn small label={t('Confirmer')} onPress={async () => {
-                if (confirm === 'demo') { await loadDemo(); nav.reset({ name: 'Profiles' }); } else { await resetAll(); nav.reset({ name: 'Welcome' }); }
+                if (confirm === 'demo') { try { await loadDemo(!!state.center); } catch { setConfirm(null); return setMsg(t('La démo a besoin d’Internet la première fois. Vérifiez la connexion puis réessayez.')); } nav.reset({ name: 'Profiles' }); } else { await resetAll(); nav.reset({ name: 'Welcome' }); }
               }} />
             </Row>
           </View>

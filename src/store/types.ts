@@ -23,6 +23,8 @@ export interface Child {
   avatar: Avatar;
   teacher: Teacher;
   scienceLang: 'fr' | 'ar';
+  group?: string; // groupe ou classe, dans un centre
+  pin?: { salt: string; hash: string }; // code personnel facultatif, dans un centre
   pioneer?: boolean; // école pionnière (répartition annuelle propre)
   chronoEnabled: boolean;
   createdAt: string;
@@ -66,6 +68,14 @@ export interface Draft {
   savedAt: string;
 }
 
+/** Séance de travail d'un élève sur une tablette partagée. */
+export interface Session {
+  id: string;
+  childId: string;
+  start: string;
+  end: string; // mis à jour à chaque action de l'élève
+}
+
 export interface AppState {
   version: 1;
   parent?: ParentAuth;
@@ -77,6 +87,9 @@ export interface AppState {
   readLessons: Record<string, string[]>; // childId → chapterIds lus
   drafts?: Record<string, Record<string, Draft>>; // childId → « mode:refId » → travail en cours
   activeChildId?: string;
+  center?: { name: string }; // centre ou association : plusieurs élèves, sessions individuelles
+  sessions?: Session[];
+  sessionId?: string; // session ouverte
   demo: boolean;
   lang: Lang;
   plans: Record<string, Plan>; // childId → plan de mise à niveau

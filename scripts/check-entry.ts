@@ -10,3 +10,6 @@ export { plannedReminders } from '../src/lib/reminders-core';
 export { translate } from '../src/i18n/translate';
 export { hintFor, SKILL_HINTS } from '../src/lib/hints';
 export { wordsToNumber, matchChoice, matchTrueFalse } from '../src/lib/voice-core';
+export { changes, restore } from '../src/store/persist';
+export { EMPTY_STATE } from '../src/store/types';
+export { parseNames } from '../src/lib/sessions';

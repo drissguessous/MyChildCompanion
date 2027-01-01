@@ -9,7 +9,7 @@ import type { Question } from './types';
 import { gradeAll, toScale, type Answers } from '../lib/grading';
 import { bilanRef, packsForActivity, resolveActivity } from '../lib/activities';
 import { buildPlan, masteryFromBilan, type Plan } from '../lib/plan';
-import type { AppState, Attempt, Child, MoodEntry } from '../store/types';
+import type { AppState, Attempt, Child, MoodEntry, Session } from '../store/types';
 
 
 const DAY = 86_400_000;
@@ -76,7 +76,7 @@ export const demoPacks = () => [...new Set(Object.entries({ '4AP': 11, '2AC': 23
   ...[...demoSample(levelChapters(lvl)), ...EXAMS.filter((e) => e.levelId === lvl)].map(packOf), ...packsForActivity('bilan', bilanRef(lvl, seed * 7)),
 ]))];
 
-export function buildDemoState(parent: AppState['parent']): AppState {
+export function buildDemoState(parent: AppState['parent'], center = false): AppState {
   const now = new Date().toISOString();
   const children: Child[] = [
     {
@@ -104,6 +104,19 @@ export function buildDemoState(parent: AppState['parent']): AppState {
     'demo-salma': { skill: 0.83, seed: 37 },
   };
 
+  if (center) {
+    children.forEach((c) => { c.group = 'Samedi matin'; });
+    ['Aya Benali', 'Ilyas Tazi', 'Hiba Amrani', 'Omar Idrissi', 'Sara Alaoui', 'Rayan Fassi', 'Nour Berrada', 'Anas Chraibi', 'Malak Ziani', 'Youssef Naciri', 'Imane Lahlou', 'Mehdi Ouazzani'].forEach((name, i) => {
+      const id = `demo-eleve-${i + 1}`;
+      children.push({
+        ...children[i % 3], id, name, gender: i % 2 ? 'm' : 'f', group: i < 6 ? 'Samedi matin' : 'Mercredi après-midi', reminder: undefined,
+        avatar: { kind: 'illus', id: `k${(i % 8) + 1}`, bg: ['#FDE68A', '#BFDBFE', '#FBCFE8', '#BBF7D0'][i % 4] },
+      });
+      profiles[id] = { skill: 0.45 + ((i * 7) % 10) / 20, seed: [11, 23, 37][i % 3] };
+    });
+  }
+  const sessions: Session[] = [];
+
   const attempts: Attempt[] = [];
   const moods: MoodEntry[] = [];
   const stars: Record<string, number> = {};
@@ -117,7 +130,7 @@ export function buildDemoState(parent: AppState['parent']): AppState {
   for (const child of children) {
     const { skill, seed } = profiles[child.id];
     const rand = rng(seed);
-    const chapters = demoSample(levelChapters(child.levelId));
+    const chapters = demoSample(levelChapters(child.levelId)).slice(0, center ? 6 : undefined);
     const exams = EXAMS.filter((e) => e.levelId === child.levelId);
     readLessons[child.id] = chapters.map((c) => c.id);
     let day = 20;
@@ -144,6 +157,10 @@ export function buildDemoState(parent: AppState['parent']): AppState {
       plan.done = pastTasks.filter(() => rand() < 0.8).map((t) => t.id);
       plans[child.id] = plan;
     }
+    if (center) for (const d of new Set(attempts.filter((a) => a.childId === child.id).map((a) => a.date.slice(0, 10)))) {
+      const day0 = attempts.filter((a) => a.childId === child.id && a.date.slice(0, 10) === d).map((a) => Date.parse(a.date));
+      sessions.push({ id: `${child.id}-${d}`, childId: child.id, start: new Date(Math.min(...day0) - 15 * 60_000).toISOString(), end: new Date(Math.max(...day0) + 60_000).toISOString() });
+    }
     missionsDone[child.id] = [isoDay(1), isoDay(2), isoDay(4)];
     counters[child.id] = { breathing: child.id === 'demo-adam' ? 3 : 1 };
     familyDone[child.id] = child.id === 'demo-yasmine' ? [Math.floor(Date.now() / (7 * DAY)) - 1] : [];
@@ -158,5 +175,6 @@ export function buildDemoState(parent: AppState['parent']): AppState {
   return {
     version: 1, parent, children, attempts, moods, stars, activeDays, readLessons,
     activeChildId: undefined, demo: true, lang: 'fr', plans, counters, missionsDone, familyDone,
+    ...(center ? { center: { name: 'Association Nour (démo)' }, sessions } : {}),
   };
 }

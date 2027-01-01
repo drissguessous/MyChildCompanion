@@ -88,6 +88,10 @@ function metaLine(levelId: string, subjectId: keyof typeof SUBJECTS, child?: Chi
   return parts.join(' · ');
 }
 
+/** Tableau imprimable (suivi d'un centre). */
+export const tablePage = (title: string, meta: string, head: string[], rows: string[][]) =>
+  page(title, meta, `<table style="width:100%;border-collapse:collapse;font-size:10.5pt"><tr>${head.map((h) => `<th style="text-align:start;border-bottom:2px solid #5B4BDB;padding:5px">${esc(h)}</th>`).join('')}</tr>${rows.map((r) => `<tr>${r.map((c) => `<td style="border-bottom:1px solid #ddd;padding:5px">${esc(c)}</td>`).join('')}</tr>`).join('')}</table>`);
+
 export const html = {
   lesson: (c: Chapter, child?: Child) =>
     page(c.title, metaLine(c.levelId, c.subjectId, child),

@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from 'react';
-import { ActivityIndicator, View } from 'react-native';
+import { ActivityIndicator, Platform, View } from 'react-native';
 import { loadPacks, packsLoaded } from '../data/chapters';
 import { useI18n } from '../i18n';
 import { Btn, P, Screen } from './kit';
@@ -22,7 +22,7 @@ export function NeedContent({ packs, children }: { packs: string[]; children: Re
   if (failed) return (
     <Screen title="">
       <P style={{ marginBottom: 12 }}>{t('Ce contenu n’a pas pu être chargé. Vérifie la connexion Internet puis réessaie.')}</P>
-      <Btn icon="🔄" label={t('Réessayer')} onPress={() => setFailed(false)} />
+      <Btn icon="🔄" label={t('Réessayer')} onPress={() => (Platform.OS === 'web' ? window.location.reload() : setFailed(false))} />
     </Screen>
   );
   return <View style={{ flex: 1, alignItems: 'center', justifyContent: 'center', backgroundColor: C.bg }}><ActivityIndicator size="large" color={C.primary} /></View>;

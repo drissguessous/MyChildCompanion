@@ -1,5 +1,4 @@
 import { NotoSansTifinagh_400Regular, useFonts } from '@expo-google-fonts/noto-sans-tifinagh';
-import { Platform } from 'react-native';
 import { StatusBar } from 'expo-status-bar';
 import React, { useEffect } from 'react';
 import { syncReminders } from './src/lib/reminders';
@@ -22,6 +21,8 @@ import { C } from './src/ui/theme';
 import { hasPioneer } from './src/data/programme';
 import { Screen } from './src/ui/kit';
 import { SchoolChoice } from './src/ui/SchoolChoice';
+import { BulkAdd, Sessions } from './src/screens/Center';
+import { Offline } from './src/screens/Offline';
 import { NeedContent } from './src/ui/NeedContent';
 import { levelPacks, getChapter } from './src/data';
 import { loadPacks, packOf } from './src/data/chapters';
@@ -71,6 +72,9 @@ function Router() {
     case 'Plan': return <NeedContent packs={ofAttempt(route.fromAttempt)}><PlanScreen fromAttempt={route.fromAttempt} /></NeedContent>;
     case 'Badges': return <Badges />;
     case 'Family': return <Family />;
+    case 'BulkAdd': return <BulkAdd />;
+    case 'Sessions': return <Sessions />;
+    case 'Offline': return <Offline />;
   }
 }
 
@@ -86,12 +90,12 @@ function ReminderSync() {
   return null;
 }
 
-/** Sur le web, récupère en arrière-plan les cours du niveau de l'enfant pour qu'ils restent disponibles hors connexion. */
+/** Récupère en arrière-plan les cours du niveau de l'élève pour qu'ils restent disponibles sans connexion. */
 function ContentPrefetch() {
   const { child } = useApp();
   const packs = child ? levelPacks(child.levelId, optionsOf(child)).join('|') : '';
   useEffect(() => {
-    if (Platform.OS !== 'web' || !packs) return;
+    if (!packs) return;
     let on = true;
     const id = setTimeout(async () => { for (const k of packs.split('|')) { if (!on) return; await loadPacks([k]).catch(() => undefined); } }, 3000);
     return () => { on = false; clearTimeout(id); };
@@ -118,7 +122,7 @@ function Root() {
       </View>
     );
   }
-  const initial: Route = state.children.length > 0 ? { name: 'Profiles' } : !state.parent ? { name: 'Welcome' } : { name: 'ChildEditor', onboarding: true };
+  const initial: Route = state.children.length > 0 ? { name: 'Profiles' } : !state.parent ? { name: 'Welcome' } : state.center ? { name: 'ParentHome' } : { name: 'ChildEditor', onboarding: true };
   return (
     <NavProvider initial={initial}>
       <Router />
@@ -133,7 +137,7 @@ export default function App() {
         <StatusBar style="dark" />
         <ReminderSync />
         <VoiceSync />
-          <ContentPrefetch />
+        <ContentPrefetch />
         <Root />
       </AppProvider>
     </SafeAreaProvider>

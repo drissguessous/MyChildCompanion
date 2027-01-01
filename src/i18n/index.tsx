@@ -9,6 +9,7 @@ import type { Lang } from '../coach/messages';
 import { CYCLE_LABEL, SUBJECTS } from '../data/curriculum';
 import type { Cycle, Level, SubjectId } from '../data/types';
 import { useApp } from '../store/AppContext';
+import { centerText } from './center';
 import { translate } from './translate';
 
 export { translate };
@@ -35,13 +36,13 @@ export interface I18n {
   cycle: (c: Cycle) => string;
 }
 
-export function makeI18n(lang: Lang): I18n {
+export function makeI18n(lang: Lang, center = false): I18n {
   const rtl = lang === 'ar';
   const ts: TextStyle = {
     ...(rtl ? { writingDirection: 'rtl', textAlign: 'right' } : {}),
     ...(lang === 'zgh' ? { fontFamily: Platform.OS === 'web' ? `system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif, ${TIFINAGH_FONT}` : TIFINAGH_FONT } : {}),
   };
-  const t = (key: string, params?: Record<string, string | number>) => translate(lang, key, params);
+  const t = (key: string, params?: Record<string, string | number>) => (center ? centerText(lang, translate(lang, key, params)) : translate(lang, key, params));
   return {
     lang, rtl, t, ts,
     row: rtl ? 'row-reverse' : 'row',
@@ -53,5 +54,5 @@ export function makeI18n(lang: Lang): I18n {
 
 export function useI18n(): I18n {
   const { state } = useApp();
-  return useMemo(() => makeI18n(state.lang ?? 'fr'), [state.lang]);
+  return useMemo(() => makeI18n(state.lang ?? 'fr', !!state.center), [state.lang, state.center]);
 }

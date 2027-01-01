@@ -15,10 +15,16 @@ import type { AppState, Child } from '../store/types';
 import { AvatarView, Badge, Btn, Card, H, Muted, P, Row, Screen, T, TeacherBubble } from '../ui/kit';
 import { LanguagePicker } from '../ui/LanguagePicker';
 import { useNav, type Route } from '../ui/nav';
+import { OpenSession } from './Center';
 import { C, R } from '../ui/theme';
 import { bilanRef, practiceRef } from '../lib/activities';
 
 export function Profiles() {
+  const { state } = useApp();
+  return state.center ? <OpenSession /> : <FamilyProfiles />;
+}
+
+function FamilyProfiles() {
   const nav = useNav();
   const { t, level } = useI18n();
   const { state, selectChild } = useApp();
@@ -220,7 +226,7 @@ export function Home() {
       <View style={{ height: 10 }} />
       <Row gap={10}>
         <Btn style={{ flexGrow: 1 }} kind="soft" icon="🔎" label={t('Rechercher')} onPress={() => nav.push({ name: 'Search' })} />
-        <Btn style={{ flexGrow: 1 }} kind="soft" icon="👨‍👩‍👧" label={t('Défi famille')} onPress={() => nav.push({ name: 'Family' })} />
+        {!state.center && <Btn style={{ flexGrow: 1 }} kind="soft" icon="👨‍👩‍👧" label={t('Défi famille')} onPress={() => nav.push({ name: 'Family' })} />}
       </Row>
       <View style={{ height: 10 }} />
       <Row gap={10}>
@@ -231,13 +237,13 @@ export function Home() {
       <Card style={{ marginTop: 16, backgroundColor: C.sunSoft, borderColor: C.sunSoft }}>
         <P>{coach.dailyTip(x)}</P>
       </Card>
-      <Btn kind="ghost" small icon="💌" label={t('Inviter une famille')} onPress={async () => {
+      {!state.center && <Btn kind="ghost" small icon="💌" label={t('Inviter une famille')} onPress={async () => {
         const r = await shareInvite(t('Je te recommande Oustadati, une application gratuite d’accompagnement scolaire (programme Massar), bienveillante et sans publicité :'));
         setInviteMsg(r === 'copied' ? t('Lien copié ! Colle-le dans WhatsApp ou un SMS.') : r === 'failed' ? t('Le partage n’a pas pu s’ouvrir.') : '');
-      }} />
+      }} />}
       {!!inviteMsg && <Muted style={{ textAlign: 'center', marginTop: 6 }}>{inviteMsg}</Muted>}
       <View style={{ height: 8 }} />
-      <Btn kind="ghost" small icon="👥" label={t('Changer de profil')} onPress={() => nav.reset({ name: 'Profiles' })} />
+      <Btn kind={state.center ? 'primary' : 'ghost'} small={!state.center} icon={state.center ? '👋' : '👥'} label={t('Changer de profil')} onPress={() => nav.reset({ name: 'Profiles' })} />
     </Screen>
   );
 }

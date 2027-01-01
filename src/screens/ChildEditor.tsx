@@ -4,6 +4,7 @@ import { LEVELS } from '../data/curriculum';
 import { hasArabicSciences, hasPioneer } from '../data/programme';
 import { useI18n } from '../i18n';
 import { ensurePermission, remindersSupported } from '../lib/reminders';
+import { hashSecret, randomHex } from '../lib/security';
 import { useApp } from '../store/AppContext';
 import type { Child, Teacher } from '../store/types';
 import { AvatarPicker } from '../ui/AvatarPicker';
@@ -16,6 +17,12 @@ import { SchoolChoice } from '../ui/SchoolChoice';
 import { C, EMOJI_AVATARS, TEACHER_EMOJIS } from '../ui/theme';
 
 const DEFAULT_TEACHER: Teacher = { name: 'Oustadati', gender: 'f', avatar: { kind: 'illus', id: 't1', bg: '#DDD6FE' } };
+
+/** Profil neuf, complété par les choix déjà connus. */
+export const newChild = (p: Partial<Child>, i = 0): Child => ({
+  id: `c-${Date.now()}`, name: '', gender: 'f', levelId: '1AP', scienceLang: 'fr', chronoEnabled: false, createdAt: new Date().toISOString(),
+  avatar: { kind: 'illus', id: `k${(i % 8) + 1}`, bg: ['#FDE68A', '#BFDBFE', '#FBCFE8', '#BBF7D0'][i % 4] }, teacher: DEFAULT_TEACHER, ...p,
+});
 
 function TeacherFields({ teacher, onChange, childName }: { teacher: Teacher; onChange: (t: Teacher) => void; childName: string }) {
   const { t } = useI18n();
@@ -42,19 +49,19 @@ function TeacherFields({ teacher, onChange, childName }: { teacher: Teacher; onC
 function ChildForm({ initial, onboarding }: { initial?: Child; onboarding?: boolean }) {
   const nav = useNav();
   const { t, level, cycle } = useI18n();
-  const { saveChild, selectChild, removeChild } = useApp();
-  const [c, setC] = useState<Child>(initial ?? {
-    id: `c-${Date.now()}`, name: '', gender: 'f', levelId: '1AP', scienceLang: 'fr', chronoEnabled: false, createdAt: new Date().toISOString(),
-    avatar: { kind: 'illus', id: 'k1', bg: '#FDE68A' }, teacher: DEFAULT_TEACHER,
-  });
+  const { state, saveChild, selectChild, removeChild } = useApp();
+  const [c, setC] = useState<Child>(() => initial ?? newChild({}));
+  const [pin, setPin] = useState('');
+  const pinOk = pin === '' || /^\d{4}$/.test(pin);
   const [confirmDelete, setConfirmDelete] = useState(false);
   const set = (p: Partial<Child>) => setC((x) => ({ ...x, ...p }));
   const lvl = LEVELS.find((l) => l.id === c.levelId);
   const rem = c.reminder ?? { enabled: false, hour: 18, minute: 0 };
   const [remMsg, setRemMsg] = useState('');
 
-  function save() {
-    const child = { ...c, name: c.name.trim(), teacher: { ...c.teacher, name: c.teacher.name.trim() || 'Oustadati' } };
+  async function save() {
+    const salt = randomHex();
+    const child = { ...c, ...(pin ? { pin: { salt, hash: await hashSecret(pin, salt) } } : {}), group: c.group?.trim() || undefined, name: c.name.trim(), teacher: { ...c.teacher, name: c.teacher.name.trim() || 'Oustadati' } };
     saveChild(child);
     if (onboarding) {
       selectChild(child.id);
@@ -81,6 +88,13 @@ function ChildForm({ initial, onboarding }: { initial?: Child; onboarding?: bool
           <Chip label={t('Fille')} active={c.gender === 'f'} onPress={() => set({ gender: 'f' })} />
           <Chip label={t('Garçon')} active={c.gender === 'm'} onPress={() => set({ gender: 'm' })} />
         </Row>
+        {state.center && (
+          <>
+            <Field label={t('Groupe (facultatif)')} value={c.group ?? ''} onChangeText={(group) => set({ group })} placeholder="Samedi matin" maxLength={30} />
+            <Field label={c.pin ? t('Nouveau code de l’élève (4 chiffres)') : t('Code de l’élève (4 chiffres, facultatif)')} value={pin} onChangeText={setPin} keyboardType="number-pad" maxLength={4} />
+            {c.pin && <View style={{ marginBottom: 12 }}><Btn small kind="ghost" label={t('Retirer le code')} onPress={() => { set({ pin: undefined }); setPin(''); }} /></View>}
+          </>
+        )}
         <AvatarPicker label={t('Avatar ou photo de l’enfant')} value={c.avatar} emojis={EMOJI_AVATARS} onChange={(avatar) => set({ avatar })} />
         <P style={{ fontWeight: '700', marginBottom: 8 }}>{t('Niveau (système Massar)')}</P>
         {(['primaire', 'college', 'lycee'] as const).map((cy) => (
@@ -138,7 +152,7 @@ function ChildForm({ initial, onboarding }: { initial?: Child; onboarding?: bool
         {!!remMsg && <Muted style={{ marginTop: 8, color: C.review }}>{remMsg}</Muted>}
       </Card>
       <TeacherFields teacher={c.teacher} onChange={(teacher) => set({ teacher })} childName={c.name} />
-      <Btn label={onboarding ? t('C’est parti !') : t('Enregistrer')} icon="✅" onPress={save} disabled={!c.name.trim()} />
+      <Btn label={onboarding ? t('C’est parti !') : t('Enregistrer')} icon="✅" onPress={save} disabled={!c.name.trim() || !pinOk} />
       {initial && !onboarding && (
         <View style={{ marginTop: 24 }}>
           {!confirmDelete ? (

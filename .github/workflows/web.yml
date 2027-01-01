@@ -28,6 +28,8 @@ jobs:
         run: npx expo export --platform web
         env:
           CI: 1
+      - name: Cours téléchargés par l’application installée sur tablette
+        run: mkdir -p dist/content && find src/data/packs -name '*.json' ! -name index.json -exec cp {} dist/content/ \;
       - run: cp dist/index.html dist/404.html && touch dist/.nojekyll
       - name: Publier sur la branche gh-pages
         uses: peaceiris/actions-gh-pages@v4

@@ -5,6 +5,8 @@ import { buildDemoState, demoPacks } from '../data/simulation';
 import { hashSecret, newRecoveryCode, normalizeRecovery, randomHex } from '../lib/security';
 import type { Lang } from '../coach/messages';
 import { completeInPlan, type Plan, type TaskKind } from '../lib/plan';
+import { changes, restore } from './persist';
+import { storage } from './storage';
 import { EMPTY_STATE, type AppState, type Attempt, type Child, type MoodEntry, type Draft } from './types';
 
 const KEY = 'oustadati:v1';
@@ -22,10 +24,12 @@ interface Ctx {
   parentUnlocked: boolean;
   lockParent: () => void;
   // Démo et données
-  loadDemo: () => Promise<void>;
+  loadDemo: (center?: boolean) => Promise<void>;
   resetAll: () => Promise<void>;
   // Enfant
-  selectChild: (id?: string) => void;
+  selectChild: (id?: string) => void; // dans un centre, ouvre la session de l'élève
+  endSession: () => void;
+  addChildren: (list: Child[]) => void;
   saveChild: (c: Child) => void;
   removeChild: (id: string) => void;
   addAttempt: (a: Attempt) => void;
@@ -47,18 +51,27 @@ const AppCtx = createContext<Ctx | null>(null);
 
 export const today = () => new Date().toISOString().slice(0, 10);
 
+/** Prolonge la session ouverte jusqu'à maintenant. */
+const touch = (s: AppState): AppState => (s.sessionId
+  ? { ...s, sessions: s.sessions?.map((x) => (x.id === s.sessionId ? { ...x, end: new Date().toISOString() } : x)) } : s);
+
 export function AppProvider({ children }: { children: React.ReactNode }) {
   const [state, setState] = useState<AppState>(EMPTY_STATE);
   const [ready, setReady] = useState(false);
   const [unlockedUntil, setUnlockedUntil] = useState(0);
   const [, tick] = useState(0);
   const loaded = useRef(false);
+  const saved = useRef<AppState | undefined>(undefined);
 
   useEffect(() => {
     (async () => {
       try {
-        const raw = await AsyncStorage.getItem(KEY);
-        if (raw) setState({ ...EMPTY_STATE, ...JSON.parse(raw) });
+        const s = await restore(EMPTY_STATE, storage.get);
+        if (s) { saved.current = s; setState(s); } else {
+          // première ouverture, ou reprise des données de l'ancien stockage (conservé comme secours)
+          const raw = await AsyncStorage.getItem(KEY);
+          if (raw) setState({ ...EMPTY_STATE, ...JSON.parse(raw) });
+        }
       } catch {
         // stockage indisponible : on démarre vide
       }
@@ -69,7 +82,9 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
 
   useEffect(() => {
     if (!loaded.current) return;
-    AsyncStorage.setItem(KEY, JSON.stringify(state)).catch(() => undefined);
+    const todo = changes(saved.current, state);
+    saved.current = state;
+    for (const [k, v] of todo) (v === null ? storage.remove(k) : storage.set(k, v)).catch(() => undefined);
   }, [state]);
 
   // Re-render à l'expiration de la session parent
@@ -114,10 +129,10 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
     return true;
   }, [state.parent]);
 
-  const loadDemo = useCallback(async () => {
+  const loadDemo = useCallback(async (center = false) => {
     // Pas de mot de passe imposé : le parent crée le sien au premier accès à l'espace parent.
     await loadPacks(demoPacks());
-    setState((prev) => ({ ...buildDemoState(undefined), lang: prev.lang }));
+    setState((prev) => ({ ...buildDemoState(undefined, center), lang: prev.lang }));
     setUnlockedUntil(0);
   }, []);
 
@@ -139,7 +154,14 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
     lockParent: () => setUnlockedUntil(0),
     loadDemo,
     resetAll,
-    selectChild: (id) => setState((s) => ({ ...s, activeChildId: id })),
+    selectChild: (id) => setState((s) => {
+      if (!s.center || !id) return { ...s, activeChildId: id };
+      const now = new Date().toISOString();
+      const sessionId = `s-${Date.now()}`;
+      return { ...s, activeChildId: id, sessionId, sessions: [...(s.sessions ?? []), { id: sessionId, childId: id, start: now, end: now }] };
+    }),
+    endSession: () => setState((s) => (s.sessionId ? { ...touch(s), sessionId: undefined, activeChildId: undefined } : s)),
+    addChildren: (list) => setState((s) => ({ ...s, children: [...s.children, ...list] })),
     saveChild: (c) => setState((s) => ({
       ...s,
       children: s.children.some((x) => x.id === c.id) ? s.children.map((x) => (x.id === c.id ? c : x)) : [...s.children, c],
@@ -149,9 +171,10 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
       children: s.children.filter((c) => c.id !== id),
       attempts: s.attempts.filter((a) => a.childId !== id),
       moods: s.moods.filter((m) => m.childId !== id),
+      sessions: s.sessions?.filter((x) => x.childId !== id),
       activeChildId: s.activeChildId === id ? undefined : s.activeChildId,
     })),
-    addAttempt: (a) => setState((s) => ({ ...s, attempts: [...s.attempts, a] })),
+    addAttempt: (a) => setState((s) => touch({ ...s, attempts: [...s.attempts, a] })),
     saveAttempt: (a) => setState((s) => ({ ...s, attempts: s.attempts.map((x) => (x.id === a.id ? a : x)) })),
     addMood: (m) => setState((s) => ({
       ...s,
@@ -166,9 +189,10 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
     saveDraft: (childId, key, d) => setState((s) => {
       const mine = { ...(s.drafts?.[childId] ?? {}) };
       if (d) mine[key] = d; else delete mine[key];
-      return { ...s, drafts: { ...(s.drafts ?? {}), [childId]: mine } };
+      return { ...touch(s), drafts: { ...(s.drafts ?? {}), [childId]: mine } };
     }),
-    markLessonRead: (childId, chapterId) => setState((s) => {
+    markLessonRead: (childId, chapterId) => setState((prev) => {
+      const s = touch(prev);
       const list = s.readLessons[childId] ?? [];
       const plan = s.plans[childId];
       const next = plan ? { ...s, plans: { ...s.plans, [childId]: completeInPlan(plan, 'lesson', chapterId) } } : s;

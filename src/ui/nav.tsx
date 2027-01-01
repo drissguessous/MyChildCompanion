@@ -26,7 +26,10 @@ export type Route =
   | { name: 'Practice' }
   | { name: 'Plan'; fromAttempt?: string }
   | { name: 'Badges' }
-  | { name: 'Family' };
+  | { name: 'Family' }
+  | { name: 'BulkAdd' }
+  | { name: 'Sessions' }
+  | { name: 'Offline' };
 
 interface Nav {
   route: Route;

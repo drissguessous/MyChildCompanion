@@ -6,6 +6,7 @@ import { useApp } from '../store/AppContext';
 import { Btn, Card, Field, H, Muted, P, Screen } from '../ui/kit';
 import { LanguagePicker } from '../ui/LanguagePicker';
 import { IllustratedAvatar } from '../ui/Illustrated';
+import { UsageChoice } from '../ui/UsageChoice';
 import { useNav } from '../ui/nav';
 import { C } from '../ui/theme';
 
@@ -14,6 +15,11 @@ export function Welcome() {
   const { t } = useI18n();
   const { loadDemo } = useApp();
   const [busy, setBusy] = useState(false);
+  const [failed, setFailed] = useState(false);
+  async function demo(center: boolean) {
+    setBusy(true); setFailed(false);
+    try { await loadDemo(center); nav.reset({ name: 'Profiles' }); } catch { setFailed(true); setBusy(false); }
+  }
   const stats = catalogStats();
   return (
     <Screen back={false}>
@@ -44,13 +50,11 @@ export function Welcome() {
         label={t('Découvrir avec la démo')}
         icon="🎈"
         loading={busy}
-        onPress={async () => {
-          setBusy(true);
-          await loadDemo();
-          setBusy(false);
-          nav.reset({ name: 'Profiles' });
-        }}
+        onPress={() => demo(false)}
       />
+      <View style={{ height: 6 }} />
+      <Btn kind="ghost" small label={t('Voir la démo d’un centre')} icon="🏫" disabled={busy} onPress={() => demo(true)} />
+      {failed && <Muted style={{ textAlign: 'center', marginTop: 8, color: C.review }}>{t('La démo a besoin d’Internet la première fois. Vérifiez la connexion puis réessayez.')}</Muted>}
       <Muted style={{ textAlign: 'center', marginTop: 16 }}>
         {t('Toutes les données restent sur cet appareil. Aucun compte, aucune publicité.')}
       </Muted>
@@ -61,7 +65,7 @@ export function Welcome() {
 export function ParentSetup() {
   const nav = useNav();
   const { t } = useI18n();
-  const { setupParent } = useApp();
+  const { setupParent, state } = useApp();
   const [pwd, setPwd] = useState('');
   const [pwd2, setPwd2] = useState('');
   const [err, setErr] = useState('');
@@ -85,13 +89,15 @@ export function ParentSetup() {
         <Card style={{ alignItems: 'center', marginTop: 16 }}>
           <Text selectable style={{ fontSize: 30, fontWeight: '900', letterSpacing: 3, color: C.primary }}>{code}</Text>
         </Card>
-        <Btn label={t('C’est noté, ajouter mon enfant')} onPress={() => nav.reset({ name: 'ChildEditor', onboarding: true })} />
+        <Btn label={t('C’est noté, ajouter mon enfant')} onPress={() => nav.reset(state.center ? { name: 'ParentHome' } : { name: 'ChildEditor', onboarding: true })} />
       </Screen>
     );
   }
 
   return (
     <Screen title={t('Espace parent')}>
+      <H style={{ fontSize: 18 }}>{t('Qui va utiliser l’application ?')}</H>
+      <UsageChoice />
       <H>{t('Créez votre mot de passe parent')}</H>
       <P style={{ marginBottom: 16 }}>
         {t('Il protège les corrigés, les notes à valider et les réglages. Votre enfant pourra travailler seul, et vous découvrirez la correction ensemble.')}

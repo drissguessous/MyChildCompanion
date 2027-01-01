@@ -1,6 +1,6 @@
 // Vérifie la cohérence du contenu et la logique (correction, générateurs, plan, démo).
 // Exécuté avec tsx : npx tsx scripts/check-content.mjs
-import { ALL_PACKS, loadPacks, hintFor, SKILL_HINTS, wordsToNumber, matchChoice, matchTrueFalse, CHAPTERS, EXAMS_LIST, PROGRAMME, SKILLS, generate, gradeAll, buildDemoState, resolveActivity, buildPlan, masteryFromBilan, bilanRef, plannedReminders, translate } from './check-entry.ts';
+import { changes, restore, EMPTY_STATE, parseNames, ALL_PACKS, loadPacks, hintFor, SKILL_HINTS, wordsToNumber, matchChoice, matchTrueFalse, CHAPTERS, EXAMS_LIST, PROGRAMME, SKILLS, generate, gradeAll, buildDemoState, resolveActivity, buildPlan, masteryFromBilan, bilanRef, plannedReminders, translate } from './check-entry.ts';
 
 await loadPacks(ALL_PACKS);
 let errors = 0;
@@ -54,6 +54,22 @@ const nums = { 'vingt-quatre': '24', 'moins trois': '-3', 'deux virgule cinq': '
 for (const [k, v] of Object.entries(nums)) if (v !== undefined && wordsToNumber(k) !== v) fail(`dictée nombre « ${k} » → ${wordsToNumber(k)} (attendu ${v})`);
 if (matchChoice('réponse B', ['x', 'y', 'z']) !== 1 || matchChoice('la troisième', ['x', 'y', 'z']) !== 2) fail('dictée QCM');
 if (matchTrueFalse('c’est vrai') !== true || matchTrueFalse('faux') !== false) fail('dictée vrai/faux');
+
+// Centre : sessions, enregistrement par fiche élève
+const centre = buildDemoState(undefined, true);
+if (centre.children.length < 15 || !centre.sessions.length || !centre.center) fail('démo du centre incomplète');
+const base = new Map();
+const write = (a, b) => { const l = changes(a, b); for (const [k, v] of l) v === null ? base.delete(k) : base.set(k, v); return l.length; };
+const same = async (s) => { const r = await restore(EMPTY_STATE, async (k) => base.get(k) ?? null); const n = (x) => JSON.stringify(['children', 'attempts', 'moods', 'sessions', 'plans', 'stars', 'drafts', 'readLessons', 'center'].map((f) => Array.isArray(x[f]) ? x[f].map((y) => JSON.stringify(y)).sort() : Object.entries(x[f] ?? {}).sort())); return n(r) === n({ drafts: {}, ...s }); };
+write(undefined, centre);
+if (!(await same(centre))) fail('enregistrement : état non restitué');
+const c1 = { ...centre, attempts: [...centre.attempts, { ...centre.attempts[0], id: 'neuf' }] };
+if (write(centre, c1) !== 1 || !(await same(c1))) fail('enregistrement : une activité doit réécrire une seule fiche');
+const gone = c1.children[1].id, keep = (l) => l.filter((x) => x.childId !== gone), drop = (o) => Object.fromEntries(Object.entries(o).filter(([k]) => k !== gone));
+const c2 = { ...c1, children: c1.children.filter((c) => c.id !== gone), attempts: keep(c1.attempts), moods: keep(c1.moods), sessions: keep(c1.sessions), plans: drop(c1.plans), stars: drop(c1.stars), readLessons: drop(c1.readLessons) };
+write(c1, c2);
+if (base.has(`eleve:${gone}`) || !(await same(c2))) fail('enregistrement : suppression d’un élève');
+if (parseNames('1. Aya\n- Omar\n\nAya\n').join() !== 'Aya,Omar') fail('liste de noms');
 
 if (errors) { console.error(`\n${errors} erreur(s).`); process.exit(1); }
 console.log(`✓ Contenu et logique vérifiés : ${CHAPTERS.length} cours, ${EXAMS_LIST.length} examens, ${SKILLS.length} générateurs × 39 graines, bilans et plans de ${Object.keys(PROGRAMME).length} niveaux et filières, démo (${demo.attempts.length} tentatives, ${rem.length} rappels).`);
