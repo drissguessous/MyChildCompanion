@@ -2,7 +2,13 @@
 import { createHash } from 'node:crypto';
 import { mkdirSync, readdirSync, rmSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
-import { ALL_CHAPTERS, ALL_EXAMS } from '../src/data/content/all.ts';
+import { ALL_CHAPTERS as RAW_CHAPTERS, ALL_EXAMS as RAW_EXAMS } from '../src/data/content/all.ts';
+import { isolateCalc } from '../src/lib/bidi.ts';
+
+// Calculs isolés de gauche à droite dans les textes arabes ; les réponses attendues et les unités restent brutes
+const KEEP = new Set(['id', 'accept', 'unit', 'type', 'levelId', 'subjectId', 'lang']);
+const show = <T,>(x: T, rtl: boolean, key = ''): T => (KEEP.has(key) ? x : typeof x === 'string' ? isolateCalc(x, rtl) : Array.isArray(x) ? x.map((y) => show(y, rtl)) : x && typeof x === 'object' ? Object.fromEntries(Object.entries(x).map(([k, v]) => [k, show(v, rtl, k)])) : x) as T;
+const ALL_CHAPTERS = RAW_CHAPTERS.map((c) => show(c, c.lang === 'ar')), ALL_EXAMS = RAW_EXAMS.map((e) => show(e, e.lang === 'ar'));
 
 const out = join(new URL('..', import.meta.url).pathname, 'src/data/packs');
 mkdirSync(out, { recursive: true });
