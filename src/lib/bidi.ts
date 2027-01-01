@@ -3,7 +3,7 @@
  * pour que « 7 − 3 = 4 » ne s'affiche pas à l'envers.
  */
 const LRI = '\u2066', PDI = '\u2069';
-const CALC = /[0-9A-Za-zα-ωΑ-Ω√(\[|][0-9A-Za-zα-ωΑ-Ω√()\[\]|.,%°′'_…?²³⁰¹⁴-⁹⁺⁻₀-₉ \u00a0+\u2212×÷·=<>≤≥≠≈/-]*(?:[0-9A-Za-zα-ωΑ-Ω)\]|%°²³⁰¹⁴-⁹₀-₉_…?]|= ?؟)/g;
+const CALC = /[0-9A-Za-zα-ωΑ-Ω√(\[|][0-9A-Za-zα-ωΑ-Ω√()\[\]|.,%°′'_…?²³⁰¹⁴-⁹⁺⁻₀-₉ \u00a0+\u2212×÷·=<>≤≥≠≈/-]*(?:[0-9A-Za-zα-ωΑ-Ω)\]|%°²³⁰¹⁴-⁹₀-₉_…?]|= ?؟)|[<>≤≥]/g; // un signe < ou > seul serait inversé lui aussi
 const OPERATOR = /[+\u2212×÷=<>≤≥≠≈√]/;
 
 /** `rtl` : le texte s'affiche de droite à gauche même s'il ne contient aucun mot arabe (choix, réponse). */
