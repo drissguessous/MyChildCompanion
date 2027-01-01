@@ -228,7 +228,7 @@ export const GEN_D_6AP_EVEIL_1: Chapter[] = [
       },
       {
         type: "p",
-        text: "Sur chaque appareil, une étiquette indique sa puissance en watts (symbole W) ou en kilowatts (kW). La puissance indique la quantité d’énergie que l’appareil utilise à chaque instant. Un radiateur est beaucoup plus puissant qu’une petite lampe."
+        text: "Sur chaque appareil, une étiquette indique sa puissance en watts (symbole W) ou en kilowatts (kW). La puissance indique la quantité d’énergie que l’appareil utilise à chaque seconde. Un radiateur est beaucoup plus puissant qu’une petite lampe."
       },
       {
         type: "rule",
