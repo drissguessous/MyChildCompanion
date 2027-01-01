@@ -6,6 +6,7 @@
   "exclude": [
     "scripts",
     "src/data/packs",
+    "src/data/content",
     "node_modules"
   ]
 }
