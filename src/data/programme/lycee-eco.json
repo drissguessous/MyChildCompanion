@@ -1,0 +1,2603 @@
+{
+ "1BACE": {
+  "eco": {
+   "conf": "low",
+   "units": [
+    {
+     "u": "Introduction à l'économie",
+     "l": [
+      {
+       "t": "موضوع علم الاقتصاد ومناهجه",
+       "f": "Objet et méthodes de la science économique",
+       "id": "1BACE-eco-e1"
+      },
+      {
+       "t": "الحاجات الاقتصادية",
+       "f": "Les besoins économiques",
+       "id": "1BACE-eco-e2"
+      },
+      {
+       "t": "الخيرات والخدمات",
+       "f": "Les biens et les services",
+       "id": "1BACE-eco-e3"
+      },
+      {
+       "t": "الندرة والاختيار وتكلفة الفرصة البديلة",
+       "f": "Rareté, choix et coût d'opportunité",
+       "id": "1BACE-eco-e4"
+      },
+      {
+       "t": "النشاط الاقتصادي والأعوان الاقتصاديون",
+       "f": "L'activité économique et les agents économiques",
+       "id": "1BACE-eco-e5"
+      },
+      {
+       "t": "الأنظمة الاقتصادية: الرأسمالية والاشتراكية",
+       "f": "Les systèmes économiques : capitalisme et socialisme",
+       "id": "1BACE-eco-e6"
+      },
+      {
+       "t": "التيارات الكبرى للفكر الاقتصادي",
+       "f": "Les grands courants de la pensée économique",
+       "id": "1BACE-eco-e7"
+      }
+     ]
+    },
+    {
+     "u": "La production",
+     "l": [
+      {
+       "t": "مفهوم الإنتاج وأنواعه",
+       "f": "La production : notion et formes",
+       "id": "1BACE-eco-e8"
+      },
+      {
+       "t": "القيمة المضافة",
+       "f": "La valeur ajoutée",
+       "id": "1BACE-eco-e9"
+      },
+      {
+       "t": "عوامل الإنتاج: الموارد الطبيعية",
+       "f": "Les facteurs de production : les ressources naturelles",
+       "id": "1BACE-eco-e10"
+      },
+      {
+       "t": "عامل العمل والساكنة النشيطة",
+       "f": "Le facteur travail et la population active",
+       "id": "1BACE-eco-e11"
+      },
+      {
+       "t": "عامل رأس المال",
+       "f": "Le facteur capital",
+       "id": "1BACE-eco-e12"
+      },
+      {
+       "t": "التوليف بين عوامل الإنتاج",
+       "f": "La combinaison des facteurs de production",
+       "id": "1BACE-eco-e13"
+      },
+      {
+       "t": "الإنتاجية وقياسها",
+       "f": "La productivité et sa mesure",
+       "id": "1BACE-eco-e14"
+      },
+      {
+       "t": "تقسيم العمل والتقدم التقني",
+       "f": "Division du travail et progrès technique",
+       "id": "1BACE-eco-e15"
+      },
+      {
+       "t": "القطاعات والفروع الاقتصادية",
+       "f": "Les secteurs et les branches d'activité",
+       "id": "1BACE-eco-e16"
+      }
+     ]
+    },
+    {
+     "u": "La répartition des revenus",
+     "l": [
+      {
+       "t": "التوزيع الأولي للمداخيل",
+       "f": "La répartition primaire des revenus",
+       "id": "1BACE-eco-e17"
+      },
+      {
+       "t": "إعادة توزيع المداخيل",
+       "f": "La redistribution des revenus",
+       "id": "1BACE-eco-e18"
+      },
+      {
+       "t": "الدخل المتاح والقدرة الشرائية",
+       "f": "Le revenu disponible et le pouvoir d'achat",
+       "id": "1BACE-eco-e19"
+      }
+     ]
+    },
+    {
+     "u": "Consommation, épargne et investissement",
+     "l": [
+      {
+       "t": "الاستهلاك: مفهومه وأنواعه ومحدداته",
+       "f": "La consommation : notion, formes et déterminants",
+       "id": "1BACE-eco-e20"
+      },
+      {
+       "t": "بنية استهلاك الأسر وقوانين إنجل",
+       "f": "La structure de la consommation des ménages et les lois d'Engel",
+       "id": "1BACE-eco-e21"
+      },
+      {
+       "t": "الادخار: أشكاله ومحدداته",
+       "f": "L'épargne : formes et déterminants",
+       "id": "1BACE-eco-e22"
+      },
+      {
+       "t": "الاستثمار: أنواعه ومحدداته",
+       "f": "L'investissement : types et déterminants",
+       "id": "1BACE-eco-e23"
+      }
+     ]
+    },
+    {
+     "u": "La monnaie et le financement",
+     "l": [
+      {
+       "t": "النقود: نشأتها ووظائفها",
+       "f": "La monnaie : origine et fonctions",
+       "id": "1BACE-eco-e24"
+      },
+      {
+       "t": "أشكال النقود",
+       "f": "Les formes de la monnaie",
+       "id": "1BACE-eco-e25"
+      },
+      {
+       "t": "خلق النقود ودور الأبناك",
+       "f": "La création monétaire et le rôle des banques",
+       "id": "1BACE-eco-e26"
+      },
+      {
+       "t": "تمويل الاقتصاد: التمويل الذاتي والمباشر وغير المباشر",
+       "f": "Le financement de l'économie : autofinancement, finance directe et indirecte",
+       "id": "1BACE-eco-e27"
+      }
+     ]
+    },
+    {
+     "u": "Statistique descriptive",
+     "l": [
+      {
+       "t": "مفردات الإحصاء: الساكنة والميزة",
+       "f": "Vocabulaire statistique : population et caractère",
+       "id": "1BACE-eco-e28"
+      },
+      {
+       "t": "الجداول الإحصائية والتكرارات",
+       "f": "Tableaux statistiques, effectifs et fréquences",
+       "id": "1BACE-eco-e29"
+      },
+      {
+       "t": "التمثيلات المبيانية للميزة الكيفية والمتقطعة",
+       "f": "Représentations graphiques : caractère qualitatif et caractère discret",
+       "id": "1BACE-eco-e30"
+      },
+      {
+       "t": "المدراج والمنحنى التراكمي",
+       "f": "Histogramme et courbe cumulative",
+       "id": "1BACE-eco-e31"
+      },
+      {
+       "t": "المنوال والوسيط",
+       "f": "Le mode et la médiane",
+       "id": "1BACE-eco-e32"
+      },
+      {
+       "t": "المتوسط الحسابي",
+       "f": "La moyenne arithmétique",
+       "id": "1BACE-eco-e33"
+      },
+      {
+       "t": "الربيعيات والمدى",
+       "f": "Les quartiles et l'étendue",
+       "id": "1BACE-eco-e34"
+      },
+      {
+       "t": "المغايرة والانحراف المعياري ومعامل التغير",
+       "f": "Variance, écart type et coefficient de variation",
+       "id": "1BACE-eco-e35"
+      },
+      {
+       "t": "التمركز: منحنى لورنز ومؤشر جيني",
+       "f": "La concentration : courbe de Lorenz et indice de Gini",
+       "id": "1BACE-eco-e36"
+      }
+     ]
+    }
+   ]
+  },
+  "compta": {
+   "conf": "medium",
+   "units": [
+    {
+     "u": "Introduction à la comptabilité générale",
+     "l": [
+      {
+       "t": "المحاسبة العامة ودورها",
+       "f": "La comptabilité générale et son rôle",
+       "id": "1BACE-compta-e1"
+      }
+     ]
+    },
+    {
+     "u": "Le bilan",
+     "l": [
+      {
+       "t": "مفهوم الموازنة: الأصول والخصوم",
+       "f": "Notion de bilan : l'actif et le passif",
+       "id": "1BACE-compta-e2"
+      },
+      {
+       "t": "كتل الموازنة وعرضها",
+       "f": "Les masses du bilan et sa présentation",
+       "id": "1BACE-compta-e3"
+      },
+      {
+       "t": "تغيرات الموازنة",
+       "f": "Les variations du bilan",
+       "id": "1BACE-compta-e4"
+      },
+      {
+       "t": "تحديد النتيجة انطلاقا من الموازنة",
+       "f": "La détermination du résultat à partir du bilan",
+       "id": "1BACE-compta-e5"
+      }
+     ]
+    },
+    {
+     "u": "Le compte",
+     "l": [
+      {
+       "t": "مفهوم الحساب: المدين والدائن والرصيد",
+       "f": "Notion de compte : débit, crédit et solde",
+       "id": "1BACE-compta-e6"
+      },
+      {
+       "t": "قواعد سير حسابات الموازنة",
+       "f": "Les règles de fonctionnement des comptes de bilan",
+       "id": "1BACE-compta-e7"
+      },
+      {
+       "t": "مبدأ القيد المزدوج",
+       "f": "Le principe de la partie double",
+       "id": "1BACE-compta-e8"
+      },
+      {
+       "t": "المخطط العام للتنميط المحاسبي وترميز الحسابات",
+       "f": "Le plan comptable général des entreprises (PCGE) et la codification des comptes",
+       "id": "1BACE-compta-e9"
+      }
+     ]
+    },
+    {
+     "u": "Les composantes du résultat",
+     "l": [
+      {
+       "t": "حسابات التكاليف",
+       "f": "Les comptes de charges",
+       "id": "1BACE-compta-e10"
+      },
+      {
+       "t": "حسابات العائدات",
+       "f": "Les comptes de produits",
+       "id": "1BACE-compta-e11"
+      },
+      {
+       "t": "حساب العائدات والتكاليف ومستويات النتيجة",
+       "f": "Le compte de produits et charges et les niveaux de résultat",
+       "id": "1BACE-compta-e12"
+      }
+     ]
+    },
+    {
+     "u": "Le système classique",
+     "l": [
+      {
+       "t": "اليومية",
+       "f": "Le journal",
+       "id": "1BACE-compta-e13"
+      },
+      {
+       "t": "دفتر الأستاذ",
+       "f": "Le grand livre",
+       "id": "1BACE-compta-e14"
+      },
+      {
+       "t": "ميزان المراجعة",
+       "f": "La balance",
+       "id": "1BACE-compta-e15"
+      },
+      {
+       "t": "من ميزان المراجعة إلى القوائم التركيبية",
+       "f": "De la balance aux états de synthèse",
+       "id": "1BACE-compta-e16"
+      },
+      {
+       "t": "تصحيح الأخطاء في اليومية",
+       "f": "La rectification des erreurs au journal",
+       "id": "1BACE-compta-e17"
+      }
+     ]
+    },
+    {
+     "u": "La facturation",
+     "l": [
+      {
+       "t": "فاتورة الشراء والبيع",
+       "f": "La facture « doit » d'achat et de vente",
+       "id": "1BACE-compta-e18"
+      },
+      {
+       "t": "التخفيضات التجارية والخصم المالي",
+       "f": "Les réductions commerciales et l'escompte de règlement",
+       "id": "1BACE-compta-e19"
+      },
+      {
+       "t": "الضريبة على القيمة المضافة في الفواتير",
+       "f": "La TVA sur les factures",
+       "id": "1BACE-compta-e20"
+      },
+      {
+       "t": "مصاريف النقل",
+       "f": "Les frais de transport",
+       "id": "1BACE-compta-e21"
+      },
+      {
+       "t": "فاتورة الإشعار بالدائن: المردودات",
+       "f": "La facture d'avoir : les retours de marchandises",
+       "id": "1BACE-compta-e22"
+      },
+      {
+       "t": "فاتورة الإشعار بالدائن: التخفيضات اللاحقة",
+       "f": "La facture d'avoir : les réductions accordées après facturation",
+       "id": "1BACE-compta-e23"
+      },
+      {
+       "t": "التسبيقات على الطلبيات",
+       "f": "Les avances et acomptes sur commandes",
+       "id": "1BACE-compta-e24"
+      },
+      {
+       "t": "التصريح بالضريبة على القيمة المضافة",
+       "f": "La déclaration de TVA",
+       "id": "1BACE-compta-e25"
+      }
+     ]
+    },
+    {
+     "u": "Les emballages",
+     "l": [
+      {
+       "t": "أنواع اللفائف واقتناؤها",
+       "f": "Les types d'emballages et leur acquisition",
+       "id": "1BACE-compta-e26"
+      },
+      {
+       "t": "إيداع اللفائف وإرجاعها",
+       "f": "La consignation et le retour des emballages",
+       "id": "1BACE-compta-e27"
+      }
+     ]
+    },
+    {
+     "u": "Les règlements",
+     "l": [
+      {
+       "t": "الأداء الفوري نقدا وبالشيك والتحويل",
+       "f": "Les règlements au comptant : espèces, chèque et virement",
+       "id": "1BACE-compta-e28"
+      },
+      {
+       "t": "الأوراق التجارية: الكمبيالة والسند لأمر",
+       "f": "Les effets de commerce : lettre de change et billet à ordre",
+       "id": "1BACE-compta-e29"
+      },
+      {
+       "t": "إنشاء الأوراق التجارية وتحصيلها",
+       "f": "La création et l'encaissement des effets de commerce",
+       "id": "1BACE-compta-e30"
+      },
+      {
+       "t": "خصم الأوراق التجارية وتظهيرها",
+       "f": "L'escompte et l'endossement des effets de commerce",
+       "id": "1BACE-compta-e31"
+      },
+      {
+       "t": "تجديد الأوراق التجارية وعدم أدائها",
+       "f": "Le renouvellement et l'impayé des effets de commerce",
+       "id": "1BACE-compta-e32"
+      }
+     ]
+    },
+    {
+     "u": "Les immobilisations et les titres",
+     "l": [
+      {
+       "t": "اقتناء المستعقرات",
+       "f": "L'acquisition des immobilisations",
+       "id": "1BACE-compta-e33"
+      },
+      {
+       "t": "إنتاج المقاولة للمستعقرات لنفسها",
+       "f": "La production d'immobilisations par l'entreprise pour elle-même",
+       "id": "1BACE-compta-e34"
+      },
+      {
+       "t": "سندات المساهمة والسندات الأخرى المستعقرة",
+       "f": "Les titres de participation et autres titres immobilisés",
+       "id": "1BACE-compta-e35"
+      },
+      {
+       "t": "سندات وقيم التوظيف",
+       "f": "Les titres et valeurs de placement",
+       "id": "1BACE-compta-e36"
+      }
+     ]
+    },
+    {
+     "u": "Les travaux de paie",
+     "l": [
+      {
+       "t": "عناصر الأجرة وحساب الأجرة الخام",
+       "f": "Les éléments du salaire et le salaire brut",
+       "id": "1BACE-compta-e37"
+      },
+      {
+       "t": "الاقتطاعات الاجتماعية والضريبة على الدخل",
+       "f": "Les retenues sociales et l'impôt sur le revenu",
+       "id": "1BACE-compta-e38"
+      },
+      {
+       "t": "التسجيل المحاسبي للأجور",
+       "f": "La comptabilisation de la paie",
+       "id": "1BACE-compta-e39"
+      }
+     ]
+    },
+    {
+     "u": "L'état de rapprochement",
+     "l": [
+      {
+       "t": "حالة التقارب البنكي",
+       "f": "L'état de rapprochement bancaire",
+       "id": "1BACE-compta-e40"
+      },
+      {
+       "t": "التسجيلات الناتجة عن حالة التقارب",
+       "f": "Les écritures issues du rapprochement",
+       "id": "1BACE-compta-e41"
+      }
+     ]
+    },
+    {
+     "u": "Mathématiques financières : opérations à court terme",
+     "l": [
+      {
+       "t": "النسب المئوية",
+       "f": "Les pourcentages",
+       "id": "1BACE-compta-e42"
+      },
+      {
+       "t": "الفائدة البسيطة",
+       "f": "Les intérêts simples",
+       "id": "1BACE-compta-e43"
+      },
+      {
+       "t": "القيمة المكتسبة والسعر المتوسط للتوظيف",
+       "f": "La valeur acquise et le taux moyen de placement",
+       "id": "1BACE-compta-e44"
+      },
+      {
+       "t": "الخصم التجاري والقيمة الحالية",
+       "f": "L'escompte commercial et la valeur actuelle",
+       "id": "1BACE-compta-e45"
+      },
+      {
+       "t": "الأجيو وصافي الخصم",
+       "f": "L'agio et le net d'escompte",
+       "id": "1BACE-compta-e46"
+      },
+      {
+       "t": "تكافؤ الأوراق التجارية",
+       "f": "L'équivalence des effets",
+       "id": "1BACE-compta-e47"
+      }
+     ]
+    },
+    {
+     "u": "Mathématiques financières : intérêts composés",
+     "l": [
+      {
+       "t": "الفائدة المركبة والقيمة المكتسبة",
+       "f": "Les intérêts composés et la valeur acquise",
+       "id": "1BACE-compta-e48"
+      },
+      {
+       "t": "القيمة الحالية بفائدة مركبة",
+       "f": "La valeur actuelle à intérêts composés",
+       "id": "1BACE-compta-e49"
+      },
+      {
+       "t": "الأسعار المتناسبة والأسعار المتكافئة",
+       "f": "Les taux proportionnels et les taux équivalents",
+       "id": "1BACE-compta-e50"
+      },
+      {
+       "t": "تكافؤ الرساميل بفائدة مركبة",
+       "f": "L'équivalence des capitaux à intérêts composés",
+       "id": "1BACE-compta-e51"
+      }
+     ]
+    }
+   ]
+  },
+  "orga": {
+   "conf": "low",
+   "units": [
+    {
+     "u": "L'entreprise : notion et classification",
+     "l": [
+      {
+       "t": "مفهوم المقاولة ووظائفها",
+       "f": "Notion d'entreprise et ses rôles",
+       "id": "1BACE-orga-e1"
+      },
+      {
+       "t": "غايات المقاولة ومسؤوليتها الاجتماعية",
+       "f": "Les finalités de l'entreprise et sa responsabilité sociale",
+       "id": "1BACE-orga-e2"
+      },
+      {
+       "t": "التصنيف الاقتصادي للمقاولات",
+       "f": "La classification économique des entreprises",
+       "id": "1BACE-orga-e3"
+      },
+      {
+       "t": "التصنيف القانوني للمقاولات",
+       "f": "La classification juridique des entreprises",
+       "id": "1BACE-orga-e4"
+      },
+      {
+       "t": "تصنيف المقاولات حسب الحجم والمقاولات الصغرى والمتوسطة بالمغرب",
+       "f": "La classification selon la taille et les PME au Maroc",
+       "id": "1BACE-orga-e5"
+      },
+      {
+       "t": "المقاولة كنظام",
+       "f": "L'entreprise comme système",
+       "id": "1BACE-orga-e6"
+      }
+     ]
+    },
+    {
+     "u": "L'entreprise et son environnement",
+     "l": [
+      {
+       "t": "المحيط الجزئي للمقاولة",
+       "f": "Le microenvironnement de l'entreprise",
+       "id": "1BACE-orga-e7"
+      },
+      {
+       "t": "المحيط الكلي للمقاولة",
+       "f": "Le macroenvironnement de l'entreprise",
+       "id": "1BACE-orga-e8"
+      },
+      {
+       "t": "إنشاء مقاولة: المراحل والإجراءات",
+       "f": "La création d'une entreprise : étapes et formalités",
+       "id": "1BACE-orga-e9"
+      }
+     ]
+    },
+    {
+     "u": "L'organisation de l'entreprise",
+     "l": [
+      {
+       "t": "وظائف المقاولة",
+       "f": "Les fonctions de l'entreprise",
+       "id": "1BACE-orga-e10"
+      },
+      {
+       "t": "الهيكل التنظيمي والهيكل البياني",
+       "f": "La structure et l'organigramme",
+       "id": "1BACE-orga-e11"
+      },
+      {
+       "t": "أنواع البنيات التنظيمية",
+       "f": "Les types de structures",
+       "id": "1BACE-orga-e12"
+      },
+      {
+       "t": "السلطة والمسؤولية والتفويض",
+       "f": "Autorité, responsabilité et délégation",
+       "id": "1BACE-orga-e13"
+      },
+      {
+       "t": "مسلسل اتخاذ القرار",
+       "f": "Le processus de prise de décision",
+       "id": "1BACE-orga-e14"
+      }
+     ]
+    },
+    {
+     "u": "L'information et la communication",
+     "l": [
+      {
+       "t": "المعلومة ونظام المعلومات في المقاولة",
+       "f": "L'information et le système d'information de l'entreprise",
+       "id": "1BACE-orga-e15"
+      },
+      {
+       "t": "التواصل في المقاولة",
+       "f": "La communication dans l'entreprise",
+       "id": "1BACE-orga-e16"
+      },
+      {
+       "t": "المراسلة المهنية",
+       "f": "La correspondance professionnelle",
+       "id": "1BACE-orga-e17"
+      },
+      {
+       "t": "تصنيف الوثائق وحفظها",
+       "f": "Le classement et l'archivage des documents",
+       "id": "1BACE-orga-e18"
+      }
+     ]
+    },
+    {
+     "u": "La fonction commerciale",
+     "l": [
+      {
+       "t": "مفهوم التسويق والوظيفة التجارية",
+       "f": "La notion de marketing et la fonction commerciale",
+       "id": "1BACE-orga-e19"
+      },
+      {
+       "t": "السوق ودراسة السوق",
+       "f": "Le marché et l'étude de marché",
+       "id": "1BACE-orga-e20"
+      },
+      {
+       "t": "تقسيم السوق والاستهداف",
+       "f": "La segmentation et le ciblage",
+       "id": "1BACE-orga-e21"
+      },
+      {
+       "t": "سياسة المنتوج",
+       "f": "La politique de produit",
+       "id": "1BACE-orga-e22"
+      },
+      {
+       "t": "سياسة الثمن",
+       "f": "La politique de prix",
+       "id": "1BACE-orga-e23"
+      },
+      {
+       "t": "سياسة التوزيع",
+       "f": "La politique de distribution",
+       "id": "1BACE-orga-e24"
+      },
+      {
+       "t": "سياسة التواصل التجاري",
+       "f": "La politique de communication commerciale",
+       "id": "1BACE-orga-e25"
+      }
+     ]
+    },
+    {
+     "u": "Les fonctions approvisionnement et production",
+     "l": [
+      {
+       "t": "وظيفة الشراء واختيار الموردين",
+       "f": "La fonction achat et le choix des fournisseurs",
+       "id": "1BACE-orga-e26"
+      },
+      {
+       "t": "تدبير المخزونات",
+       "f": "La gestion des stocks",
+       "id": "1BACE-orga-e27"
+      },
+      {
+       "t": "وظيفة الإنتاج وأنماط الإنتاج",
+       "f": "La fonction production et les modes de production",
+       "id": "1BACE-orga-e28"
+      },
+      {
+       "t": "تنظيم العمل وطرقه",
+       "f": "L'organisation du travail",
+       "id": "1BACE-orga-e29"
+      },
+      {
+       "t": "تدبير الجودة",
+       "f": "La gestion de la qualité",
+       "id": "1BACE-orga-e30"
+      }
+     ]
+    },
+    {
+     "u": "La fonction financière",
+     "l": [
+      {
+       "t": "حاجيات تمويل المقاولة",
+       "f": "Les besoins de financement de l'entreprise",
+       "id": "1BACE-orga-e31"
+      },
+      {
+       "t": "مصادر التمويل",
+       "f": "Les sources de financement",
+       "id": "1BACE-orga-e32"
+      }
+     ]
+    }
+   ]
+  },
+  "droit": {
+   "conf": "low",
+   "units": [
+    {
+     "u": "Introduction à l'étude du droit",
+     "l": [
+      {
+       "t": "مفهوم القانون وخصائص القاعدة القانونية",
+       "f": "La notion de droit et les caractères de la règle juridique",
+       "id": "1BACE-droit-e1"
+      },
+      {
+       "t": "القواعد الآمرة والقواعد المكملة",
+       "f": "Les règles impératives et les règles supplétives",
+       "id": "1BACE-droit-e2"
+      },
+      {
+       "t": "فروع القانون",
+       "f": "Les branches du droit",
+       "id": "1BACE-droit-e3"
+      },
+      {
+       "t": "المصادر الرسمية للقانون: التشريع",
+       "f": "Les sources officielles du droit : la législation",
+       "id": "1BACE-droit-e4"
+      },
+      {
+       "t": "العرف والشريعة الإسلامية والقضاء والفقه",
+       "f": "Coutume, droit musulman, jurisprudence et doctrine",
+       "id": "1BACE-droit-e5"
+      },
+      {
+       "t": "تطبيق القانون من حيث الزمان والمكان",
+       "f": "L'application de la loi dans le temps et dans l'espace",
+       "id": "1BACE-droit-e6"
+      }
+     ]
+    },
+    {
+     "u": "L'organisation judiciaire",
+     "l": [
+      {
+       "t": "التنظيم القضائي بالمغرب",
+       "f": "L'organisation judiciaire au Maroc",
+       "id": "1BACE-droit-e7"
+      },
+      {
+       "t": "المحاكم المختصة: المحاكم التجارية والمحاكم الإدارية",
+       "f": "Les juridictions spécialisées : commerciales et administratives",
+       "id": "1BACE-droit-e8"
+      }
+     ]
+    },
+    {
+     "u": "La théorie du droit subjectif",
+     "l": [
+      {
+       "t": "مفهوم الحق وأنواعه",
+       "f": "La notion de droit subjectif et ses catégories",
+       "id": "1BACE-droit-e9"
+      },
+      {
+       "t": "الشخص الطبيعي: الشخصية القانونية والأهلية",
+       "f": "La personne physique : personnalité juridique et capacité",
+       "id": "1BACE-droit-e10"
+      },
+      {
+       "t": "الشخص المعنوي",
+       "f": "La personne morale",
+       "id": "1BACE-droit-e11"
+      },
+      {
+       "t": "الأشياء والأموال محل الحق",
+       "f": "L'objet du droit : les choses et les biens",
+       "id": "1BACE-droit-e12"
+      },
+      {
+       "t": "وسائل إثبات الحق",
+       "f": "La preuve des droits",
+       "id": "1BACE-droit-e13"
+      }
+     ]
+    },
+    {
+     "u": "Les obligations et les contrats",
+     "l": [
+      {
+       "t": "مفهوم الالتزام ومصادره",
+       "f": "La notion d'obligation et ses sources",
+       "id": "1BACE-droit-e14"
+      },
+      {
+       "t": "العقد وتصنيف العقود",
+       "f": "Le contrat et la classification des contrats",
+       "id": "1BACE-droit-e15"
+      },
+      {
+       "t": "أركان العقد وشروط صحته",
+       "f": "Les conditions de formation et de validité du contrat",
+       "id": "1BACE-droit-e16"
+      },
+      {
+       "t": "عيوب الرضى وبطلان العقد وإبطاله",
+       "f": "Les vices du consentement, la nullité et l'annulation du contrat",
+       "id": "1BACE-droit-e17"
+      },
+      {
+       "t": "آثار العقد وانقضاء الالتزام",
+       "f": "Les effets du contrat et l'extinction de l'obligation",
+       "id": "1BACE-droit-e18"
+      },
+      {
+       "t": "المسؤولية العقدية والمسؤولية التقصيرية",
+       "f": "La responsabilité contractuelle et la responsabilité délictuelle",
+       "id": "1BACE-droit-e19"
+      }
+     ]
+    },
+    {
+     "u": "Le commerçant et le fonds de commerce",
+     "l": [
+      {
+       "t": "الأعمال التجارية",
+       "f": "Les actes de commerce",
+       "id": "1BACE-droit-e20"
+      },
+      {
+       "t": "اكتساب صفة تاجر",
+       "f": "L'acquisition de la qualité de commerçant",
+       "id": "1BACE-droit-e21"
+      },
+      {
+       "t": "التزامات التاجر",
+       "f": "Les obligations du commerçant",
+       "id": "1BACE-droit-e22"
+      },
+      {
+       "t": "الأصل التجاري وعناصره",
+       "f": "Le fonds de commerce et ses éléments",
+       "id": "1BACE-droit-e23"
+      },
+      {
+       "t": "العمليات الواردة على الأصل التجاري",
+       "f": "Les opérations portant sur le fonds de commerce",
+       "id": "1BACE-droit-e24"
+      }
+     ]
+    }
+   ]
+  },
+  "infogestion": {
+   "conf": "low",
+   "units": [
+    {
+     "u": "Système d'information et environnement informatique",
+     "l": [
+      {
+       "t": "المعلومة ونظام المعلومات",
+       "f": "L'information et le système d'information",
+       "id": "1BACE-infogestion-e1"
+      },
+      {
+       "t": "العتاد والبرمجيات في تدبير المقاولة",
+       "f": "Matériel et logiciels au service de la gestion",
+       "id": "1BACE-infogestion-e2"
+      },
+      {
+       "t": "تدبير الملفات ونظام الاستغلال",
+       "f": "Le système d'exploitation et la gestion des fichiers",
+       "id": "1BACE-infogestion-e3"
+      },
+      {
+       "t": "الشبكات والإنترنت في المقاولة",
+       "f": "Les réseaux et Internet dans l'entreprise",
+       "id": "1BACE-infogestion-e4"
+      },
+      {
+       "t": "حماية المعطيات وأمنها",
+       "f": "La protection et la sécurité des données",
+       "id": "1BACE-infogestion-e5"
+      }
+     ]
+    },
+    {
+     "u": "Traitement de texte appliqué à la gestion",
+     "l": [
+      {
+       "t": "إنجاز المراسلات والوثائق التجارية",
+       "f": "Produire des lettres et des documents commerciaux",
+       "id": "1BACE-infogestion-e6"
+      },
+      {
+       "t": "الجداول والأشكال في الوثائق المهنية",
+       "f": "Tableaux et objets dans les documents professionnels",
+       "id": "1BACE-infogestion-e7"
+      },
+      {
+       "t": "الدمج البريدي",
+       "f": "Le publipostage",
+       "id": "1BACE-infogestion-e8"
+      }
+     ]
+    },
+    {
+     "u": "Le tableur",
+     "l": [
+      {
+       "t": "المجدول: الخلايا والمعطيات والتنسيق",
+       "f": "Le tableur : cellules, données et mise en forme",
+       "id": "1BACE-infogestion-e9"
+      },
+      {
+       "t": "الصيغ والمراجع النسبية والمطلقة",
+       "f": "Les formules, références relatives et absolues",
+       "id": "1BACE-infogestion-e10"
+      },
+      {
+       "t": "الدوال الحسابية والإحصائية",
+       "f": "Les fonctions de calcul et les fonctions statistiques",
+       "id": "1BACE-infogestion-e11"
+      },
+      {
+       "t": "الدالة الشرطية SI",
+       "f": "La fonction conditionnelle SI",
+       "id": "1BACE-infogestion-e12"
+      },
+      {
+       "t": "الدوال الشرطية المتداخلة والمنطقية",
+       "f": "Les conditions imbriquées et les fonctions logiques",
+       "id": "1BACE-infogestion-e13"
+      },
+      {
+       "t": "المبيانات",
+       "f": "Les graphiques",
+       "id": "1BACE-infogestion-e14"
+      },
+      {
+       "t": "تطبيق: إنجاز فاتورة",
+       "f": "Application : établir une facture",
+       "id": "1BACE-infogestion-e15"
+      },
+      {
+       "t": "تطبيق: جدول الأجور",
+       "f": "Application : établir un état de paie",
+       "id": "1BACE-infogestion-e16"
+      }
+     ]
+    },
+    {
+     "u": "Initiation à l'algorithmique",
+     "l": [
+      {
+       "t": "مفهوم الخوارزمية والمتغيرات",
+       "f": "La notion d'algorithme et les variables",
+       "id": "1BACE-infogestion-e17"
+      },
+      {
+       "t": "التعليمات الأساسية: الإسناد والقراءة والكتابة",
+       "f": "Les instructions de base : affectation, lecture et écriture",
+       "id": "1BACE-infogestion-e18"
+      },
+      {
+       "t": "البنيات الشرطية",
+       "f": "Les structures conditionnelles",
+       "id": "1BACE-infogestion-e19"
+      },
+      {
+       "t": "البنيات التكرارية",
+       "f": "Les structures répétitives",
+       "id": "1BACE-infogestion-e20"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "2BACECO": {
+  "eco": {
+   "conf": "medium",
+   "units": [
+    {
+     "u": "I. Notions économiques de base : les marchés et le circuit",
+     "l": [
+      {
+       "t": "مفهوم السوق ومكوناته: العرض والطلب والثمن",
+       "f": "Le marché et ses composantes : offre, demande et prix",
+       "id": "2BACECO-eco-e1"
+      },
+      {
+       "t": "قانونا العرض والطلب وتوازن السوق",
+       "f": "Les lois de l'offre et de la demande et l'équilibre du marché",
+       "id": "2BACECO-eco-e2"
+      },
+      {
+       "t": "أنواع الأسواق: السلع والشغل والرساميل والصرف",
+       "f": "Les types de marchés : biens et services, travail, capitaux et changes",
+       "id": "2BACECO-eco-e3"
+      },
+      {
+       "t": "الأعوان الاقتصاديون والعمليات الاقتصادية",
+       "f": "Les agents économiques et leurs opérations",
+       "id": "2BACECO-eco-e4"
+      },
+      {
+       "t": "الدورة الاقتصادية في اقتصاد مغلق",
+       "f": "Le circuit économique en économie fermée",
+       "id": "2BACECO-eco-e5"
+      },
+      {
+       "t": "الدورة الاقتصادية في اقتصاد مفتوح",
+       "f": "Le circuit économique en économie ouverte",
+       "id": "2BACECO-eco-e6"
+      }
+     ]
+    },
+    {
+     "u": "I. Notions économiques de base : les agrégats",
+     "l": [
+      {
+       "t": "الناتج الداخلي الإجمالي: مقاربة الإنتاج",
+       "f": "Le PIB : l'optique de la production",
+       "id": "2BACECO-eco-e7"
+      },
+      {
+       "t": "الناتج الداخلي الإجمالي: مقاربتا الطلب والدخل",
+       "f": "Le PIB : les optiques de la demande et du revenu",
+       "id": "2BACECO-eco-e8"
+      },
+      {
+       "t": "الدخل الوطني الإجمالي والدخل الوطني الإجمالي المتاح",
+       "f": "Le revenu national brut et le revenu national brut disponible",
+       "id": "2BACECO-eco-e9"
+      },
+      {
+       "t": "الاستهلاك النهائي الوطني والادخار الوطني",
+       "f": "La consommation finale nationale et l'épargne nationale",
+       "id": "2BACECO-eco-e10"
+      },
+      {
+       "t": "الاستثمار والتكوين الإجمالي للرأسمال الثابت",
+       "f": "L'investissement et la formation brute de capital fixe (FBCF)",
+       "id": "2BACECO-eco-e11"
+      },
+      {
+       "t": "النسب الاقتصادية والأرقام الاستدلالية البسيطة",
+       "f": "Les ratios économiques et les indices simples",
+       "id": "2BACECO-eco-e12"
+      },
+      {
+       "t": "الأسعار الجارية والأسعار الثابتة ومعدل النمو",
+       "f": "Prix courants, prix constants et taux de croissance",
+       "id": "2BACECO-eco-e13"
+      },
+      {
+       "t": "حدود المحاسبة الوطنية",
+       "f": "Les limites de la comptabilité nationale",
+       "id": "2BACECO-eco-e14"
+      }
+     ]
+    },
+    {
+     "u": "II. L'intervention de l'État : la régulation par le marché et ses défaillances",
+     "l": [
+      {
+       "t": "المنافسة التامة والضبط بواسطة السوق",
+       "f": "La concurrence parfaite et la régulation par le marché",
+       "id": "2BACECO-eco-e15"
+      },
+      {
+       "t": "المنافسة غير التامة",
+       "f": "La concurrence imparfaite",
+       "id": "2BACECO-eco-e16"
+      },
+      {
+       "t": "ضبط سوق الشغل",
+       "f": "La régulation du marché du travail",
+       "id": "2BACECO-eco-e17"
+      },
+      {
+       "t": "التضخم: تعريفه وقياسه بالرقم الاستدلالي للأثمان عند الاستهلاك",
+       "f": "L'inflation : définition et mesure par l'indice des prix à la consommation",
+       "id": "2BACECO-eco-e18"
+      },
+      {
+       "t": "الأرقام الاستدلالية المركبة: لاسبير وباش وفيشر",
+       "f": "Les indices synthétiques : Laspeyres, Paasche et Fisher",
+       "id": "2BACECO-eco-e19"
+      },
+      {
+       "t": "أسباب التضخم ونتائجه",
+       "f": "Les causes et les conséquences de l'inflation",
+       "id": "2BACECO-eco-e20"
+      },
+      {
+       "t": "البطالة: تعريفها وأنواعها وقياسها",
+       "f": "Le chômage : définition, types et mesure",
+       "id": "2BACECO-eco-e21"
+      },
+      {
+       "t": "أسباب البطالة ونتائجها",
+       "f": "Les causes et les conséquences du chômage",
+       "id": "2BACECO-eco-e22"
+      }
+     ]
+    },
+    {
+     "u": "II. L'intervention de l'État : les politiques économiques",
+     "l": [
+      {
+       "t": "السياسة الاقتصادية: أنواعها والمربع السحري لكالدور",
+       "f": "La politique économique : types et carré magique de Kaldor",
+       "id": "2BACECO-eco-e23"
+      },
+      {
+       "t": "الكتلة النقدية ومجمعاتها ومقابلاتها",
+       "f": "La masse monétaire, ses agrégats et ses contreparties",
+       "id": "2BACECO-eco-e24"
+      },
+      {
+       "t": "النظام البنكي والمالي المغربي",
+       "f": "Le système bancaire et financier marocain",
+       "id": "2BACECO-eco-e25"
+      },
+      {
+       "t": "أدوات السياسة النقدية",
+       "f": "Les instruments de la politique monétaire",
+       "id": "2BACECO-eco-e26"
+      },
+      {
+       "t": "سياسة نقدية توسعية أو تقييدية: آثارها وحدودها",
+       "f": "Politique monétaire expansive ou restrictive : effets et limites",
+       "id": "2BACECO-eco-e27"
+      },
+      {
+       "t": "ميزانية الدولة: الموارد والنفقات",
+       "f": "Le budget de l'État : ressources et charges",
+       "id": "2BACECO-eco-e28"
+      },
+      {
+       "t": "قانون المالية وأرصدة الميزانية",
+       "f": "La loi de finances et les soldes budgétaires",
+       "id": "2BACECO-eco-e29"
+      },
+      {
+       "t": "سياسة الميزانية: الإنعاش والتقشف",
+       "f": "La politique budgétaire : relance et austérité",
+       "id": "2BACECO-eco-e30"
+      }
+     ]
+    },
+    {
+     "u": "III. Les échanges extérieurs : théories et mesure",
+     "l": [
+      {
+       "t": "الحمائية والتبادل الحر",
+       "f": "Protectionnisme et libre-échange",
+       "id": "2BACECO-eco-e31"
+      },
+      {
+       "t": "نظريات التبادل الدولي: سميث وريكاردو وهيكشر-أولين",
+       "f": "Les théories de l'échange international : Smith, Ricardo et Heckscher-Ohlin",
+       "id": "2BACECO-eco-e32"
+      },
+      {
+       "t": "الميزان التجاري",
+       "f": "La balance commerciale",
+       "id": "2BACECO-eco-e33"
+      },
+      {
+       "t": "ميزان الأداءات",
+       "f": "La balance des paiements",
+       "id": "2BACECO-eco-e34"
+      },
+      {
+       "t": "مؤشرات التجارة الخارجية: معدل التغطية وحدود التبادل",
+       "f": "Les indicateurs du commerce extérieur : taux de couverture et termes de l'échange",
+       "id": "2BACECO-eco-e35"
+      },
+      {
+       "t": "التقويم الخطي بطريقة المربعات الصغرى",
+       "f": "L'ajustement linéaire par les moindres carrés",
+       "id": "2BACECO-eco-e36"
+      }
+     ]
+    },
+    {
+     "u": "III. Les échanges extérieurs : l'économie mondiale et le Maroc",
+     "l": [
+      {
+       "t": "التكتلات الاقتصادية الجهوية",
+       "f": "Les blocs économiques régionaux",
+       "id": "2BACECO-eco-e37"
+      },
+      {
+       "t": "المنظمة العالمية للتجارة",
+       "f": "L'Organisation mondiale du commerce",
+       "id": "2BACECO-eco-e38"
+      },
+      {
+       "t": "المبادلات الخارجية للمغرب: الوضعية والآفاق",
+       "f": "Les échanges extérieurs du Maroc : situation et perspectives",
+       "id": "2BACECO-eco-e39"
+      }
+     ]
+    },
+    {
+     "u": "IV. Développement et perspectives",
+     "l": [
+      {
+       "t": "النمو والتنمية",
+       "f": "Croissance et développement",
+       "id": "2BACECO-eco-e40"
+      },
+      {
+       "t": "مؤشرات التخلف والتنمية البشرية",
+       "f": "Les indicateurs du sous-développement et du développement humain",
+       "id": "2BACECO-eco-e41"
+      },
+      {
+       "t": "النظريات المفسرة للتخلف",
+       "f": "Les théories explicatives du sous-développement",
+       "id": "2BACECO-eco-e42"
+      },
+      {
+       "t": "استراتيجيات التنمية",
+       "f": "Les stratégies de développement",
+       "id": "2BACECO-eco-e43"
+      },
+      {
+       "t": "الاختيارات القطاعية للمغرب",
+       "f": "Les choix sectoriels du Maroc",
+       "id": "2BACECO-eco-e44"
+      },
+      {
+       "t": "العولمة: مظاهرها وآثارها",
+       "f": "La mondialisation : manifestations et effets",
+       "id": "2BACECO-eco-e45"
+      },
+      {
+       "t": "استراتيجيات الاندماج في العولمة",
+       "f": "Les stratégies face à la mondialisation",
+       "id": "2BACECO-eco-e46"
+      },
+      {
+       "t": "الاقتصاد الجديد: تعريفه ونشأته ونتائجه",
+       "f": "La nouvelle économie : définition, origines et conséquences",
+       "id": "2BACECO-eco-e47"
+      }
+     ]
+    }
+   ]
+  },
+  "compta": {
+   "conf": "medium",
+   "units": [
+    {
+     "u": "Travaux de fin d'exercice : introduction",
+     "l": [
+      {
+       "t": "الجوانب القانونية لأشغال نهاية الدورة والمبادئ المحاسبية",
+       "f": "Aspect légal des travaux de fin d'exercice et principes comptables",
+       "id": "2BACECO-compta-e1"
+      },
+      {
+       "t": "مراحل الجرد: من الميزان قبل الجرد إلى الميزان بعد الجرد",
+       "f": "Les étapes de l'inventaire : de la balance avant à la balance après inventaire",
+       "id": "2BACECO-compta-e2"
+      }
+     ]
+    },
+    {
+     "u": "Travaux de fin d'exercice : les stocks",
+     "l": [
+      {
+       "t": "الجرد المتناوب وتغير المخزونات",
+       "f": "L'inventaire intermittent et la variation des stocks",
+       "id": "2BACECO-compta-e3"
+      },
+      {
+       "t": "التسوية المحاسبية للمخزونات",
+       "f": "La régularisation comptable des stocks",
+       "id": "2BACECO-compta-e4"
+      },
+      {
+       "t": "المشتريات المعاد بيعها والمشتريات المستهلكة",
+       "f": "Les achats revendus et les achats consommés",
+       "id": "2BACECO-compta-e5"
+      }
+     ]
+    },
+    {
+     "u": "Travaux de fin d'exercice : les amortissements",
+     "l": [
+      {
+       "t": "الاهتلاك: المفهوم والمصطلحات",
+       "f": "L'amortissement : notion et vocabulaire",
+       "id": "2BACECO-compta-e6"
+      },
+      {
+       "t": "الاهتلاك الثابت وجدول الاهتلاك",
+       "f": "L'amortissement constant et le tableau d'amortissement",
+       "id": "2BACECO-compta-e7"
+      },
+      {
+       "t": "الاهتلاك التناقصي",
+       "f": "L'amortissement dégressif",
+       "id": "2BACECO-compta-e8"
+      },
+      {
+       "t": "اهتلاك المستعقرات المنعدمة القيمة",
+       "f": "L'amortissement des immobilisations en non-valeurs",
+       "id": "2BACECO-compta-e9"
+      },
+      {
+       "t": "التسجيل المحاسبي للاهتلاكات",
+       "f": "La comptabilisation des amortissements",
+       "id": "2BACECO-compta-e10"
+      },
+      {
+       "t": "تفويت المستعقرات: حساب النتيجة",
+       "f": "La cession d'immobilisations : calcul du résultat de cession",
+       "id": "2BACECO-compta-e11"
+      },
+      {
+       "t": "تفويت المستعقرات: التسجيل والتسوية",
+       "f": "La cession d'immobilisations : comptabilisation et régularisation",
+       "id": "2BACECO-compta-e12"
+      }
+     ]
+    },
+    {
+     "u": "Travaux de fin d'exercice : les provisions",
+     "l": [
+      {
+       "t": "مفهوم المؤونات وأنواعها",
+       "f": "La notion de provision et les types de provisions",
+       "id": "2BACECO-compta-e13"
+      },
+      {
+       "t": "مؤونات نقص قيمة المستعقرات",
+       "f": "Les provisions pour dépréciation des immobilisations",
+       "id": "2BACECO-compta-e14"
+      },
+      {
+       "t": "مؤونات نقص قيمة المخزونات",
+       "f": "Les provisions pour dépréciation des stocks",
+       "id": "2BACECO-compta-e15"
+      },
+      {
+       "t": "الزبناء المشكوك في أدائهم ومؤونات نقص قيمة الديون",
+       "f": "Les clients douteux et les provisions pour dépréciation des créances",
+       "id": "2BACECO-compta-e16"
+      },
+      {
+       "t": "الديون غير القابلة للاستيفاء",
+       "f": "Les créances irrécouvrables",
+       "id": "2BACECO-compta-e17"
+      },
+      {
+       "t": "مؤونات نقص قيمة السندات وتفويتها",
+       "f": "Les provisions pour dépréciation des titres et leur cession",
+       "id": "2BACECO-compta-e18"
+      },
+      {
+       "t": "مؤونات المخاطر والتكاليف",
+       "f": "Les provisions pour risques et charges",
+       "id": "2BACECO-compta-e19"
+      }
+     ]
+    },
+    {
+     "u": "Travaux de fin d'exercice : les charges et les produits",
+     "l": [
+      {
+       "t": "التكاليف المعاينة مسبقا",
+       "f": "Les charges constatées d'avance",
+       "id": "2BACECO-compta-e20"
+      },
+      {
+       "t": "التكاليف الواجب أداؤها",
+       "f": "Les charges à payer",
+       "id": "2BACECO-compta-e21"
+      },
+      {
+       "t": "العائدات المعاينة مسبقا",
+       "f": "Les produits constatés d'avance",
+       "id": "2BACECO-compta-e22"
+      },
+      {
+       "t": "العائدات الواجب استلامها",
+       "f": "Les produits à recevoir",
+       "id": "2BACECO-compta-e23"
+      }
+     ]
+    },
+    {
+     "u": "Travaux de fin d'exercice : l'impôt sur les sociétés",
+     "l": [
+      {
+       "t": "الضريبة على الشركات: مجال التطبيق والحساب",
+       "f": "L'impôt sur les sociétés : champ d'application et calcul",
+       "id": "2BACECO-compta-e24"
+      },
+      {
+       "t": "الدفعات المقدمة وتسوية الضريبة على الشركات",
+       "f": "Les acomptes et la régularisation de l'impôt sur les sociétés",
+       "id": "2BACECO-compta-e25"
+      }
+     ]
+    },
+    {
+     "u": "Travaux de fin d'exercice : synthèse",
+     "l": [
+      {
+       "t": "قيود الجرد ودفتر الأستاذ والميزان بعد الجرد",
+       "f": "Écritures d'inventaire, grand livre et balance après inventaire",
+       "id": "2BACECO-compta-e26"
+      },
+      {
+       "t": "إعداد حساب العائدات والتكاليف",
+       "f": "L'établissement du compte de produits et charges (CPC)",
+       "id": "2BACECO-compta-e27"
+      },
+      {
+       "t": "إعداد الموازنة",
+       "f": "L'établissement du bilan",
+       "id": "2BACECO-compta-e28"
+      },
+      {
+       "t": "جداول المستعقرات والاهتلاكات والمؤونات",
+       "f": "Les tableaux des immobilisations, des amortissements et des provisions",
+       "id": "2BACECO-compta-e29"
+      }
+     ]
+    },
+    {
+     "u": "Analyse comptable : analyse du bilan",
+     "l": [
+      {
+       "t": "من الموازنة المحاسبية إلى الموازنة المالية: إعادة الترتيب والمعالجة",
+       "f": "Du bilan comptable au bilan financier : retraitements et reclassements",
+       "id": "2BACECO-compta-e30"
+      },
+      {
+       "t": "إعداد الموازنة المالية المختصرة",
+       "f": "L'établissement du bilan financier condensé",
+       "id": "2BACECO-compta-e31"
+      },
+      {
+       "t": "رأس المال المتداول السيولة ورأس المال المتداول الدائم",
+       "f": "Le fonds de roulement liquidité et le fonds de roulement permanent",
+       "id": "2BACECO-compta-e32"
+      },
+      {
+       "t": "نسب الاستقلالية المالية والتمويل الدائم",
+       "f": "Les ratios d'autonomie financière et de financement permanent",
+       "id": "2BACECO-compta-e33"
+      },
+      {
+       "t": "نسب الخزينة والملاءة",
+       "f": "Les ratios de trésorerie et de solvabilité",
+       "id": "2BACECO-compta-e34"
+      }
+     ]
+    },
+    {
+     "u": "Analyse comptable : analyse de l'exploitation",
+     "l": [
+      {
+       "t": "جدول تكوين النتائج",
+       "f": "Le tableau de formation des résultats (TFR)",
+       "id": "2BACECO-compta-e35"
+      },
+      {
+       "t": "قدرة التمويل الذاتي والتمويل الذاتي",
+       "f": "La capacité d'autofinancement (CAF) et l'autofinancement",
+       "id": "2BACECO-compta-e36"
+      },
+      {
+       "t": "التكاليف المتغيرة والتكاليف الثابتة",
+       "f": "Les charges variables et les charges fixes",
+       "id": "2BACECO-compta-e37"
+      },
+      {
+       "t": "جدول الاستغلال التفاضلي",
+       "f": "Le tableau d'exploitation différentiel",
+       "id": "2BACECO-compta-e38"
+      },
+      {
+       "t": "عتبة المردودية ونقطة التعادل",
+       "f": "Le seuil de rentabilité et le point mort",
+       "id": "2BACECO-compta-e39"
+      },
+      {
+       "t": "هامش الأمان ومؤشر الأمان",
+       "f": "La marge et l'indice de sécurité",
+       "id": "2BACECO-compta-e40"
+      }
+     ]
+    }
+   ]
+  },
+  "orga": {
+   "conf": "medium",
+   "units": [
+    {
+     "u": "I. La stratégie et la croissance",
+     "l": [
+      {
+       "t": "مفهوم الاستراتيجية وغايات المقاولة",
+       "f": "La notion de stratégie et les finalités de l'entreprise",
+       "id": "2BACECO-orga-e1"
+      },
+      {
+       "t": "التشخيص الاستراتيجي الداخلي والخارجي",
+       "f": "Le diagnostic stratégique interne et externe",
+       "id": "2BACECO-orga-e2"
+      },
+      {
+       "t": "التخطيط: الخطة الاستراتيجية والخطط العملية والميزانيات",
+       "f": "La planification : plan stratégique, plans opérationnels et budgets",
+       "id": "2BACECO-orga-e3"
+      },
+      {
+       "t": "التخصص والتنويع",
+       "f": "La spécialisation et la diversification",
+       "id": "2BACECO-orga-e4"
+      },
+      {
+       "t": "الاستعانة بالغير والاندماج العمودي",
+       "f": "L'impartition et l'intégration",
+       "id": "2BACECO-orga-e5"
+      },
+      {
+       "t": "تدويل المقاولة",
+       "f": "L'internationalisation",
+       "id": "2BACECO-orga-e6"
+      },
+      {
+       "t": "نمو المقاولة: تعريفه وقياسه",
+       "f": "La croissance de l'entreprise : définition et mesure",
+       "id": "2BACECO-orga-e7"
+      },
+      {
+       "t": "النمو الداخلي والنمو الخارجي",
+       "f": "La croissance interne et la croissance externe",
+       "id": "2BACECO-orga-e8"
+      },
+      {
+       "t": "تركز المقاولات: أسبابه وأشكاله",
+       "f": "La concentration des entreprises : causes et formes",
+       "id": "2BACECO-orga-e9"
+      },
+      {
+       "t": "نتائج تركز المقاولات",
+       "f": "Les conséquences de la concentration",
+       "id": "2BACECO-orga-e10"
+      }
+     ]
+    },
+    {
+     "u": "II. La gestion des ressources humaines",
+     "l": [
+      {
+       "t": "رهانات تدبير الموارد البشرية ومجالاته",
+       "f": "Les enjeux et les domaines de la gestion des ressources humaines",
+       "id": "2BACECO-orga-e11"
+      },
+      {
+       "t": "النظريات الكلاسيكية: تايلور وفايول",
+       "f": "Les théories classiques : Taylor et Fayol",
+       "id": "2BACECO-orga-e12"
+      },
+      {
+       "t": "مدرسة العلاقات الإنسانية والتحفيز: مايو وماسلو وهرزبرغ",
+       "f": "Relations humaines et motivation : Mayo, Maslow et Herzberg",
+       "id": "2BACECO-orga-e13"
+      },
+      {
+       "t": "أساليب القيادة: ليكرت",
+       "f": "Les styles de commandement : Likert",
+       "id": "2BACECO-orga-e14"
+      },
+      {
+       "t": "التواصل الداخلي",
+       "f": "La communication interne",
+       "id": "2BACECO-orga-e15"
+      },
+      {
+       "t": "التوظيف: تحديد الحاجيات ووسائل التوظيف",
+       "f": "Le recrutement : besoins et moyens",
+       "id": "2BACECO-orga-e16"
+      },
+      {
+       "t": "التوظيف: الانتقاء والإدماج",
+       "f": "Le recrutement : sélection et intégration",
+       "id": "2BACECO-orga-e17"
+      },
+      {
+       "t": "التكوين ومخطط التكوين",
+       "f": "La formation et le plan de formation",
+       "id": "2BACECO-orga-e18"
+      },
+      {
+       "t": "تدبير المسار المهني: المقابلة السنوية وحصيلة الكفاءات",
+       "f": "La gestion des carrières : entretien annuel et bilan de compétences",
+       "id": "2BACECO-orga-e19"
+      },
+      {
+       "t": "المخطط الاجتماعي",
+       "f": "Le plan social",
+       "id": "2BACECO-orga-e20"
+      },
+      {
+       "t": "الأجرة: الأهداف والإكراهات والأشكال",
+       "f": "La rémunération : objectifs, contraintes et formes",
+       "id": "2BACECO-orga-e21"
+      },
+      {
+       "t": "مشاركة الأجراء في النتائج",
+       "f": "La participation des salariés aux résultats",
+       "id": "2BACECO-orga-e22"
+      }
+     ]
+    },
+    {
+     "u": "III. La réalisation d'un projet",
+     "l": [
+      {
+       "t": "تعريف المشروع: الأهداف والإكراهات وفريق العمل",
+       "f": "La définition du projet : objectifs, contraintes et équipe",
+       "id": "2BACECO-orga-e23"
+      },
+      {
+       "t": "تصميم المشروع: التقسيم إلى مراحل والمساطر الإدارية",
+       "f": "La conception du projet : découpage en phases et démarches administratives",
+       "id": "2BACECO-orga-e24"
+      },
+      {
+       "t": "جدولة المشروع: مخطط غانت",
+       "f": "L'ordonnancement du projet : le diagramme de Gantt",
+       "id": "2BACECO-orga-e25"
+      },
+      {
+       "t": "جدولة المشروع: شبكة بيرت",
+       "f": "L'ordonnancement du projet : le réseau PERT",
+       "id": "2BACECO-orga-e26"
+      },
+      {
+       "t": "تتبع المشروع: التنسيق والتكاليف والمراقبة والتقييم",
+       "f": "Le suivi du projet : coordination, coûts, contrôle et évaluation",
+       "id": "2BACECO-orga-e27"
+      },
+      {
+       "t": "تطبيقات: تنظيم رحلة أو أبواب مفتوحة أو ندوة",
+       "f": "Cas pratiques : organiser un voyage, des portes ouvertes ou un séminaire",
+       "id": "2BACECO-orga-e28"
+      }
+     ]
+    }
+   ]
+  },
+  "droit": {
+   "conf": "low",
+   "units": [
+    {
+     "u": "Les sociétés commerciales",
+     "l": [
+      {
+       "t": "عقد الشركة: أركانه وشروطه",
+       "f": "Le contrat de société : éléments et conditions",
+       "id": "2BACECO-droit-e1"
+      },
+      {
+       "t": "الشخصية المعنوية للشركة وآثارها",
+       "f": "La personnalité morale de la société et ses effets",
+       "id": "2BACECO-droit-e2"
+      },
+      {
+       "t": "تصنيف الشركات: شركات الأشخاص وشركات الأموال",
+       "f": "La classification des sociétés : sociétés de personnes et de capitaux",
+       "id": "2BACECO-droit-e3"
+      },
+      {
+       "t": "شركة التضامن وشركة التوصية",
+       "f": "La société en nom collectif et la société en commandite",
+       "id": "2BACECO-droit-e4"
+      },
+      {
+       "t": "الشركة ذات المسؤولية المحدودة",
+       "f": "La société à responsabilité limitée (SARL)",
+       "id": "2BACECO-droit-e5"
+      },
+      {
+       "t": "شركة المساهمة: التأسيس والأسهم",
+       "f": "La société anonyme : constitution et actions",
+       "id": "2BACECO-droit-e6"
+      },
+      {
+       "t": "شركة المساهمة: التسيير والمراقبة",
+       "f": "La société anonyme : administration et contrôle",
+       "id": "2BACECO-droit-e7"
+      },
+      {
+       "t": "حل الشركة وتصفيتها",
+       "f": "La dissolution et la liquidation de la société",
+       "id": "2BACECO-droit-e8"
+      }
+     ]
+    },
+    {
+     "u": "Les instruments de paiement et de crédit",
+     "l": [
+      {
+       "t": "الكمبيالة: شروط إنشائها وبياناتها",
+       "f": "La lettre de change : création et mentions obligatoires",
+       "id": "2BACECO-droit-e9"
+      },
+      {
+       "t": "الكمبيالة: التظهير والقبول والضمان والأداء",
+       "f": "La lettre de change : endossement, acceptation, aval et paiement",
+       "id": "2BACECO-droit-e10"
+      },
+      {
+       "t": "السند لأمر",
+       "f": "Le billet à ordre",
+       "id": "2BACECO-droit-e11"
+      },
+      {
+       "t": "الشيك: شروطه وأداؤه وانعدام المؤونة",
+       "f": "Le chèque : conditions, paiement et défaut de provision",
+       "id": "2BACECO-droit-e12"
+      }
+     ]
+    },
+    {
+     "u": "Le droit du travail",
+     "l": [
+      {
+       "t": "مدونة الشغل ومجال تطبيقها",
+       "f": "Le Code du travail et son champ d'application",
+       "id": "2BACECO-droit-e13"
+      },
+      {
+       "t": "عقد الشغل: إبرامه وأنواعه",
+       "f": "Le contrat de travail : conclusion et types",
+       "id": "2BACECO-droit-e14"
+      },
+      {
+       "t": "التزامات الأجير والمشغل",
+       "f": "Les obligations du salarié et de l'employeur",
+       "id": "2BACECO-droit-e15"
+      },
+      {
+       "t": "مدة الشغل والراحة والعطل",
+       "f": "La durée du travail, les repos et les congés",
+       "id": "2BACECO-droit-e16"
+      },
+      {
+       "t": "إنهاء عقد الشغل وآثاره",
+       "f": "La rupture du contrat de travail et ses effets",
+       "id": "2BACECO-droit-e17"
+      },
+      {
+       "t": "التمثيل المهني والنقابي للأجراء",
+       "f": "La représentation professionnelle et syndicale des salariés",
+       "id": "2BACECO-droit-e18"
+      },
+      {
+       "t": "نزاعات الشغل الفردية والجماعية",
+       "f": "Les conflits individuels et collectifs du travail",
+       "id": "2BACECO-droit-e19"
+      },
+      {
+       "t": "الضمان الاجتماعي وحوادث الشغل",
+       "f": "La sécurité sociale et les accidents du travail",
+       "id": "2BACECO-droit-e20"
+      }
+     ]
+    },
+    {
+     "u": "Le droit fiscal",
+     "l": [
+      {
+       "t": "مفهوم الضريبة وتصنيفها",
+       "f": "La notion d'impôt et la classification des impôts",
+       "id": "2BACECO-droit-e21"
+      },
+      {
+       "t": "الضريبة على الدخل",
+       "f": "L'impôt sur le revenu",
+       "id": "2BACECO-droit-e22"
+      },
+      {
+       "t": "الضريبة على الشركات",
+       "f": "L'impôt sur les sociétés",
+       "id": "2BACECO-droit-e23"
+      },
+      {
+       "t": "الضريبة على القيمة المضافة",
+       "f": "La taxe sur la valeur ajoutée",
+       "id": "2BACECO-droit-e24"
+      }
+     ]
+    }
+   ]
+  },
+  "infogestion": {
+   "conf": "low",
+   "units": [
+    {
+     "u": "Le tableur : fonctions avancées",
+     "l": [
+      {
+       "t": "دوال البحث في الجداول",
+       "f": "Les fonctions de recherche",
+       "id": "2BACECO-infogestion-e1"
+      },
+      {
+       "t": "دوال التاريخ والنصوص",
+       "f": "Les fonctions de date et de texte",
+       "id": "2BACECO-infogestion-e2"
+      },
+      {
+       "t": "الدوال المالية: القروض والتوظيفات",
+       "f": "Les fonctions financières : emprunts et placements",
+       "id": "2BACECO-infogestion-e3"
+      },
+      {
+       "t": "ترتيب المعطيات وتصفيتها",
+       "f": "Le tri et le filtrage des données",
+       "id": "2BACECO-infogestion-e4"
+      },
+      {
+       "t": "الجداول المحورية",
+       "f": "Les tableaux croisés dynamiques",
+       "id": "2BACECO-infogestion-e5"
+      },
+      {
+       "t": "تطبيق: جدول الاهتلاك",
+       "f": "Application : le tableau d'amortissement",
+       "id": "2BACECO-infogestion-e6"
+      },
+      {
+       "t": "تطبيق: عتبة المردودية والمحاكاة",
+       "f": "Application : seuil de rentabilité et simulation",
+       "id": "2BACECO-infogestion-e7"
+      }
+     ]
+    },
+    {
+     "u": "Conception d'une base de données",
+     "l": [
+      {
+       "t": "مفهوم قاعدة المعطيات ونظام تدبيرها",
+       "f": "La notion de base de données et de SGBD",
+       "id": "2BACECO-infogestion-e8"
+      },
+      {
+       "t": "قاموس المعطيات وقواعد التدبير",
+       "f": "Le dictionnaire de données et les règles de gestion",
+       "id": "2BACECO-infogestion-e9"
+      },
+      {
+       "t": "النموذج المفاهيمي للمعطيات: الكيانات والعلاقات",
+       "f": "Le modèle conceptuel des données : entités et associations",
+       "id": "2BACECO-infogestion-e10"
+      },
+      {
+       "t": "الأصليات",
+       "f": "Les cardinalités",
+       "id": "2BACECO-infogestion-e11"
+      },
+      {
+       "t": "المرور إلى النموذج المنطقي العلائقي",
+       "f": "Le passage au modèle logique relationnel",
+       "id": "2BACECO-infogestion-e12"
+      }
+     ]
+    },
+    {
+     "u": "Réalisation d'une base de données",
+     "l": [
+      {
+       "t": "إنشاء الجداول والمفاتيح",
+       "f": "La création des tables et des clés",
+       "id": "2BACECO-infogestion-e13"
+      },
+      {
+       "t": "العلاقات بين الجداول والتكامل المرجعي",
+       "f": "Les relations entre tables et l'intégrité référentielle",
+       "id": "2BACECO-infogestion-e14"
+      },
+      {
+       "t": "استعلامات الانتقاء",
+       "f": "Les requêtes de sélection",
+       "id": "2BACECO-infogestion-e15"
+      },
+      {
+       "t": "الاستعلامات الحسابية والتجميعية",
+       "f": "Les requêtes de calcul et de regroupement",
+       "id": "2BACECO-infogestion-e16"
+      },
+      {
+       "t": "الاستمارات",
+       "f": "Les formulaires",
+       "id": "2BACECO-infogestion-e17"
+      },
+      {
+       "t": "التقارير",
+       "f": "Les états",
+       "id": "2BACECO-infogestion-e18"
+      }
+     ]
+    },
+    {
+     "u": "Les logiciels de gestion",
+     "l": [
+      {
+       "t": "برنامج المحاسبة: إنشاء الملف والحسابات",
+       "f": "Le logiciel de comptabilité : créer le dossier et les comptes",
+       "id": "2BACECO-infogestion-e19"
+      },
+      {
+       "t": "برنامج المحاسبة: إدخال القيود وطبع القوائم",
+       "f": "Le logiciel de comptabilité : saisir les écritures et éditer les états",
+       "id": "2BACECO-infogestion-e20"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "2BACSGC": {
+  "compta": {
+   "conf": "medium",
+   "units": [
+    {
+     "u": "Travaux de fin d'exercice : introduction",
+     "l": [
+      {
+       "t": "الجوانب القانونية لأشغال نهاية الدورة والمبادئ المحاسبية",
+       "f": "Aspect légal des travaux de fin d'exercice et principes comptables",
+       "id": "2BACSGC-compta-e1"
+      },
+      {
+       "t": "مراحل الجرد: من الميزان قبل الجرد إلى الميزان بعد الجرد",
+       "f": "Les étapes de l'inventaire : de la balance avant à la balance après inventaire",
+       "id": "2BACSGC-compta-e2"
+      }
+     ]
+    },
+    {
+     "u": "Travaux de fin d'exercice : les stocks",
+     "l": [
+      {
+       "t": "الجرد المتناوب وتغير المخزونات",
+       "f": "L'inventaire intermittent et la variation des stocks",
+       "id": "2BACSGC-compta-e3"
+      },
+      {
+       "t": "التسوية المحاسبية للمخزونات",
+       "f": "La régularisation comptable des stocks",
+       "id": "2BACSGC-compta-e4"
+      },
+      {
+       "t": "المشتريات المعاد بيعها والمشتريات المستهلكة",
+       "f": "Les achats revendus et les achats consommés",
+       "id": "2BACSGC-compta-e5"
+      }
+     ]
+    },
+    {
+     "u": "Travaux de fin d'exercice : les amortissements",
+     "l": [
+      {
+       "t": "الاهتلاك: المفهوم والمصطلحات",
+       "f": "L'amortissement : notion et vocabulaire",
+       "id": "2BACSGC-compta-e6"
+      },
+      {
+       "t": "الاهتلاك الثابت وجدول الاهتلاك",
+       "f": "L'amortissement constant et le tableau d'amortissement",
+       "id": "2BACSGC-compta-e7"
+      },
+      {
+       "t": "الاهتلاك التناقصي",
+       "f": "L'amortissement dégressif",
+       "id": "2BACSGC-compta-e8"
+      },
+      {
+       "t": "اهتلاك المستعقرات المنعدمة القيمة",
+       "f": "L'amortissement des immobilisations en non-valeurs",
+       "id": "2BACSGC-compta-e9"
+      },
+      {
+       "t": "التسجيل المحاسبي للاهتلاكات",
+       "f": "La comptabilisation des amortissements",
+       "id": "2BACSGC-compta-e10"
+      },
+      {
+       "t": "تفويت المستعقرات: حساب النتيجة",
+       "f": "La cession d'immobilisations : calcul du résultat de cession",
+       "id": "2BACSGC-compta-e11"
+      },
+      {
+       "t": "تفويت المستعقرات: التسجيل والتسوية",
+       "f": "La cession d'immobilisations : comptabilisation et régularisation",
+       "id": "2BACSGC-compta-e12"
+      }
+     ]
+    },
+    {
+     "u": "Travaux de fin d'exercice : les provisions",
+     "l": [
+      {
+       "t": "مفهوم المؤونات وأنواعها",
+       "f": "La notion de provision et les types de provisions",
+       "id": "2BACSGC-compta-e13"
+      },
+      {
+       "t": "مؤونات نقص قيمة المستعقرات",
+       "f": "Les provisions pour dépréciation des immobilisations",
+       "id": "2BACSGC-compta-e14"
+      },
+      {
+       "t": "مؤونات نقص قيمة المخزونات",
+       "f": "Les provisions pour dépréciation des stocks",
+       "id": "2BACSGC-compta-e15"
+      },
+      {
+       "t": "الزبناء المشكوك في أدائهم ومؤونات نقص قيمة الديون",
+       "f": "Les clients douteux et les provisions pour dépréciation des créances",
+       "id": "2BACSGC-compta-e16"
+      },
+      {
+       "t": "الديون غير القابلة للاستيفاء",
+       "f": "Les créances irrécouvrables",
+       "id": "2BACSGC-compta-e17"
+      },
+      {
+       "t": "مؤونات نقص قيمة السندات وتفويتها",
+       "f": "Les provisions pour dépréciation des titres et leur cession",
+       "id": "2BACSGC-compta-e18"
+      },
+      {
+       "t": "مؤونات المخاطر والتكاليف",
+       "f": "Les provisions pour risques et charges",
+       "id": "2BACSGC-compta-e19"
+      }
+     ]
+    },
+    {
+     "u": "Travaux de fin d'exercice : les charges et les produits",
+     "l": [
+      {
+       "t": "التكاليف المعاينة مسبقا",
+       "f": "Les charges constatées d'avance",
+       "id": "2BACSGC-compta-e20"
+      },
+      {
+       "t": "التكاليف الواجب أداؤها",
+       "f": "Les charges à payer",
+       "id": "2BACSGC-compta-e21"
+      },
+      {
+       "t": "العائدات المعاينة مسبقا",
+       "f": "Les produits constatés d'avance",
+       "id": "2BACSGC-compta-e22"
+      },
+      {
+       "t": "العائدات الواجب استلامها",
+       "f": "Les produits à recevoir",
+       "id": "2BACSGC-compta-e23"
+      }
+     ]
+    },
+    {
+     "u": "Travaux de fin d'exercice : l'impôt sur les sociétés",
+     "l": [
+      {
+       "t": "الضريبة على الشركات: مجال التطبيق والحساب",
+       "f": "L'impôt sur les sociétés : champ d'application et calcul",
+       "id": "2BACSGC-compta-e24"
+      },
+      {
+       "t": "الدفعات المقدمة وتسوية الضريبة على الشركات",
+       "f": "Les acomptes et la régularisation de l'impôt sur les sociétés",
+       "id": "2BACSGC-compta-e25"
+      }
+     ]
+    },
+    {
+     "u": "Présentation des états de synthèse",
+     "l": [
+      {
+       "t": "قيود تحديد النتائج",
+       "f": "Les écritures de détermination des résultats",
+       "id": "2BACSGC-compta-e26"
+      },
+      {
+       "t": "حساب العائدات والتكاليف",
+       "f": "Le compte de produits et charges (CPC)",
+       "id": "2BACSGC-compta-e27"
+      },
+      {
+       "t": "الموازنة بعد الجرد",
+       "f": "Le bilan après inventaire",
+       "id": "2BACSGC-compta-e28"
+      },
+      {
+       "t": "جدول تكوين النتائج",
+       "f": "Le tableau de formation des résultats (TFR)",
+       "id": "2BACSGC-compta-e29"
+      },
+      {
+       "t": "قدرة التمويل الذاتي والتمويل الذاتي",
+       "f": "La capacité d'autofinancement (CAF) et l'autofinancement",
+       "id": "2BACSGC-compta-e30"
+      },
+      {
+       "t": "جدول التمويل: تلخيص كتل الموازنة",
+       "f": "Le tableau de financement : la synthèse des masses du bilan",
+       "id": "2BACSGC-compta-e31"
+      },
+      {
+       "t": "جدول التمويل: الاستخدامات والموارد",
+       "f": "Le tableau de financement : les emplois et les ressources",
+       "id": "2BACSGC-compta-e32"
+      },
+      {
+       "t": "قائمة المعلومات التكميلية",
+       "f": "L'état des informations complémentaires (ETIC)",
+       "id": "2BACSGC-compta-e33"
+      }
+     ]
+    },
+    {
+     "u": "Opérations financières à long terme",
+     "l": [
+      {
+       "t": "الدفعات الثابتة: القيمة المكتسبة",
+       "f": "Les annuités constantes : la valeur acquise",
+       "id": "2BACSGC-compta-e34"
+      },
+      {
+       "t": "الدفعات الثابتة: القيمة الحالية",
+       "f": "Les annuités constantes : la valeur actuelle",
+       "id": "2BACSGC-compta-e35"
+      },
+      {
+       "t": "القروض غير المجزأة بدفعات ثابتة",
+       "f": "Les emprunts indivis à annuités constantes",
+       "id": "2BACSGC-compta-e36"
+      },
+      {
+       "t": "القروض غير المجزأة باستهلاكات ثابتة",
+       "f": "Les emprunts indivis à amortissements constants",
+       "id": "2BACSGC-compta-e37"
+      },
+      {
+       "t": "اختيار الاستثمارات: التدفقات الصافية للخزينة",
+       "f": "Le choix des investissements : les flux nets de trésorerie",
+       "id": "2BACSGC-compta-e38"
+      },
+      {
+       "t": "القيمة الحالية الصافية",
+       "f": "La valeur actuelle nette (VAN)",
+       "id": "2BACSGC-compta-e39"
+      },
+      {
+       "t": "معدل المردودية الداخلي",
+       "f": "Le taux interne de rentabilité (TIR)",
+       "id": "2BACSGC-compta-e40"
+      }
+     ]
+    },
+    {
+     "u": "Analyse comptable : analyse du bilan",
+     "l": [
+      {
+       "t": "من الموازنة المحاسبية إلى الموازنة المالية: إعادة الترتيب والمعالجة",
+       "f": "Du bilan comptable au bilan financier : retraitements et reclassements",
+       "id": "2BACSGC-compta-e41"
+      },
+      {
+       "t": "إعداد الموازنة المالية المختصرة",
+       "f": "L'établissement du bilan financier condensé",
+       "id": "2BACSGC-compta-e42"
+      },
+      {
+       "t": "رأس المال المتداول",
+       "f": "Le fonds de roulement",
+       "id": "2BACSGC-compta-e43"
+      },
+      {
+       "t": "نسب التمويل",
+       "f": "Les ratios de financement",
+       "id": "2BACSGC-compta-e44"
+      },
+      {
+       "t": "نسب الخزينة والملاءة",
+       "f": "Les ratios de trésorerie et de solvabilité",
+       "id": "2BACSGC-compta-e45"
+      }
+     ]
+    },
+    {
+     "u": "Analyse comptable : analyse de l'exploitation",
+     "l": [
+      {
+       "t": "التكاليف المتغيرة والتكاليف الثابتة وجدول الاستغلال التفاضلي",
+       "f": "Charges variables, charges fixes et tableau d'exploitation différentiel",
+       "id": "2BACSGC-compta-e46"
+      },
+      {
+       "t": "عتبة المردودية ونقطة التعادل",
+       "f": "Le seuil de rentabilité et le point mort",
+       "id": "2BACSGC-compta-e47"
+      },
+      {
+       "t": "مؤشر الأمان",
+       "f": "L'indice de sécurité",
+       "id": "2BACSGC-compta-e48"
+      },
+      {
+       "t": "دوران المخزونات",
+       "f": "La rotation des stocks",
+       "id": "2BACSGC-compta-e49"
+      },
+      {
+       "t": "مدة ائتمان الزبناء والموردين",
+       "f": "Les durées du crédit clients et du crédit fournisseurs",
+       "id": "2BACSGC-compta-e50"
+      }
+     ]
+    },
+    {
+     "u": "Comptabilité analytique d'exploitation",
+     "l": [
+      {
+       "t": "المحاسبة التحليلية: أهدافها وتراتبية التكاليف",
+       "f": "La comptabilité analytique : objectifs et hiérarchie des coûts",
+       "id": "2BACSGC-compta-e51"
+      },
+      {
+       "t": "من تكاليف المحاسبة العامة إلى تكاليف المحاسبة التحليلية",
+       "f": "Des charges de la comptabilité générale aux charges de la comptabilité analytique",
+       "id": "2BACSGC-compta-e52"
+      },
+      {
+       "t": "التكاليف المباشرة وغير المباشرة ومراكز التحليل",
+       "f": "Charges directes, charges indirectes et centres d'analyse",
+       "id": "2BACSGC-compta-e53"
+      },
+      {
+       "t": "التوزيع الأولي للتكاليف غير المباشرة",
+       "f": "La répartition primaire des charges indirectes",
+       "id": "2BACSGC-compta-e54"
+      },
+      {
+       "t": "التوزيع الثانوي والخدمات المتبادلة",
+       "f": "La répartition secondaire et les prestations réciproques",
+       "id": "2BACSGC-compta-e55"
+      },
+      {
+       "t": "وحدات القياس وتكلفة وحدة القياس",
+       "f": "Les unités d'œuvre et leur coût",
+       "id": "2BACSGC-compta-e56"
+      },
+      {
+       "t": "تكلفة الشراء",
+       "f": "Le coût d'achat",
+       "id": "2BACSGC-compta-e57"
+      },
+      {
+       "t": "الجرد الدائم: التكلفة المتوسطة المرجحة",
+       "f": "L'inventaire permanent : le coût moyen unitaire pondéré (CMUP)",
+       "id": "2BACSGC-compta-e58"
+      },
+      {
+       "t": "الجرد الدائم: الوارد أولا الصادر أولا",
+       "f": "L'inventaire permanent : premier entré, premier sorti (PEPS)",
+       "id": "2BACSGC-compta-e59"
+      },
+      {
+       "t": "تكلفة الإنتاج",
+       "f": "Le coût de production",
+       "id": "2BACSGC-compta-e60"
+      },
+      {
+       "t": "سعر التكلفة والنتيجة التحليلية",
+       "f": "Le coût de revient et le résultat analytique",
+       "id": "2BACSGC-compta-e61"
+      },
+      {
+       "t": "توافق النتيجتين التحليلية والعامة",
+       "f": "La concordance des résultats analytique et général",
+       "id": "2BACSGC-compta-e62"
+      }
+     ]
+    }
+   ]
+  },
+  "orga": {
+   "conf": "low",
+   "units": [
+    {
+     "u": "I. La démarche stratégique",
+     "l": [
+      {
+       "t": "مفهوم الاستراتيجية ومستوياتها",
+       "f": "La notion de stratégie et ses niveaux",
+       "id": "2BACSGC-orga-e1"
+      },
+      {
+       "t": "الغايات الاقتصادية والاجتماعية للمقاولة",
+       "f": "Les finalités économiques et sociales de l'entreprise",
+       "id": "2BACSGC-orga-e2"
+      },
+      {
+       "t": "التشخيص الداخلي: نقط القوة ونقط الضعف",
+       "f": "Le diagnostic interne : forces et faiblesses",
+       "id": "2BACSGC-orga-e3"
+      },
+      {
+       "t": "التشخيص الخارجي: الفرص والتهديدات",
+       "f": "Le diagnostic externe : opportunités et menaces",
+       "id": "2BACSGC-orga-e4"
+      },
+      {
+       "t": "الخطة الاستراتيجية والخطط العملية",
+       "f": "Le plan stratégique et les plans opérationnels",
+       "id": "2BACSGC-orga-e5"
+      },
+      {
+       "t": "الميزانيات التقديرية ومراقبة الإنجاز",
+       "f": "Les budgets et le contrôle des réalisations",
+       "id": "2BACSGC-orga-e6"
+      }
+     ]
+    },
+    {
+     "u": "I. Les options stratégiques",
+     "l": [
+      {
+       "t": "استراتيجية التخصص",
+       "f": "La stratégie de spécialisation",
+       "id": "2BACSGC-orga-e7"
+      },
+      {
+       "t": "استراتيجية التنويع",
+       "f": "La stratégie de diversification",
+       "id": "2BACSGC-orga-e8"
+      },
+      {
+       "t": "الاستعانة بالغير: المناولة والشراكة والامتياز",
+       "f": "L'impartition : sous-traitance, partenariat et franchise",
+       "id": "2BACSGC-orga-e9"
+      },
+      {
+       "t": "استراتيجية الاندماج العمودي",
+       "f": "La stratégie d'intégration verticale",
+       "id": "2BACSGC-orga-e10"
+      },
+      {
+       "t": "استراتيجية التدويل وأشكالها",
+       "f": "La stratégie d'internationalisation et ses formes",
+       "id": "2BACSGC-orga-e11"
+      }
+     ]
+    },
+    {
+     "u": "I. La croissance et la concentration",
+     "l": [
+      {
+       "t": "نمو المقاولة: المفهوم ومؤشرات القياس",
+       "f": "La croissance de l'entreprise : notion et indicateurs de mesure",
+       "id": "2BACSGC-orga-e12"
+      },
+      {
+       "t": "حساب معدلات النمو وتمثيلها وتحليلها",
+       "f": "Le calcul, la représentation et l'analyse des taux de croissance",
+       "id": "2BACSGC-orga-e13"
+      },
+      {
+       "t": "النمو الداخلي: مزاياه وحدوده",
+       "f": "La croissance interne : avantages et limites",
+       "id": "2BACSGC-orga-e14"
+      },
+      {
+       "t": "النمو الخارجي: الاندماج والضم والمساهمة",
+       "f": "La croissance externe : fusion, absorption et prise de participation",
+       "id": "2BACSGC-orga-e15"
+      },
+      {
+       "t": "التركز الأفقي والعمودي والتكتلي",
+       "f": "La concentration horizontale, verticale et conglomérale",
+       "id": "2BACSGC-orga-e16"
+      },
+      {
+       "t": "نتائج تركز المقاولات",
+       "f": "Les conséquences de la concentration",
+       "id": "2BACSGC-orga-e17"
+      }
+     ]
+    },
+    {
+     "u": "II. La gestion des ressources humaines : enjeux et relations humaines",
+     "l": [
+      {
+       "t": "رهانات تدبير الموارد البشرية",
+       "f": "Les enjeux de la gestion des ressources humaines",
+       "id": "2BACSGC-orga-e18"
+      },
+      {
+       "t": "مجالات تدبير الموارد البشرية",
+       "f": "Les domaines de la gestion des ressources humaines",
+       "id": "2BACSGC-orga-e19"
+      },
+      {
+       "t": "التنظيم العلمي والإداري للعمل: تايلور وفايول",
+       "f": "L'organisation scientifique et administrative du travail : Taylor et Fayol",
+       "id": "2BACSGC-orga-e20"
+      },
+      {
+       "t": "مدرسة العلاقات الإنسانية: مايو",
+       "f": "L'école des relations humaines : Mayo",
+       "id": "2BACSGC-orga-e21"
+      },
+      {
+       "t": "نظريات التحفيز: ماسلو وهرزبرغ",
+       "f": "Les théories de la motivation : Maslow et Herzberg",
+       "id": "2BACSGC-orga-e22"
+      },
+      {
+       "t": "أساليب القيادة: ليكرت",
+       "f": "Les styles de commandement : Likert",
+       "id": "2BACSGC-orga-e23"
+      },
+      {
+       "t": "التواصل الداخلي: أشكاله ووسائله",
+       "f": "La communication interne : formes et moyens",
+       "id": "2BACSGC-orga-e24"
+      }
+     ]
+    },
+    {
+     "u": "II. La gestion des ressources humaines : emploi et compétences",
+     "l": [
+      {
+       "t": "التدبير التوقعي للشغل والكفاءات",
+       "f": "La gestion prévisionnelle des emplois et des compétences",
+       "id": "2BACSGC-orga-e25"
+      },
+      {
+       "t": "تحديد حاجيات التوظيف ومواصفات المنصب",
+       "f": "Les besoins de recrutement et le profil de poste",
+       "id": "2BACSGC-orga-e26"
+      },
+      {
+       "t": "وسائل التوظيف الداخلي والخارجي",
+       "f": "Les moyens de recrutement interne et externe",
+       "id": "2BACSGC-orga-e27"
+      },
+      {
+       "t": "انتقاء المترشحين وإدماجهم",
+       "f": "La sélection et l'intégration des candidats",
+       "id": "2BACSGC-orga-e28"
+      },
+      {
+       "t": "التكوين: الأهداف والكيفيات",
+       "f": "La formation : objectifs et modalités",
+       "id": "2BACSGC-orga-e29"
+      },
+      {
+       "t": "مخطط التكوين وتقييمه",
+       "f": "Le plan de formation et son évaluation",
+       "id": "2BACSGC-orga-e30"
+      },
+      {
+       "t": "تقييم الأجراء وتدبير المسار المهني",
+       "f": "L'évaluation du personnel et la gestion des carrières",
+       "id": "2BACSGC-orga-e31"
+      },
+      {
+       "t": "المخطط الاجتماعي وبدائل التسريح",
+       "f": "Le plan social et les alternatives au licenciement",
+       "id": "2BACSGC-orga-e32"
+      }
+     ]
+    },
+    {
+     "u": "II. La gestion des ressources humaines : la rémunération",
+     "l": [
+      {
+       "t": "الأجرة: الأهداف والإكراهات",
+       "f": "La rémunération : objectifs et contraintes",
+       "id": "2BACSGC-orga-e33"
+      },
+      {
+       "t": "أشكال الأجرة: حسب الوقت والمردودية",
+       "f": "Les formes de rémunération : au temps et au rendement",
+       "id": "2BACSGC-orga-e34"
+      },
+      {
+       "t": "المشاركة في النتائج والامتيازات الاجتماعية",
+       "f": "La participation aux résultats et les avantages sociaux",
+       "id": "2BACSGC-orga-e35"
+      }
+     ]
+    },
+    {
+     "u": "III. La réalisation d'un projet",
+     "l": [
+      {
+       "t": "تعريف المشروع: الأهداف والإكراهات وفريق العمل",
+       "f": "La définition du projet : objectifs, contraintes et équipe",
+       "id": "2BACSGC-orga-e36"
+      },
+      {
+       "t": "تصميم المشروع: التقسيم إلى مراحل والمساطر الإدارية",
+       "f": "La conception du projet : découpage en phases et démarches administratives",
+       "id": "2BACSGC-orga-e37"
+      },
+      {
+       "t": "جدولة المشروع: مخطط غانت",
+       "f": "L'ordonnancement : le diagramme de Gantt",
+       "id": "2BACSGC-orga-e38"
+      },
+      {
+       "t": "شبكة بيرت: إنشاء الشبكة",
+       "f": "Le réseau PERT : construction du réseau",
+       "id": "2BACSGC-orga-e39"
+      },
+      {
+       "t": "شبكة بيرت: التواريخ والهوامش والمسار الحرج",
+       "f": "Le réseau PERT : dates, marges et chemin critique",
+       "id": "2BACSGC-orga-e40"
+      },
+      {
+       "t": "ميزانية المشروع وتخصيص الوسائل",
+       "f": "Le budget du projet et l'affectation des moyens",
+       "id": "2BACSGC-orga-e41"
+      },
+      {
+       "t": "تتبع المشروع ومراقبته وتقييمه",
+       "f": "Le suivi, le contrôle et l'évaluation du projet",
+       "id": "2BACSGC-orga-e42"
+      },
+      {
+       "t": "تطبيقات: تنظيم رحلة أو أبواب مفتوحة أو ندوة",
+       "f": "Cas pratiques : organiser un voyage, des portes ouvertes ou un séminaire",
+       "id": "2BACSGC-orga-e43"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

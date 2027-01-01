@@ -1,0 +1,1755 @@
+{
+ "1AC": {
+  "informatique": {
+   "conf": "low",
+   "units": [
+    {
+     "u": "Semestre 1 – Généralités sur le système informatique",
+     "l": [
+      {
+       "t": "المعلومة والمعالجة والمعلوميات",
+       "f": "Information, traitement et informatique",
+       "id": "1AC-informatique-r1"
+      },
+      {
+       "t": "المكونات المادية للحاسوب والوحدة المركزية",
+       "f": "Les composants matériels de l’ordinateur et l’unité centrale",
+       "id": "1AC-informatique-r2"
+      },
+      {
+       "t": "ملحقات الإدخال والإخراج والتخزين",
+       "f": "Les périphériques d’entrée, de sortie et de stockage",
+       "id": "1AC-informatique-r3"
+      },
+      {
+       "t": "البرمجيات: برامج النظام وبرامج التطبيق",
+       "f": "Les logiciels : logiciels de base et logiciels d’application",
+       "id": "1AC-informatique-r4"
+      }
+     ]
+    },
+    {
+     "u": "Semestre 1 – Système d’exploitation",
+     "l": [
+      {
+       "t": "نظام التشغيل ووظائفه",
+       "f": "Le système d’exploitation et ses fonctions",
+       "id": "1AC-informatique-r5"
+      },
+      {
+       "t": "سطح المكتب والنوافذ",
+       "f": "Le bureau et les fenêtres",
+       "id": "1AC-informatique-r6"
+      },
+      {
+       "t": "تدبير الملفات والمجلدات",
+       "f": "La gestion des fichiers et des dossiers",
+       "id": "1AC-informatique-r7"
+      }
+     ]
+    },
+    {
+     "u": "Semestre 2 – Traitement de texte et dessin",
+     "l": [
+      {
+       "t": "الرسم بواسطة الحاسوب",
+       "f": "Le dessin à l’aide d’un logiciel",
+       "id": "1AC-informatique-r8"
+      },
+      {
+       "t": "معالج النصوص: إدخال النص وحفظه",
+       "f": "Le traitement de texte : saisir et enregistrer un document",
+       "id": "1AC-informatique-r9"
+      },
+      {
+       "t": "تنسيق الخط والفقرات",
+       "f": "La mise en forme des caractères et des paragraphes",
+       "id": "1AC-informatique-r10"
+      },
+      {
+       "t": "إدراج الصور والأشكال",
+       "f": "L’insertion d’images et de formes",
+       "id": "1AC-informatique-r11"
+      },
+      {
+       "t": "إدراج الجداول وتنسيقها",
+       "f": "L’insertion et la mise en forme de tableaux",
+       "id": "1AC-informatique-r12"
+      },
+      {
+       "t": "تنسيق الصفحة والطباعة",
+       "f": "La mise en page et l’impression",
+       "id": "1AC-informatique-r13"
+      }
+     ]
+    }
+   ]
+  },
+  "famille": {
+   "conf": "low",
+   "units": [
+    {
+     "u": "الأسرة والمحيط",
+     "l": [
+      {
+       "t": "مفهوم الأسرة وأنواعها",
+       "id": "1AC-famille-r1"
+      },
+      {
+       "t": "وظائف الأسرة",
+       "id": "1AC-famille-r2"
+      },
+      {
+       "t": "الحقوق والواجبات داخل الأسرة",
+       "id": "1AC-famille-r3"
+      },
+      {
+       "t": "توزيع المهام والتعاون داخل البيت",
+       "id": "1AC-famille-r4"
+      }
+     ]
+    },
+    {
+     "u": "التغذية",
+     "l": [
+      {
+       "t": "المجموعات الغذائية",
+       "id": "1AC-famille-r5"
+      },
+      {
+       "t": "الحاجات الغذائية",
+       "id": "1AC-famille-r6"
+      },
+      {
+       "t": "التغذية المتوازنة",
+       "id": "1AC-famille-r7"
+      },
+      {
+       "t": "القواعد الصحية لتحضير الأغذية",
+       "id": "1AC-famille-r8"
+      },
+      {
+       "t": "حفظ الأغذية",
+       "id": "1AC-famille-r9"
+      }
+     ]
+    },
+    {
+     "u": "الصحة والوقاية",
+     "l": [
+      {
+       "t": "النظافة الشخصية",
+       "id": "1AC-famille-r10"
+      },
+      {
+       "t": "نظافة المسكن وتهويته",
+       "id": "1AC-famille-r11"
+      },
+      {
+       "t": "الوقاية من الحوادث المنزلية",
+       "id": "1AC-famille-r12"
+      }
+     ]
+    }
+   ]
+  },
+  "arts": {
+   "conf": "low",
+   "units": [
+    {
+     "u": "التربية التشكيلية – عناصر التعبير التشكيلي",
+     "l": [
+      {
+       "t": "النقطة",
+       "id": "1AC-arts-r1"
+      },
+      {
+       "t": "الخط وأنواعه",
+       "id": "1AC-arts-r2"
+      },
+      {
+       "t": "الشكل",
+       "id": "1AC-arts-r3"
+      },
+      {
+       "t": "الألوان الأساسية والألوان الثانوية",
+       "id": "1AC-arts-r4"
+      },
+      {
+       "t": "الألوان الحارة والألوان الباردة",
+       "id": "1AC-arts-r5"
+      },
+      {
+       "t": "التركيب والتوازن",
+       "id": "1AC-arts-r6"
+      }
+     ]
+    },
+    {
+     "u": "التربية التشكيلية – التراث الفني",
+     "l": [
+      {
+       "t": "الزخرفة الهندسية المغربية",
+       "id": "1AC-arts-r7"
+      }
+     ]
+    },
+    {
+     "u": "التربية الموسيقية – مبادئ اللغة الموسيقية",
+     "l": [
+      {
+       "t": "الصوت وخصائصه",
+       "id": "1AC-arts-r8"
+      },
+      {
+       "t": "المدرج الموسيقي ومفتاح صول",
+       "id": "1AC-arts-r9"
+      },
+      {
+       "t": "أسماء النغمات ومواقعها على المدرج",
+       "id": "1AC-arts-r10"
+      },
+      {
+       "t": "الأشكال الإيقاعية والسكتات",
+       "id": "1AC-arts-r11"
+      }
+     ]
+    },
+    {
+     "u": "التربية الموسيقية – الثقافة الموسيقية",
+     "l": [
+      {
+       "t": "عائلات الآلات الموسيقية",
+       "id": "1AC-arts-r12"
+      },
+      {
+       "t": "النشيد الوطني المغربي",
+       "id": "1AC-arts-r13"
+      }
+     ]
+    }
+   ]
+  },
+  "eps": {
+   "conf": "low",
+   "units": [
+    {
+     "u": "ألعاب القوى",
+     "l": [
+      {
+       "t": "الجري السريع",
+       "id": "1AC-eps-r1"
+      },
+      {
+       "t": "الوثب الطويل",
+       "id": "1AC-eps-r2"
+      }
+     ]
+    },
+    {
+     "u": "الرياضات الجماعية",
+     "l": [
+      {
+       "t": "كرة اليد: التمرير والاستقبال والتصويب",
+       "id": "1AC-eps-r3"
+      }
+     ]
+    },
+    {
+     "u": "الجمباز",
+     "l": [
+      {
+       "t": "الجمباز: الحركات الأرضية الأساسية",
+       "id": "1AC-eps-r4"
+      }
+     ]
+    }
+   ]
+  },
+  "anglais": {
+   "conf": "medium",
+   "units": [
+    {
+     "u": "Unit 0: Welcome to English",
+     "l": [
+      {
+       "t": "Vocabulary: the alphabet and spelling",
+       "id": "1AC-anglais-o1"
+      },
+      {
+       "t": "Vocabulary: numbers 1–10 and days of the week",
+       "id": "1AC-anglais-r1"
+      },
+      {
+       "t": "Function: introducing yourself",
+       "id": "1AC-anglais-r2"
+      },
+      {
+       "t": "Reading and writing: a name card",
+       "id": "1AC-anglais-r3"
+      }
+     ]
+    },
+    {
+     "u": "Unit 1: Hello! Nice to meet you",
+     "l": [
+      {
+       "t": "Vocabulary: numbers 0–20, countries and nationalities",
+       "id": "1AC-anglais-r4"
+      },
+      {
+       "t": "Grammar: the verb to be and subject pronouns",
+       "id": "1AC-anglais-1"
+      },
+      {
+       "t": "Function: greeting people and introducing others",
+       "id": "1AC-anglais-2"
+      },
+      {
+       "t": "Reading: a new friend’s profile",
+       "id": "1AC-anglais-r5"
+      },
+      {
+       "t": "Writing: a short paragraph about yourself",
+       "id": "1AC-anglais-r6"
+      }
+     ]
+    },
+    {
+     "u": "Unit 2: This is our school",
+     "l": [
+      {
+       "t": "Vocabulary: classroom objects and school subjects",
+       "id": "1AC-anglais-o2"
+      },
+      {
+       "t": "Grammar: a / an, plurals and this / that / these / those",
+       "id": "1AC-anglais-r7"
+      },
+      {
+       "t": "Function: giving and following classroom instructions",
+       "id": "1AC-anglais-r8"
+      },
+      {
+       "t": "Reading: a school timetable",
+       "id": "1AC-anglais-r9"
+      },
+      {
+       "t": "Writing: describing your classroom",
+       "id": "1AC-anglais-r10"
+      }
+     ]
+    },
+    {
+     "u": "Unit 3: Tell me about your day",
+     "l": [
+      {
+       "t": "Vocabulary: daily routines",
+       "id": "1AC-anglais-3"
+      },
+      {
+       "t": "Grammar: the present simple",
+       "id": "1AC-anglais-r11"
+      },
+      {
+       "t": "Function: asking for and telling the time",
+       "id": "1AC-anglais-r12"
+      },
+      {
+       "t": "Reading: a student’s day",
+       "id": "1AC-anglais-r13"
+      },
+      {
+       "t": "Writing: my daily routine",
+       "id": "1AC-anglais-r14"
+      }
+     ]
+    },
+    {
+     "u": "Unit 4: Come to my house",
+     "l": [
+      {
+       "t": "Vocabulary: rooms, furniture and chores",
+       "id": "1AC-anglais-o3"
+      },
+      {
+       "t": "Grammar: there is / there are and prepositions of place",
+       "id": "1AC-anglais-r15"
+      },
+      {
+       "t": "Function: asking and saying where things are",
+       "id": "1AC-anglais-r16"
+      },
+      {
+       "t": "Reading: a house description",
+       "id": "1AC-anglais-r17"
+      },
+      {
+       "t": "Writing: describing your house",
+       "id": "1AC-anglais-r18"
+      }
+     ]
+    },
+    {
+     "u": "Unit 5: What do you like to do?",
+     "l": [
+      {
+       "t": "Vocabulary: sports and hobbies",
+       "id": "1AC-anglais-r19"
+      },
+      {
+       "t": "Grammar: can / can’t",
+       "id": "1AC-anglais-o4"
+      },
+      {
+       "t": "Function: talking about likes and dislikes",
+       "id": "1AC-anglais-r20"
+      },
+      {
+       "t": "Reading: a text about free-time activities",
+       "id": "1AC-anglais-r21"
+      },
+      {
+       "t": "Writing: my favourite hobby",
+       "id": "1AC-anglais-r22"
+      }
+     ]
+    },
+    {
+     "u": "Unit 6: Yesterday was a nice day!",
+     "l": [
+      {
+       "t": "Vocabulary: weather, seasons and ordinal numbers",
+       "id": "1AC-anglais-o5"
+      },
+      {
+       "t": "Grammar: the past simple (was / were and regular verbs)",
+       "id": "1AC-anglais-r23"
+      },
+      {
+       "t": "Function: talking about the weather and dates",
+       "id": "1AC-anglais-r24"
+      },
+      {
+       "t": "Reading: a day in the past",
+       "id": "1AC-anglais-r25"
+      },
+      {
+       "t": "Writing: what I did yesterday",
+       "id": "1AC-anglais-r26"
+      }
+     ]
+    },
+    {
+     "u": "DEAR – Story time",
+     "l": [
+      {
+       "t": "The Red Raincoat",
+       "id": "1AC-anglais-o6"
+      },
+      {
+       "t": "Cat, Dog and the Egg",
+       "id": "1AC-anglais-o7"
+      },
+      {
+       "t": "The Friendship of Baboon and Crocodile",
+       "id": "1AC-anglais-o8"
+      },
+      {
+       "t": "The Lazy Ant",
+       "id": "1AC-anglais-o9"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "2AC": {
+  "informatique": {
+   "conf": "medium",
+   "units": [
+    {
+     "u": "Semestre 1 – Réseau local",
+     "l": [
+      {
+       "t": "التشكيلة المادية للحاسوب",
+       "f": "La configuration matérielle d’un ordinateur",
+       "id": "2AC-informatique-r1"
+      },
+      {
+       "t": "شبكة الحواسيب",
+       "f": "Le réseau d’ordinateurs",
+       "id": "2AC-informatique-r2"
+      },
+      {
+       "t": "التشكيلة المادية لشبكة محلية",
+       "f": "La configuration matérielle d’un réseau local",
+       "id": "2AC-informatique-r3"
+      },
+      {
+       "t": "نظام تشغيل الشبكة",
+       "f": "Le système d’exploitation réseau",
+       "id": "2AC-informatique-r4"
+      },
+      {
+       "t": "مجموعة العمل في شبكة محلية",
+       "f": "Le groupe de travail dans un réseau local",
+       "id": "2AC-informatique-r5"
+      },
+      {
+       "t": "تقاسم الموارد في شبكة محلية",
+       "f": "Le partage des ressources dans un réseau local",
+       "id": "2AC-informatique-r6"
+      },
+      {
+       "t": "تبادل المعلومات في شبكة محلية",
+       "f": "L’échange d’informations dans un réseau local",
+       "id": "2AC-informatique-r7"
+      }
+     ]
+    },
+    {
+     "u": "Tableur",
+     "l": [
+      {
+       "t": "مفهوم المجدول: المصنف والورقة والخلية",
+       "f": "La notion de tableur : le classeur, la feuille et la cellule",
+       "id": "2AC-informatique-r8"
+      },
+      {
+       "t": "إدخال المعطيات في المجدول",
+       "f": "La saisie des données dans un tableur",
+       "id": "2AC-informatique-r9"
+      },
+      {
+       "t": "الصيغ والدوال",
+       "f": "Notions de formules et de fonctions",
+       "id": "2AC-informatique-r10"
+      },
+      {
+       "t": "المرجع النسبي والمرجع المطلق",
+       "f": "L’adresse relative et l’adresse absolue",
+       "id": "2AC-informatique-r11"
+      },
+      {
+       "t": "تنسيق الجدول",
+       "f": "La mise en forme d’un tableau",
+       "id": "2AC-informatique-r12"
+      },
+      {
+       "t": "المبيانات",
+       "f": "Les graphiques",
+       "id": "2AC-informatique-r13"
+      }
+     ]
+    },
+    {
+     "u": "Semestre 2 – Programmation LOGO",
+     "l": [
+      {
+       "t": "مدخل إلى البرمجة بلغة لوغو",
+       "f": "Notions de programmation LOGO",
+       "id": "2AC-informatique-r14"
+      },
+      {
+       "t": "الألوان والنص في XLogo",
+       "f": "Les couleurs et le texte dans XLogo",
+       "id": "2AC-informatique-r15"
+      },
+      {
+       "t": "العمليات الحسابية في XLogo",
+       "f": "Le calcul arithmétique dans XLogo",
+       "id": "2AC-informatique-r16"
+      },
+      {
+       "t": "التكرار في XLogo",
+       "f": "Les répétitions dans XLogo",
+       "id": "2AC-informatique-r17"
+      },
+      {
+       "t": "الإجراءات في XLogo",
+       "f": "Les procédures dans XLogo",
+       "id": "2AC-informatique-r18"
+      },
+      {
+       "t": "لغة الآلة",
+       "f": "Le langage machine",
+       "id": "2AC-informatique-r19"
+      }
+     ]
+    }
+   ]
+  },
+  "techno": {
+   "conf": "medium",
+   "units": [
+    {
+     "u": "Technologie, besoin et entreprise",
+     "l": [
+      {
+       "t": "مدخل إلى التكنولوجيا",
+       "f": "Introduction à la technologie",
+       "id": "2AC-techno-r1"
+      },
+      {
+       "t": "تحليل الحاجة",
+       "f": "L’analyse du besoin",
+       "id": "2AC-techno-r2"
+      },
+      {
+       "t": "المقاولة: تعريفها وأنواعها",
+       "f": "L’entreprise : définition et types",
+       "id": "2AC-techno-r3"
+      },
+      {
+       "t": "المقاولة: وظائفها وتنظيمها",
+       "f": "L’entreprise : fonctions et organisation",
+       "id": "2AC-techno-r4"
+      }
+     ]
+    },
+    {
+     "u": "Étude et réalisation de montages électroniques",
+     "l": [
+      {
+       "t": "المركبات الإلكترونية ورموزها",
+       "f": "Les composants électroniques et leurs symboles",
+       "id": "2AC-techno-r5"
+      },
+      {
+       "t": "الدراسة التقنية للمنظم الكهروبي",
+       "f": "Étude technique du régulateur électronique",
+       "id": "2AC-techno-r6"
+      },
+      {
+       "t": "الدراسة التقنية للوامض الكهروبي",
+       "f": "Étude technique du clignotant électronique",
+       "id": "2AC-techno-r7"
+      },
+      {
+       "t": "تقنية إنجاز الدارة المطبوعة",
+       "f": "La technique de réalisation du circuit imprimé",
+       "id": "2AC-techno-r8"
+      },
+      {
+       "t": "تركيب المركبات ولحامها",
+       "f": "L’implantation et le soudage des composants",
+       "id": "2AC-techno-r9"
+      }
+     ]
+    },
+    {
+     "u": "Dessin technique",
+     "l": [
+      {
+       "t": "المنظور الإشرافي",
+       "f": "La perspective cavalière",
+       "id": "2AC-techno-r10"
+      },
+      {
+       "t": "الإسقاط العمودي",
+       "f": "La projection orthogonale",
+       "id": "2AC-techno-r11"
+      },
+      {
+       "t": "تحديد الأبعاد على الرسم التقني",
+       "f": "La cotation d’un dessin technique",
+       "id": "2AC-techno-r12"
+      }
+     ]
+    },
+    {
+     "u": "Énergies",
+     "l": [
+      {
+       "t": "الطاقات المتجددة: مصادرها",
+       "f": "Les énergies renouvelables : les sources",
+       "id": "2AC-techno-r13"
+      },
+      {
+       "t": "استعمالات الطاقات المتجددة",
+       "f": "Les utilisations des énergies renouvelables",
+       "id": "2AC-techno-r14"
+      }
+     ]
+    }
+   ]
+  },
+  "famille": {
+   "conf": "low",
+   "units": [
+    {
+     "u": "المراهقة والحياة الأسرية",
+     "l": [
+      {
+       "t": "التغيرات الجسمية والنفسية في فترة المراهقة",
+       "id": "2AC-famille-r1"
+      },
+      {
+       "t": "التواصل داخل الأسرة",
+       "id": "2AC-famille-r2"
+      },
+      {
+       "t": "الوقاية من التدخين والمخدرات",
+       "id": "2AC-famille-r3"
+      }
+     ]
+    },
+    {
+     "u": "التغذية والصحة",
+     "l": [
+      {
+       "t": "تغذية المراهق",
+       "id": "2AC-famille-r4"
+      },
+      {
+       "t": "تخطيط الوجبات الغذائية",
+       "id": "2AC-famille-r5"
+      },
+      {
+       "t": "أمراض سوء التغذية",
+       "id": "2AC-famille-r6"
+      },
+      {
+       "t": "التسممات الغذائية والوقاية منها",
+       "id": "2AC-famille-r7"
+      },
+      {
+       "t": "الإسعافات الأولية",
+       "id": "2AC-famille-r8"
+      }
+     ]
+    },
+    {
+     "u": "الاستهلاك والاقتصاد الأسري",
+     "l": [
+      {
+       "t": "ميزانية الأسرة",
+       "id": "2AC-famille-r9"
+      },
+      {
+       "t": "ترشيد الاستهلاك",
+       "id": "2AC-famille-r10"
+      },
+      {
+       "t": "حقوق المستهلك وقراءة بيانات المنتوج",
+       "id": "2AC-famille-r11"
+      },
+      {
+       "t": "ترشيد استعمال الماء والطاقة في البيت",
+       "id": "2AC-famille-r12"
+      },
+      {
+       "t": "العناية بالملابس",
+       "id": "2AC-famille-r13"
+      }
+     ]
+    }
+   ]
+  },
+  "arts": {
+   "conf": "low",
+   "units": [
+    {
+     "u": "التربية التشكيلية – اللون والمادة والفضاء",
+     "l": [
+      {
+       "t": "القيم الضوئية والتدرج اللوني",
+       "id": "2AC-arts-r1"
+      },
+      {
+       "t": "الألوان المتكاملة",
+       "id": "2AC-arts-r2"
+      },
+      {
+       "t": "الظل والضوء والحجم",
+       "id": "2AC-arts-r3"
+      },
+      {
+       "t": "الملمس والمواد",
+       "id": "2AC-arts-r4"
+      },
+      {
+       "t": "المنظور الخطي",
+       "id": "2AC-arts-r5"
+      },
+      {
+       "t": "الطبيعة الصامتة",
+       "id": "2AC-arts-r6"
+      }
+     ]
+    },
+    {
+     "u": "التربية التشكيلية – التراث الفني",
+     "l": [
+      {
+       "t": "الخط العربي",
+       "id": "2AC-arts-r7"
+      }
+     ]
+    },
+    {
+     "u": "التربية الموسيقية – مبادئ اللغة الموسيقية",
+     "l": [
+      {
+       "t": "الميزان الموسيقي والمازورة",
+       "id": "2AC-arts-r8"
+      },
+      {
+       "t": "النقطة والرباط الزمني",
+       "id": "2AC-arts-r9"
+      },
+      {
+       "t": "السلم الموسيقي والمسافات",
+       "id": "2AC-arts-r10"
+      }
+     ]
+    },
+    {
+     "u": "التربية الموسيقية – الثقافة الموسيقية",
+     "l": [
+      {
+       "t": "الآلات الموسيقية المغربية التقليدية",
+       "id": "2AC-arts-r11"
+      },
+      {
+       "t": "الأنماط الموسيقية الشعبية المغربية",
+       "id": "2AC-arts-r12"
+      }
+     ]
+    }
+   ]
+  },
+  "eps": {
+   "conf": "low",
+   "units": [
+    {
+     "u": "ألعاب القوى",
+     "l": [
+      {
+       "t": "الجري نصف الطويل وتدبير المجهود",
+       "id": "2AC-eps-r1"
+      },
+      {
+       "t": "دفع الجلة",
+       "id": "2AC-eps-r2"
+      }
+     ]
+    },
+    {
+     "u": "الرياضات الجماعية",
+     "l": [
+      {
+       "t": "كرة السلة: التنطيط والتمرير والتصويب",
+       "id": "2AC-eps-r3"
+      }
+     ]
+    },
+    {
+     "u": "الجمباز",
+     "l": [
+      {
+       "t": "الجمباز: الربط بين الحركات الأرضية",
+       "id": "2AC-eps-r4"
+      }
+     ]
+    }
+   ]
+  },
+  "anglais": {
+   "conf": "medium",
+   "units": [
+    {
+     "u": "Unit 0: Welcome back!",
+     "l": [
+      {
+       "t": "Vocabulary: summer activities",
+       "id": "2AC-anglais-r1"
+      },
+      {
+       "t": "Grammar: the past simple",
+       "id": "2AC-anglais-1"
+      },
+      {
+       "t": "Function: greetings and classroom instructions",
+       "id": "2AC-anglais-o1"
+      },
+      {
+       "t": "Reading and writing: last summer",
+       "id": "2AC-anglais-r2"
+      }
+     ]
+    },
+    {
+     "u": "Unit 1: I want to be a graphic designer!",
+     "l": [
+      {
+       "t": "Vocabulary: jobs, skills and personality adjectives",
+       "id": "2AC-anglais-o2"
+      },
+      {
+       "t": "Grammar: like / dislike + -ing and be good at + -ing",
+       "id": "2AC-anglais-r3"
+      },
+      {
+       "t": "Function: talking about future jobs",
+       "id": "2AC-anglais-r4"
+      },
+      {
+       "t": "Reading: a job profile",
+       "id": "2AC-anglais-r5"
+      },
+      {
+       "t": "Writing: the job I want to do",
+       "id": "2AC-anglais-r6"
+      }
+     ]
+    },
+    {
+     "u": "Unit 2: How about a snack?",
+     "l": [
+      {
+       "t": "Vocabulary: food, drinks and healthy eating",
+       "id": "2AC-anglais-2"
+      },
+      {
+       "t": "Grammar: countable and uncountable nouns, some / any",
+       "id": "2AC-anglais-r7"
+      },
+      {
+       "t": "Function: ordering food and asking about quantities",
+       "id": "2AC-anglais-o3"
+      },
+      {
+       "t": "Reading: a menu",
+       "id": "2AC-anglais-r8"
+      },
+      {
+       "t": "Writing: a simple recipe",
+       "id": "2AC-anglais-r9"
+      }
+     ]
+    },
+    {
+     "u": "Unit 3: Enjoy your time online!",
+     "l": [
+      {
+       "t": "Vocabulary: digital habits, films and genres",
+       "id": "2AC-anglais-o4"
+      },
+      {
+       "t": "Grammar: will for predictions",
+       "id": "2AC-anglais-r10"
+      },
+      {
+       "t": "Function: giving opinions about films",
+       "id": "2AC-anglais-r11"
+      },
+      {
+       "t": "Reading: staying safe online",
+       "id": "2AC-anglais-r12"
+      },
+      {
+       "t": "Writing: a short film review",
+       "id": "2AC-anglais-r13"
+      }
+     ]
+    },
+    {
+     "u": "Unit 4: How do you feel?",
+     "l": [
+      {
+       "t": "Vocabulary: feelings and health problems",
+       "id": "2AC-anglais-o5"
+      },
+      {
+       "t": "Grammar: be going to",
+       "id": "2AC-anglais-r14"
+      },
+      {
+       "t": "Function: asking for and giving health advice",
+       "id": "2AC-anglais-r15"
+      },
+      {
+       "t": "Reading: healthy habits",
+       "id": "2AC-anglais-r16"
+      },
+      {
+       "t": "Writing: a message giving advice",
+       "id": "2AC-anglais-r17"
+      }
+     ]
+    },
+    {
+     "u": "Unit 5: Those are cool shoes!",
+     "l": [
+      {
+       "t": "Vocabulary: clothes and shopping",
+       "id": "2AC-anglais-r18"
+      },
+      {
+       "t": "Grammar: the present continuous and the present simple",
+       "id": "2AC-anglais-o6"
+      },
+      {
+       "t": "Function: shopping for clothes and asking about prices",
+       "id": "2AC-anglais-r19"
+      },
+      {
+       "t": "Reading: a shopping conversation",
+       "id": "2AC-anglais-r20"
+      },
+      {
+       "t": "Writing: describing what people are wearing",
+       "id": "2AC-anglais-r21"
+      }
+     ]
+    },
+    {
+     "u": "Unit 6: I love Morocco!",
+     "l": [
+      {
+       "t": "Vocabulary: Moroccan geography and travel",
+       "id": "2AC-anglais-o7"
+      },
+      {
+       "t": "Grammar: comparatives and superlatives",
+       "id": "2AC-anglais-r22"
+      },
+      {
+       "t": "Function: giving directions and road safety advice",
+       "id": "2AC-anglais-r23"
+      },
+      {
+       "t": "Reading: a travel guide to Morocco",
+       "id": "2AC-anglais-r24"
+      },
+      {
+       "t": "Writing: describing a place",
+       "id": "2AC-anglais-3"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "3AC": {
+  "informatique": {
+   "conf": "low",
+   "units": [
+    {
+     "u": "Semestre 1 – Internet",
+     "l": [
+      {
+       "t": "شبكة الإنترنت والربط بها",
+       "f": "Le réseau Internet et la connexion",
+       "id": "3AC-informatique-r1"
+      },
+      {
+       "t": "خدمات الإنترنت",
+       "f": "Les services d’Internet",
+       "id": "3AC-informatique-r2"
+      },
+      {
+       "t": "الويب والمتصفح وعناوين المواقع",
+       "f": "Le Web, le navigateur et les adresses des sites",
+       "id": "3AC-informatique-r3"
+      },
+      {
+       "t": "البحث عن المعلومات في الويب",
+       "f": "La recherche d’informations sur le Web",
+       "id": "3AC-informatique-r4"
+      },
+      {
+       "t": "البريد الإلكتروني",
+       "f": "Le courrier électronique",
+       "id": "3AC-informatique-r5"
+      },
+      {
+       "t": "السلامة وحقوق المؤلف على الإنترنت",
+       "f": "La sécurité et le droit d’auteur sur Internet",
+       "id": "3AC-informatique-r6"
+      }
+     ]
+    },
+    {
+     "u": "Semestre 2 – Programmation LOGO",
+     "l": [
+      {
+       "t": "البرمجة بلغة لوغو: الأوامر الأولية والتكرار",
+       "f": "La programmation avec Logo : primitives et répétition",
+       "id": "3AC-informatique-r7"
+      },
+      {
+       "t": "التكرار المتداخل",
+       "f": "Les répétitions imbriquées",
+       "id": "3AC-informatique-r8"
+      },
+      {
+       "t": "الإجراءات",
+       "f": "Les procédures",
+       "id": "3AC-informatique-r9"
+      },
+      {
+       "t": "الإجراءات ذات الوسائط والمتغيرات",
+       "f": "Les procédures avec paramètres et les variables",
+       "id": "3AC-informatique-r10"
+      },
+      {
+       "t": "الإجراءات المتداخلة",
+       "f": "Les procédures imbriquées",
+       "id": "3AC-informatique-r11"
+      },
+      {
+       "t": "البنية الشرطية",
+       "f": "La structure conditionnelle",
+       "id": "3AC-informatique-r12"
+      }
+     ]
+    },
+    {
+     "u": "Semestre 2 – Présentation multimédia",
+     "l": [
+      {
+       "t": "إنشاء عرض تقديمي",
+       "f": "Créer une présentation",
+       "id": "3AC-informatique-r13"
+      },
+      {
+       "t": "إدراج الوسائط المتعددة والروابط",
+       "f": "Insérer des éléments multimédias et des liens",
+       "id": "3AC-informatique-r14"
+      },
+      {
+       "t": "الحركة والانتقال بين الشرائح",
+       "f": "Les animations et les transitions",
+       "id": "3AC-informatique-r15"
+      }
+     ]
+    }
+   ]
+  },
+  "techno": {
+   "conf": "medium",
+   "units": [
+    {
+     "u": "Approche fonctionnelle",
+     "l": [
+      {
+       "t": "المقاربة الوظيفية",
+       "f": "L’approche fonctionnelle",
+       "id": "3AC-techno-r1"
+      },
+      {
+       "t": "المقاربة الوظيفية: دراسة الجدوى",
+       "f": "L’approche fonctionnelle : l’étude de faisabilité",
+       "id": "3AC-techno-r2"
+      },
+      {
+       "t": "تعريف مجموع الوظائف وإقرارها",
+       "f": "Le recensement et la validation des fonctions",
+       "id": "3AC-techno-r3"
+      },
+      {
+       "t": "خاصيات الوظائف: المعايير التقديرية ومستوياتها",
+       "f": "La caractérisation des fonctions : critères d’appréciation et niveaux",
+       "id": "3AC-techno-r4"
+      },
+      {
+       "t": "ترتيب الوظائف: الفرز المتقاطع",
+       "f": "La hiérarchisation des fonctions : le tri croisé",
+       "id": "3AC-techno-r5"
+      }
+     ]
+    },
+    {
+     "u": "Systèmes automatisés",
+     "l": [
+      {
+       "t": "مفهوم المنظم الآلي",
+       "f": "La notion de système automatisé",
+       "id": "3AC-techno-r6"
+      },
+      {
+       "t": "التنظيم المادي للمنظم الآلي: الجزء الآمر والجزء المعتمل",
+       "f": "L’organisation matérielle du système automatisé : partie commande et partie opérative",
+       "id": "3AC-techno-r7"
+      },
+      {
+       "t": "الوظائف التقنية الحيلياتية المعتمدة بالجزء المعتمل",
+       "f": "Les fonctions techniques mécaniques de la partie opérative",
+       "id": "3AC-techno-r8"
+      },
+      {
+       "t": "الوظائف التقنية الأساسية المعتمدة بالجزء الآمر",
+       "f": "Les fonctions techniques de base de la partie commande",
+       "id": "3AC-techno-r9"
+      }
+     ]
+    },
+    {
+     "u": "Approche technique et scientifique",
+     "l": [
+      {
+       "t": "المقاربة التقنية والعلمية",
+       "f": "L’approche technique et scientifique",
+       "id": "3AC-techno-r10"
+      },
+      {
+       "t": "وسائل توصيل الحركة",
+       "f": "Les moyens de transmission du mouvement",
+       "id": "3AC-techno-r11"
+      },
+      {
+       "t": "وسائل تحويل الحركة",
+       "f": "Les moyens de transformation du mouvement",
+       "id": "3AC-techno-r12"
+      }
+     ]
+    },
+    {
+     "u": "Commercialisation du produit",
+     "l": [
+      {
+       "t": "الإشهار وأهميته في تسويق المنتوج",
+       "f": "La publicité et son importance dans la commercialisation du produit",
+       "id": "3AC-techno-r13"
+      },
+      {
+       "t": "التلفيف وأهميته في تسويق المنتوج",
+       "f": "L’emballage et son importance dans la commercialisation du produit",
+       "id": "3AC-techno-r14"
+      },
+      {
+       "t": "تقنيات إعداد لوحة إشهارية",
+       "f": "Les techniques de réalisation d’une affiche publicitaire",
+       "id": "3AC-techno-r15"
+      }
+     ]
+    }
+   ]
+  },
+  "arts": {
+   "conf": "low",
+   "units": [
+    {
+     "u": "التربية التشكيلية – التعبير والتواصل البصري",
+     "l": [
+      {
+       "t": "قراءة العمل التشكيلي",
+       "id": "3AC-arts-r1"
+      },
+      {
+       "t": "الملصق",
+       "id": "3AC-arts-r2"
+      },
+      {
+       "t": "الشريط المرسوم",
+       "id": "3AC-arts-r3"
+      },
+      {
+       "t": "الصورة الفوتوغرافية",
+       "id": "3AC-arts-r4"
+      },
+      {
+       "t": "نسب جسم الإنسان والوجه",
+       "id": "3AC-arts-r5"
+      }
+     ]
+    },
+    {
+     "u": "التربية التشكيلية – تاريخ الفن",
+     "l": [
+      {
+       "t": "الانطباعية والتكعيبية",
+       "id": "3AC-arts-r6"
+      },
+      {
+       "t": "الفن التشكيلي المغربي المعاصر",
+       "id": "3AC-arts-r7"
+      }
+     ]
+    },
+    {
+     "u": "التربية الموسيقية – مبادئ اللغة الموسيقية",
+     "l": [
+      {
+       "t": "علامات التحويل",
+       "id": "3AC-arts-r8"
+      },
+      {
+       "t": "السلم الكبير والسلم الصغير",
+       "id": "3AC-arts-r9"
+      },
+      {
+       "t": "الموازين البسيطة والموازين المركبة",
+       "id": "3AC-arts-r10"
+      }
+     ]
+    },
+    {
+     "u": "التربية الموسيقية – الثقافة الموسيقية",
+     "l": [
+      {
+       "t": "الموسيقى الأندلسية المغربية (الآلة)",
+       "id": "3AC-arts-r11"
+      },
+      {
+       "t": "الملحون",
+       "id": "3AC-arts-r12"
+      },
+      {
+       "t": "من أعلام الموسيقى العربية والعالمية",
+       "id": "3AC-arts-r13"
+      }
+     ]
+    }
+   ]
+  },
+  "eps": {
+   "conf": "low",
+   "units": [
+    {
+     "u": "ألعاب القوى",
+     "l": [
+      {
+       "t": "سباق التناوب",
+       "id": "3AC-eps-r1"
+      },
+      {
+       "t": "الوثب العالي",
+       "id": "3AC-eps-r2"
+      }
+     ]
+    },
+    {
+     "u": "الرياضات الجماعية",
+     "l": [
+      {
+       "t": "الكرة الطائرة: التمرير والإرسال",
+       "id": "3AC-eps-r3"
+      }
+     ]
+    },
+    {
+     "u": "الصحة والإعداد البدني",
+     "l": [
+      {
+       "t": "الإحماء والوقاية من الإصابات الرياضية",
+       "id": "3AC-eps-r4"
+      }
+     ]
+    }
+   ]
+  },
+  "anglais": {
+   "conf": "medium",
+   "units": [
+    {
+     "u": "Unit 1: Tell me about your summer!",
+     "l": [
+      {
+       "t": "Vocabulary: holidays and reading habits",
+       "id": "3AC-anglais-r1"
+      },
+      {
+       "t": "Grammar: the past simple",
+       "id": "3AC-anglais-o1"
+      },
+      {
+       "t": "Function: asking and talking about past experiences",
+       "id": "3AC-anglais-r2"
+      },
+      {
+       "t": "Reading: a holiday story",
+       "id": "3AC-anglais-r3"
+      },
+      {
+       "t": "Writing: a paragraph about your summer",
+       "id": "3AC-anglais-r4"
+      }
+     ]
+    },
+    {
+     "u": "Unit 2: Join the club!",
+     "l": [
+      {
+       "t": "Vocabulary: hobbies, clubs and personality",
+       "id": "3AC-anglais-r5"
+      },
+      {
+       "t": "Grammar: the present perfect (Have you ever…?)",
+       "id": "3AC-anglais-1"
+      },
+      {
+       "t": "Function: inviting someone to join a club",
+       "id": "3AC-anglais-r6"
+      },
+      {
+       "t": "Reading: school club posters",
+       "id": "3AC-anglais-r7"
+      },
+      {
+       "t": "Writing: an e-mail about a club",
+       "id": "3AC-anglais-3"
+      }
+     ]
+    },
+    {
+     "u": "Unit 3: Let’s celebrate!",
+     "l": [
+      {
+       "t": "Vocabulary: festivals and celebrations",
+       "id": "3AC-anglais-o2"
+      },
+      {
+       "t": "Grammar: would like to and be going to",
+       "id": "3AC-anglais-r8"
+      },
+      {
+       "t": "Function: making, accepting and refusing invitations",
+       "id": "3AC-anglais-r9"
+      },
+      {
+       "t": "Reading: Celebrate Morocco!",
+       "id": "3AC-anglais-r10"
+      },
+      {
+       "t": "Writing: an invitation",
+       "id": "3AC-anglais-r11"
+      }
+     ]
+    },
+    {
+     "u": "Unit 4: They changed the world!",
+     "l": [
+      {
+       "t": "Vocabulary: technology and inventions",
+       "id": "3AC-anglais-o3"
+      },
+      {
+       "t": "Grammar: used to",
+       "id": "3AC-anglais-r12"
+      },
+      {
+       "t": "Function: sequencing events",
+       "id": "3AC-anglais-r13"
+      },
+      {
+       "t": "Reading: an inventor’s biography",
+       "id": "3AC-anglais-r14"
+      },
+      {
+       "t": "Writing: a short biography",
+       "id": "3AC-anglais-r15"
+      }
+     ]
+    },
+    {
+     "u": "Unit 5: The future is ours!",
+     "l": [
+      {
+       "t": "Vocabulary: ambitions and careers",
+       "id": "3AC-anglais-o4"
+      },
+      {
+       "t": "Grammar: the first conditional",
+       "id": "3AC-anglais-r16"
+      },
+      {
+       "t": "Grammar and function: giving advice with should / ought to",
+       "id": "3AC-anglais-r17"
+      },
+      {
+       "t": "Reading: young people’s ambitions",
+       "id": "3AC-anglais-r18"
+      },
+      {
+       "t": "Writing: my future plans",
+       "id": "3AC-anglais-r19"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "TC": {
+  "informatique": {
+   "conf": "medium",
+   "units": [
+    {
+     "u": "Module 1 – Généralités sur les systèmes informatiques",
+     "l": [
+      {
+       "t": "المعلومة والمعالجة والمعلوميات والنظام المعلوماتي",
+       "f": "Information, traitement, informatique et système informatique",
+       "id": "TC-informatique-r1"
+      },
+      {
+       "t": "البنية الأساسية للحاسوب: الوحدة المركزية",
+       "f": "Structure de base d’un ordinateur : l’unité centrale",
+       "id": "TC-informatique-r2"
+      },
+      {
+       "t": "الملحقات",
+       "f": "Les périphériques",
+       "id": "TC-informatique-r3"
+      },
+      {
+       "t": "وحدات قياس المعلومة والذاكرات",
+       "f": "Les unités de mesure de l’information et les mémoires",
+       "id": "TC-informatique-r4"
+      },
+      {
+       "t": "أنواع البرمجيات",
+       "f": "Les types de logiciels",
+       "id": "TC-informatique-r5"
+      },
+      {
+       "t": "مجالات استعمال المعلوميات",
+       "f": "Les domaines d’application de l’informatique",
+       "id": "TC-informatique-r6"
+      }
+     ]
+    },
+    {
+     "u": "Module 2 – Les logiciels",
+     "l": [
+      {
+       "t": "نظام التشغيل: الوظائف والواجهة",
+       "f": "Le système d’exploitation : fonctions et environnement",
+       "id": "TC-informatique-r7"
+      },
+      {
+       "t": "تدبير الملفات والمجلدات",
+       "f": "La gestion des fichiers et des dossiers",
+       "id": "TC-informatique-r8"
+      },
+      {
+       "t": "معالج النصوص: الإدخال والتنسيق",
+       "f": "Le traitement de texte : saisie et mise en forme",
+       "id": "TC-informatique-r9"
+      },
+      {
+       "t": "معالج النصوص: الجداول والأشياء وتنسيق الصفحة",
+       "f": "Le traitement de texte : tableaux, objets et mise en page",
+       "id": "TC-informatique-r10"
+      },
+      {
+       "t": "المجدول: المصنف والخلايا والصيغ",
+       "f": "Le tableur : classeur, cellules et formules",
+       "id": "TC-informatique-r11"
+      },
+      {
+       "t": "المجدول: المراجع والدوال",
+       "f": "Le tableur : références et fonctions",
+       "id": "TC-informatique-r12"
+      },
+      {
+       "t": "المجدول: المبيانات",
+       "f": "Le tableur : graphiques",
+       "id": "TC-informatique-r13"
+      }
+     ]
+    },
+    {
+     "u": "Module 3 – Algorithmique et programmation",
+     "l": [
+      {
+       "t": "مفهوم الخوارزمية",
+       "f": "La notion d’algorithme",
+       "id": "TC-informatique-r14"
+      },
+      {
+       "t": "المتغيرات والثوابت والأنواع",
+       "f": "Les variables, les constantes et les types",
+       "id": "TC-informatique-r15"
+      },
+      {
+       "t": "التعليمات الأساسية: القراءة والكتابة والإسناد",
+       "f": "Les instructions de base : lecture, écriture et affectation",
+       "id": "TC-informatique-r16"
+      },
+      {
+       "t": "البنية التسلسلية",
+       "f": "La structure séquentielle",
+       "id": "TC-informatique-r17"
+      },
+      {
+       "t": "البنية الانتقائية",
+       "f": "La structure sélective",
+       "id": "TC-informatique-r18"
+      },
+      {
+       "t": "البنية التكرارية",
+       "f": "La structure répétitive",
+       "id": "TC-informatique-r19"
+      },
+      {
+       "t": "لغات البرمجة",
+       "f": "Les langages de programmation",
+       "id": "TC-informatique-r20"
+      },
+      {
+       "t": "ترجمة خوارزمية إلى برنامج",
+       "f": "La traduction d’un algorithme en programme",
+       "id": "TC-informatique-r21"
+      }
+     ]
+    },
+    {
+     "u": "Module 4 – Réseaux et Internet",
+     "l": [
+      {
+       "t": "مفهوم الشبكة المعلوماتية ومكوناتها",
+       "f": "La notion de réseau informatique et ses composants",
+       "id": "TC-informatique-r22"
+      },
+      {
+       "t": "أنواع الشبكات وطوبولوجياتها",
+       "f": "Les types de réseaux et leurs topologies",
+       "id": "TC-informatique-r23"
+      },
+      {
+       "t": "شبكة الإنترنت: الربط والبروتوكولات والعناوين",
+       "f": "Le réseau Internet : connexion, protocoles et adresses",
+       "id": "TC-informatique-r24"
+      },
+      {
+       "t": "الويب والبحث عن المعلومات",
+       "f": "Le Web et la recherche d’informations",
+       "id": "TC-informatique-r25"
+      },
+      {
+       "t": "البريد الإلكتروني وخدمات التواصل",
+       "f": "Le courrier électronique et les services de communication",
+       "id": "TC-informatique-r26"
+      },
+      {
+       "t": "حماية المعطيات وأخلاقيات الاستعمال",
+       "f": "La protection des données et les règles d’usage",
+       "id": "TC-informatique-r27"
+      }
+     ]
+    }
+   ]
+  },
+  "eps": {
+   "conf": "low",
+   "units": [
+    {
+     "u": "ألعاب القوى",
+     "l": [
+      {
+       "t": "سباق السرعة: الانطلاق والتسارع",
+       "id": "TC-eps-r1"
+      },
+      {
+       "t": "الوثب الطويل: خطوات الاقتراب والارتقاء",
+       "id": "TC-eps-r2"
+      }
+     ]
+    },
+    {
+     "u": "الرياضات الجماعية",
+     "l": [
+      {
+       "t": "كرة السلة: الهجوم والدفاع",
+       "id": "TC-eps-r3"
+      }
+     ]
+    },
+    {
+     "u": "الصحة والإعداد البدني",
+     "l": [
+      {
+       "t": "اللياقة البدنية والصحة",
+       "id": "TC-eps-r4"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "1BAC": {
+  "eps": {
+   "conf": "low",
+   "units": [
+    {
+     "u": "ألعاب القوى",
+     "l": [
+      {
+       "t": "الجري الطويل والتحمل",
+       "id": "1BAC-eps-r1"
+      },
+      {
+       "t": "دفع الجلة: تقنية الأداء",
+       "id": "1BAC-eps-r2"
+      }
+     ]
+    },
+    {
+     "u": "الرياضات الجماعية",
+     "l": [
+      {
+       "t": "كرة اليد: التنظيم الجماعي في الهجوم والدفاع",
+       "id": "1BAC-eps-r3"
+      }
+     ]
+    },
+    {
+     "u": "الصحة والإعداد البدني",
+     "l": [
+      {
+       "t": "مبادئ التداريب الرياضية",
+       "id": "1BAC-eps-r4"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "2BAC": {
+  "eps": {
+   "conf": "low",
+   "units": [
+    {
+     "u": "ألعاب القوى",
+     "l": [
+      {
+       "t": "سباق السرعة: تحسين الإنجاز",
+       "id": "2BAC-eps-r1"
+      }
+     ]
+    },
+    {
+     "u": "الرياضات الجماعية",
+     "l": [
+      {
+       "t": "الكرة الطائرة: بناء الهجوم وتنظيم الدفاع",
+       "id": "2BAC-eps-r2"
+      }
+     ]
+    },
+    {
+     "u": "الجمباز",
+     "l": [
+      {
+       "t": "الجمباز: إعداد سلسلة حركية وتقديمها",
+       "id": "2BAC-eps-r3"
+      }
+     ]
+    },
+    {
+     "u": "الصحة والإعداد البدني",
+     "l": [
+      {
+       "t": "التغذية والراحة والاستعداد للمجهود البدني",
+       "id": "2BAC-eps-r4"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

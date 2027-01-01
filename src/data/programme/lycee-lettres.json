@@ -1,0 +1,1889 @@
+{
+ "TCL": {
+  "arabe": {
+   "conf": "medium",
+   "units": [
+    {
+     "u": "الدورة الأولى / درس النصوص: أنماط النصوص",
+     "l": [
+      {
+       "t": "أنماط النصوص: تعريفها ومؤشراتها",
+       "id": "TCL-arabe-l1"
+      },
+      {
+       "t": "النص السردي",
+       "id": "TCL-arabe-l2"
+      },
+      {
+       "t": "النص الوصفي",
+       "id": "TCL-arabe-l3"
+      },
+      {
+       "t": "النص الحواري",
+       "id": "TCL-arabe-l4"
+      },
+      {
+       "t": "النص الحجاجي",
+       "id": "TCL-arabe-l5"
+      },
+      {
+       "t": "النص الإعلامي",
+       "id": "TCL-arabe-l6"
+      }
+     ]
+    },
+    {
+     "u": "الدورة الأولى / علوم اللغة",
+     "l": [
+      {
+       "t": "تذكير بدروس الإملاء: الهمزة والتاء والألف اللينة",
+       "id": "TCL-arabe-l7"
+      },
+      {
+       "t": "الخبر والإنشاء",
+       "id": "TCL-arabe-l8"
+      },
+      {
+       "t": "أغراض الخبر",
+       "id": "TCL-arabe-l9"
+      },
+      {
+       "t": "خروج الخبر عن مقتضى الظاهر",
+       "id": "TCL-arabe-l10"
+      },
+      {
+       "t": "التشبيه: أركانه",
+       "id": "TCL-arabe-l11"
+      },
+      {
+       "t": "أقسام التشبيه",
+       "id": "TCL-arabe-l12"
+      },
+      {
+       "t": "الحقيقة والمجاز",
+       "id": "TCL-arabe-l13"
+      },
+      {
+       "t": "الاستعارة: تعريفها وأركانها",
+       "id": "TCL-arabe-l14"
+      }
+     ]
+    },
+    {
+     "u": "الدورة الأولى / التعبير والإنشاء",
+     "l": [
+      {
+       "t": "مهارة إنتاج نص سردي",
+       "id": "TCL-arabe-l15"
+      },
+      {
+       "t": "مهارة إنتاج نص حجاجي",
+       "id": "TCL-arabe-l16"
+      }
+     ]
+    },
+    {
+     "u": "الدورة الثانية / درس النصوص: قضايا وقيم",
+     "l": [
+      {
+       "t": "ثقافتنا في ظل العولمة",
+       "id": "TCL-arabe-l17"
+      },
+      {
+       "t": "حوار الثقافات والعولمة",
+       "id": "TCL-arabe-l18"
+      },
+      {
+       "t": "ثقافة حقوق الإنسان",
+       "id": "TCL-arabe-l19"
+      }
+     ]
+    },
+    {
+     "u": "الدورة الثانية / درس النصوص: المجال الأدبي",
+     "l": [
+      {
+       "t": "الشعر والحرية",
+       "id": "TCL-arabe-l20"
+      },
+      {
+       "t": "الشعر والمدينة",
+       "id": "TCL-arabe-l21"
+      }
+     ]
+    },
+    {
+     "u": "الدورة الثانية / علوم اللغة",
+     "l": [
+      {
+       "t": "أسماء الآلة والزمان والمكان",
+       "id": "TCL-arabe-l22"
+      },
+      {
+       "t": "الاسم الموصول",
+       "id": "TCL-arabe-l23"
+      },
+      {
+       "t": "اسم الإشارة",
+       "id": "TCL-arabe-l24"
+      },
+      {
+       "t": "جمع المذكر السالم وجمع المؤنث السالم",
+       "id": "TCL-arabe-l25"
+      },
+      {
+       "t": "جمع التكسير: جموع القلة والكثرة",
+       "id": "TCL-arabe-l26"
+      },
+      {
+       "t": "الكتابة العروضية والتفاعيل",
+       "id": "TCL-arabe-l27"
+      },
+      {
+       "t": "بحر المتقارب",
+       "id": "TCL-arabe-l28"
+      }
+     ]
+    },
+    {
+     "u": "الدورة الثانية / التعبير والإنشاء",
+     "l": [
+      {
+       "t": "مهارة التعبير عن موقف أو رأي",
+       "id": "TCL-arabe-l29"
+      },
+      {
+       "t": "التعبير عن موقف في المجالين الاجتماعي والأدبي",
+       "id": "TCL-arabe-l30"
+      }
+     ]
+    },
+    {
+     "u": "المؤلفات: «الحي اللاتيني» لسهيل إدريس",
+     "l": [
+      {
+       "t": "«الحي اللاتيني»: الكاتب وسياق الرواية",
+       "id": "TCL-arabe-l31"
+      },
+      {
+       "t": "«الحي اللاتيني»: تلخيص الأحداث والبنية السردية",
+       "id": "TCL-arabe-l32"
+      },
+      {
+       "t": "«الحي اللاتيني»: الشخصيات والعلاقات بينها",
+       "id": "TCL-arabe-l33"
+      },
+      {
+       "t": "«الحي اللاتيني»: القضايا والدلالات (الشرق والغرب، الهوية، الحرية)",
+       "id": "TCL-arabe-l34"
+      },
+      {
+       "t": "«الحي اللاتيني»: الأسلوب وتقنيات السرد",
+       "id": "TCL-arabe-l35"
+      }
+     ]
+    }
+   ]
+  },
+  "math": {
+   "conf": "low",
+   "units": [
+    {
+     "u": "الدورة الأولى / الأعداد والحساب",
+     "l": [
+      {
+       "t": "مجموعات الأعداد N وZ وD وQ وR",
+       "f": "Les ensembles de nombres N, Z, D, Q et R",
+       "id": "TCL-math-l1"
+      },
+      {
+       "t": "مبادئ في الحسابيات: المضاعفات والقواسم والأعداد الأولية",
+       "f": "Notions d’arithmétique : multiples, diviseurs et nombres premiers",
+       "id": "TCL-math-l2"
+      },
+      {
+       "t": "العمليات في R: القوى والجذور المربعة",
+       "f": "Opérations dans R : puissances et racines carrées",
+       "id": "TCL-math-l3"
+      },
+      {
+       "t": "المتطابقات الهامة: النشر والتعميل",
+       "f": "Identités remarquables : développement et factorisation",
+       "id": "TCL-math-l4"
+      },
+      {
+       "t": "الترتيب في R والمجالات",
+       "f": "L’ordre dans R et les intervalles",
+       "id": "TCL-math-l5"
+      },
+      {
+       "t": "القيمة المطلقة والتأطير والتقريب",
+       "f": "Valeur absolue, encadrement et approximation",
+       "id": "TCL-math-l6"
+      },
+      {
+       "t": "التناسبية والنسبة المئوية",
+       "f": "Proportionnalité et pourcentages",
+       "id": "TCL-math-l7"
+      }
+     ]
+    },
+    {
+     "u": "الدورة الأولى / المعادلات والمتراجحات والنظمات",
+     "l": [
+      {
+       "t": "المعادلات من الدرجة الأولى بمجهول واحد",
+       "f": "Équations du premier degré à une inconnue",
+       "id": "TCL-math-l8"
+      },
+      {
+       "t": "المتراجحات من الدرجة الأولى بمجهول واحد",
+       "f": "Inéquations du premier degré à une inconnue",
+       "id": "TCL-math-l9"
+      },
+      {
+       "t": "نظمة معادلتين من الدرجة الأولى بمجهولين",
+       "f": "Systèmes de deux équations du premier degré à deux inconnues",
+       "id": "TCL-math-l10"
+      },
+      {
+       "t": "حل مسائل باستعمال المعادلات والنظمات",
+       "f": "Mise en équation et résolution de problèmes",
+       "id": "TCL-math-l11"
+      }
+     ]
+    },
+    {
+     "u": "الدورة الثانية / الهندسة التحليلية",
+     "l": [
+      {
+       "t": "المعلم في المستوى: إحداثيات نقطة ومتجهة",
+       "f": "Repère du plan : coordonnées d’un point et d’un vecteur",
+       "id": "TCL-math-l12"
+      },
+      {
+       "t": "معادلة مستقيم والمعامل الموجه",
+       "f": "Équation d’une droite et coefficient directeur",
+       "id": "TCL-math-l13"
+      },
+      {
+       "t": "الأوضاع النسبية لمستقيمين في المستوى",
+       "f": "Positions relatives de deux droites du plan",
+       "id": "TCL-math-l14"
+      }
+     ]
+    },
+    {
+     "u": "الدورة الثانية / الدوال العددية",
+     "l": [
+      {
+       "t": "عموميات حول الدوال العددية: مجموعة التعريف والصورة والتمثيل المبياني",
+       "f": "Généralités sur les fonctions : ensemble de définition, image et courbe",
+       "id": "TCL-math-l15"
+      },
+      {
+       "t": "تغيرات دالة عددية ومطارفها",
+       "f": "Variations et extremums d’une fonction",
+       "id": "TCL-math-l16"
+      },
+      {
+       "t": "الدوال الخطية والتآلفية",
+       "f": "Fonctions linéaires et affines",
+       "id": "TCL-math-l17"
+      },
+      {
+       "t": "الدالة x ↦ ax²",
+       "f": "La fonction x ↦ ax²",
+       "id": "TCL-math-l18"
+      },
+      {
+       "t": "الدالة x ↦ a/x",
+       "f": "La fonction x ↦ a/x",
+       "id": "TCL-math-l19"
+      }
+     ]
+    },
+    {
+     "u": "الدورة الثانية / الإحصاء",
+     "l": [
+      {
+       "t": "الجداول والتمثيلات المبيانية الإحصائية",
+       "f": "Tableaux et représentations graphiques statistiques",
+       "id": "TCL-math-l20"
+      },
+      {
+       "t": "وسيطات الوضع: المعدل والوسيط والمنوال",
+       "f": "Paramètres de position : moyenne, médiane et mode",
+       "id": "TCL-math-l21"
+      },
+      {
+       "t": "وسيطات التشتت: المغايرة والانحراف الطرازي",
+       "f": "Paramètres de dispersion : variance et écart type",
+       "id": "TCL-math-l22"
+      }
+     ]
+    }
+   ]
+  },
+  "svt": {
+   "conf": "medium",
+   "units": [
+    {
+     "u": "الوحدة 1: الماء مصدر الحياة / الفصل 1: استغلال المياه وتلويثها",
+     "l": [
+      {
+       "t": "الموارد المائية وأهمية الماء للكائنات الحية",
+       "f": "Les ressources en eau et l’importance de l’eau pour les êtres vivants",
+       "id": "TCL-svt-l1"
+      },
+      {
+       "t": "الإسراف في استغلال المياه: الاستهلاك المنزلي والصناعي والفلاحي",
+       "f": "La surexploitation de l’eau : usages domestiques, industriels et agricoles",
+       "id": "TCL-svt-l2"
+      },
+      {
+       "t": "تلوث المياه: مفهومه ومصادره",
+       "f": "La pollution de l’eau : notion et sources",
+       "id": "TCL-svt-l3"
+      },
+      {
+       "t": "التخاصب وقياس تلوث المياه ومعايير الجودة",
+       "f": "Eutrophisation, mesure de la pollution et critères de qualité de l’eau",
+       "id": "TCL-svt-l4"
+      },
+      {
+       "t": "التنقيب عن المياه الجوفية: الطرق التقليدية والحديثة",
+       "f": "La prospection des eaux souterraines : méthodes traditionnelles et modernes",
+       "id": "TCL-svt-l5"
+      }
+     ]
+    },
+    {
+     "u": "الوحدة 1: الماء مصدر الحياة / الفصل 2: تكوين المدخرات المائية",
+     "l": [
+      {
+       "t": "المدخرات المائية السطحية والسدود",
+       "f": "Les réserves d’eau de surface et les barrages",
+       "id": "TCL-svt-l6"
+      },
+      {
+       "t": "الصخور الخازنة: المسامية والنفاذية",
+       "f": "Les roches réservoirs : porosité et perméabilité",
+       "id": "TCL-svt-l7"
+      },
+      {
+       "t": "أنواع السدائم المائية والمياه الكارستية",
+       "f": "Les types de nappes et les eaux karstiques",
+       "id": "TCL-svt-l8"
+      }
+     ]
+    },
+    {
+     "u": "الوحدة 1: الماء مصدر الحياة / الفصل 3: دورة الماء والماء الشروب",
+     "l": [
+      {
+       "t": "دورة الماء",
+       "f": "Le cycle de l’eau",
+       "id": "TCL-svt-l9"
+      },
+      {
+       "t": "الماء الشروب: المعايير والمعالجة",
+       "f": "L’eau potable : critères et traitement",
+       "id": "TCL-svt-l10"
+      }
+     ]
+    },
+    {
+     "u": "الوحدة 2: التوازنات الطبيعية",
+     "l": [
+      {
+       "t": "الحميلة البيئية ومكوناتها",
+       "f": "L’écosystème et ses composantes",
+       "id": "TCL-svt-l11"
+      },
+      {
+       "t": "السلاسل والشبكات الغذائية وتدفق الطاقة",
+       "f": "Chaînes et réseaux trophiques, flux d’énergie",
+       "id": "TCL-svt-l12"
+      },
+      {
+       "t": "اختلال التوازنات الطبيعية: دور الإنسان",
+       "f": "Le déséquilibre des milieux naturels : rôle de l’Homme",
+       "id": "TCL-svt-l13"
+      },
+      {
+       "t": "تلوث الهواء والتربة والاحتباس الحراري",
+       "f": "Pollution de l’air et du sol, effet de serre",
+       "id": "TCL-svt-l14"
+      },
+      {
+       "t": "المحافظة على التوازنات الطبيعية",
+       "f": "La préservation des équilibres naturels",
+       "id": "TCL-svt-l15"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "1BACL": {
+  "arabe": {
+   "conf": "medium",
+   "units": [
+    {
+     "u": "الدورة الأولى / المجزوءة الأولى: الشعر العربي بين التعبير عن الذات والتعبير عن الجماعة",
+     "l": [
+      {
+       "t": "الشعر العربي القديم والتعبير عن الذات",
+       "id": "1BACL-arabe-l1"
+      },
+      {
+       "t": "الشعر العربي القديم والتعبير عن الجماعة",
+       "id": "1BACL-arabe-l2"
+      },
+      {
+       "t": "منهجية تحليل نص شعري قديم",
+       "id": "1BACL-arabe-l3"
+      },
+      {
+       "t": "بحر الوافر",
+       "id": "1BACL-arabe-l4"
+      },
+      {
+       "t": "بحر الكامل",
+       "id": "1BACL-arabe-l5"
+      },
+      {
+       "t": "بحر المتقارب",
+       "id": "1BACL-arabe-l6"
+      },
+      {
+       "t": "بحر الخفيف",
+       "id": "1BACL-arabe-l7"
+      },
+      {
+       "t": "التشبيه الضمني",
+       "id": "1BACL-arabe-l8"
+      },
+      {
+       "t": "التشبيه التمثيلي",
+       "id": "1BACL-arabe-l9"
+      },
+      {
+       "t": "مهارة وضع تصميم",
+       "id": "1BACL-arabe-l10"
+      }
+     ]
+    },
+    {
+     "u": "الدورة الأولى / المجزوءة الثانية: الشعر العربي ومظاهر التحولات الحضارية والاجتماعية والثقافية والفنية",
+     "l": [
+      {
+       "t": "الشعر العربي والتحولات الحضارية والاجتماعية",
+       "id": "1BACL-arabe-l11"
+      },
+      {
+       "t": "الشعر العربي والتحولات الثقافية والفنية",
+       "id": "1BACL-arabe-l12"
+      },
+      {
+       "t": "الموشح: بنيته وخصائصه",
+       "id": "1BACL-arabe-l13"
+      },
+      {
+       "t": "بحر الرمل",
+       "id": "1BACL-arabe-l14"
+      },
+      {
+       "t": "بحر الرجز",
+       "id": "1BACL-arabe-l15"
+      },
+      {
+       "t": "القافية: حروفها وأنواعها",
+       "id": "1BACL-arabe-l16"
+      },
+      {
+       "t": "الاستعارة التصريحية والاستعارة المكنية",
+       "id": "1BACL-arabe-l17"
+      },
+      {
+       "t": "مهارة الشرح والتفسير",
+       "id": "1BACL-arabe-l18"
+      }
+     ]
+    },
+    {
+     "u": "الدورة الثانية / المجزوءة الثالثة: بنية النص النثري القديم",
+     "l": [
+      {
+       "t": "الحكي والوصف: المقامة",
+       "id": "1BACL-arabe-l19"
+      },
+      {
+       "t": "الحكي والوصف: الرحلة",
+       "id": "1BACL-arabe-l20"
+      },
+      {
+       "t": "الحجاج: الخطابة",
+       "id": "1BACL-arabe-l21"
+      },
+      {
+       "t": "الحجاج: الترسل",
+       "id": "1BACL-arabe-l22"
+      },
+      {
+       "t": "الحجاج: المناظرة",
+       "id": "1BACL-arabe-l23"
+      },
+      {
+       "t": "الإنشاء الطلبي والإنشاء غير الطلبي",
+       "id": "1BACL-arabe-l24"
+      },
+      {
+       "t": "الأمر والنهي",
+       "id": "1BACL-arabe-l25"
+      },
+      {
+       "t": "الاستفهام",
+       "id": "1BACL-arabe-l26"
+      },
+      {
+       "t": "التمني والنداء",
+       "id": "1BACL-arabe-l27"
+      },
+      {
+       "t": "الفصل والوصل",
+       "id": "1BACL-arabe-l28"
+      },
+      {
+       "t": "الإيجاز والإطناب",
+       "id": "1BACL-arabe-l29"
+      },
+      {
+       "t": "مهارة التعليق والحكم",
+       "id": "1BACL-arabe-l30"
+      }
+     ]
+    },
+    {
+     "u": "الدورة الثانية / المجزوءة الرابعة: قضايا أدبية ونقدية",
+     "l": [
+      {
+       "t": "عمود الشعر",
+       "id": "1BACL-arabe-l31"
+      },
+      {
+       "t": "التخييل الشعري",
+       "id": "1BACL-arabe-l32"
+      },
+      {
+       "t": "اللفظ والمعنى",
+       "id": "1BACL-arabe-l33"
+      },
+      {
+       "t": "الطبع والصنعة",
+       "id": "1BACL-arabe-l34"
+      },
+      {
+       "t": "المجاز العقلي",
+       "id": "1BACL-arabe-l35"
+      },
+      {
+       "t": "المجاز المرسل وعلاقاته",
+       "id": "1BACL-arabe-l36"
+      },
+      {
+       "t": "الاستعارة المرشحة والمجردة",
+       "id": "1BACL-arabe-l37"
+      },
+      {
+       "t": "الاستعارة الأصلية والتبعية",
+       "id": "1BACL-arabe-l38"
+      },
+      {
+       "t": "مهارة العرض الشفهي",
+       "id": "1BACL-arabe-l39"
+      }
+     ]
+    }
+   ]
+  },
+  "math": {
+   "conf": "high",
+   "units": [
+    {
+     "u": "المنطق",
+     "l": [
+      {
+       "t": "العبارات والمكممات",
+       "f": "Propositions et quantificateurs",
+       "id": "1BACL-math-l1"
+      },
+      {
+       "t": "العمليات المنطقية: النفي والعطف والفصل والاستلزام والتكافؤ",
+       "f": "Opérations logiques : négation, conjonction, disjonction, implication et équivalence",
+       "id": "1BACL-math-l2"
+      },
+      {
+       "t": "أنماط الاستدلال الرياضي",
+       "f": "Les types de raisonnement mathématique",
+       "id": "1BACL-math-l3"
+      }
+     ]
+    },
+    {
+     "u": "الحساب العددي",
+     "l": [
+      {
+       "t": "التناسبية والنسبة المئوية",
+       "f": "Proportionnalité et pourcentages",
+       "id": "1BACL-math-l4"
+      },
+      {
+       "t": "السلم والتصاميم والخرائط",
+       "f": "Échelles, plans et cartes",
+       "id": "1BACL-math-l5"
+      },
+      {
+       "t": "المعادلات من الدرجة الثانية بمجهول واحد",
+       "f": "Équations du second degré à une inconnue",
+       "id": "1BACL-math-l6"
+      },
+      {
+       "t": "معادلات تؤول إلى الدرجة الثانية",
+       "f": "Équations se ramenant au second degré",
+       "id": "1BACL-math-l7"
+      },
+      {
+       "t": "إشارة ثلاثية الحدود والمتراجحات من الدرجة الثانية",
+       "f": "Signe du trinôme et inéquations du second degré",
+       "id": "1BACL-math-l8"
+      },
+      {
+       "t": "نظمة معادلتين من الدرجة الأولى بمجهولين",
+       "f": "Systèmes de deux équations du premier degré à deux inconnues",
+       "id": "1BACL-math-l9"
+      },
+      {
+       "t": "ترييض وضعيات: معادلات ومتراجحات ونظمات",
+       "f": "Mise en équation de situations : équations, inéquations et systèmes",
+       "id": "1BACL-math-l10"
+      }
+     ]
+    },
+    {
+     "u": "التعداد",
+     "l": [
+      {
+       "t": "شجرة الإمكانيات ومبدأ الجداء",
+       "f": "Arbre des choix et principe du produit",
+       "id": "1BACL-math-l11"
+      },
+      {
+       "t": "الترتيبات والتبديلات",
+       "f": "Arrangements et permutations",
+       "id": "1BACL-math-l12"
+      },
+      {
+       "t": "التأليفات وتطبيقات التعداد",
+       "f": "Combinaisons et applications du dénombrement",
+       "id": "1BACL-math-l13"
+      }
+     ]
+    },
+    {
+     "u": "المتتاليات العددية",
+     "l": [
+      {
+       "t": "عموميات حول المتتاليات العددية",
+       "f": "Généralités sur les suites numériques",
+       "id": "1BACL-math-l14"
+      },
+      {
+       "t": "المتتاليات الحسابية: الأساس والحد العام",
+       "f": "Suites arithmétiques : raison et terme général",
+       "id": "1BACL-math-l15"
+      },
+      {
+       "t": "مجموع حدود متتابعة من متتالية حسابية",
+       "f": "Somme de termes consécutifs d’une suite arithmétique",
+       "id": "1BACL-math-l16"
+      },
+      {
+       "t": "المتتاليات الهندسية: الأساس والحد العام",
+       "f": "Suites géométriques : raison et terme général",
+       "id": "1BACL-math-l17"
+      },
+      {
+       "t": "مجموع حدود متتابعة من متتالية هندسية",
+       "f": "Somme de termes consécutifs d’une suite géométrique",
+       "id": "1BACL-math-l18"
+      },
+      {
+       "t": "حل مسائل بالمتتاليات الحسابية والهندسية",
+       "f": "Problèmes sur les suites arithmétiques et géométriques",
+       "id": "1BACL-math-l19"
+      }
+     ]
+    },
+    {
+     "u": "عموميات حول الدوال العددية",
+     "l": [
+      {
+       "t": "مجموعة التعريف والتمثيل المبياني",
+       "f": "Ensemble de définition et représentation graphique",
+       "id": "1BACL-math-l20"
+      },
+      {
+       "t": "زوجية دالة عددية",
+       "f": "Parité d’une fonction",
+       "id": "1BACL-math-l21"
+      },
+      {
+       "t": "تغيرات دالة ومطارفها",
+       "f": "Variations et extremums d’une fonction",
+       "id": "1BACL-math-l22"
+      }
+     ]
+    },
+    {
+     "u": "النهايات",
+     "l": [
+      {
+       "t": "نهايات الدوال الحدودية",
+       "f": "Limites des fonctions polynômes",
+       "id": "1BACL-math-l23"
+      },
+      {
+       "t": "نهايات الدوال الجذرية",
+       "f": "Limites des fonctions rationnelles",
+       "id": "1BACL-math-l24"
+      }
+     ]
+    },
+    {
+     "u": "الاشتقاق",
+     "l": [
+      {
+       "t": "العدد المشتق ومعادلة المماس",
+       "f": "Nombre dérivé et équation de la tangente",
+       "id": "1BACL-math-l25"
+      },
+      {
+       "t": "حساب الدوال المشتقة للدوال الحدودية والجذرية",
+       "f": "Calcul des dérivées des fonctions polynômes et rationnelles",
+       "id": "1BACL-math-l26"
+      },
+      {
+       "t": "إشارة المشتقة وتغيرات دالة والمطارف",
+       "f": "Signe de la dérivée, variations et extremums",
+       "id": "1BACL-math-l27"
+      }
+     ]
+    },
+    {
+     "u": "دراسة الدوال وتمثيلها المبياني",
+     "l": [
+      {
+       "t": "دراسة وتمثيل الدوال الحدودية من الدرجة الثانية",
+       "f": "Étude et représentation des fonctions polynômes du second degré",
+       "id": "1BACL-math-l28"
+      },
+      {
+       "t": "دراسة وتمثيل الدوال الحدودية من الدرجة الثالثة",
+       "f": "Étude et représentation des fonctions polynômes du troisième degré",
+       "id": "1BACL-math-l29"
+      },
+      {
+       "t": "دراسة وتمثيل الدوال المتخاطة",
+       "f": "Étude et représentation des fonctions homographiques",
+       "id": "1BACL-math-l30"
+      },
+      {
+       "t": "الحل المبياني للمعادلات والمتراجحات",
+       "f": "Résolution graphique d’équations et d’inéquations",
+       "id": "1BACL-math-l31"
+      }
+     ]
+    }
+   ]
+  },
+  "svt": {
+   "conf": "low",
+   "units": [
+    {
+     "u": "الوحدة 1: التوالد عند الإنسان",
+     "l": [
+      {
+       "t": "الجهاز التناسلي عند الرجل وعند المرأة",
+       "f": "Les appareils reproducteurs de l’homme et de la femme",
+       "id": "1BACL-svt-l1"
+      },
+      {
+       "t": "تشكل الأمشاج: الحيوانات المنوية والبويضات",
+       "f": "La formation des gamètes : spermatozoïdes et ovules",
+       "id": "1BACL-svt-l2"
+      },
+      {
+       "t": "الدورة الجنسية عند المرأة",
+       "f": "Le cycle sexuel de la femme",
+       "id": "1BACL-svt-l3"
+      },
+      {
+       "t": "التنظيم الهرموني لوظيفة التوالد",
+       "f": "La régulation hormonale de la reproduction",
+       "id": "1BACL-svt-l4"
+      },
+      {
+       "t": "الإخصاب والتعشيش",
+       "f": "La fécondation et la nidation",
+       "id": "1BACL-svt-l5"
+      },
+      {
+       "t": "الحمل والولادة والإرضاع",
+       "f": "La grossesse, l’accouchement et l’allaitement",
+       "id": "1BACL-svt-l6"
+      },
+      {
+       "t": "تنظيم النسل ووسائل منع الحمل",
+       "f": "La régulation des naissances et les moyens de contraception",
+       "id": "1BACL-svt-l7"
+      },
+      {
+       "t": "التعفنات المنقولة جنسيا والوقاية منها",
+       "f": "Les infections sexuellement transmissibles et leur prévention",
+       "id": "1BACL-svt-l8"
+      }
+     ]
+    },
+    {
+     "u": "الوحدة 2: الوراثة البشرية",
+     "l": [
+      {
+       "t": "الصبغيات والخريطة الصبغية عند الإنسان",
+       "f": "Les chromosomes et le caryotype humain",
+       "id": "1BACL-svt-l9"
+      },
+      {
+       "t": "انتقال الصفات الوراثية عند الإنسان",
+       "f": "La transmission des caractères héréditaires chez l’Homme",
+       "id": "1BACL-svt-l10"
+      },
+      {
+       "t": "الأمراض الوراثية غير المرتبطة بالجنس",
+       "f": "Les maladies héréditaires non liées au sexe",
+       "id": "1BACL-svt-l11"
+      },
+      {
+       "t": "الأمراض الوراثية المرتبطة بالجنس",
+       "f": "Les maladies héréditaires liées au sexe",
+       "id": "1BACL-svt-l12"
+      },
+      {
+       "t": "الشذوذ الصبغي",
+       "f": "Les anomalies chromosomiques",
+       "id": "1BACL-svt-l13"
+      },
+      {
+       "t": "زواج الأقارب وتشخيص ما قبل الولادة",
+       "f": "La consanguinité et le diagnostic prénatal",
+       "id": "1BACL-svt-l14"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "2BACL": {
+  "arabe": {
+   "conf": "high",
+   "units": [
+    {
+     "u": "الدورة الأولى / المجزوءة الأولى: من إحياء النموذج إلى سؤال الذات",
+     "l": [
+      {
+       "t": "إحياء النموذج: السياق والمفهوم والرواد",
+       "id": "2BACL-arabe-l1"
+      },
+      {
+       "t": "الشعر الإحيائي: خصائصه المضمونية والفنية",
+       "id": "2BACL-arabe-l2"
+      },
+      {
+       "t": "تحليل نص شعري إحيائي",
+       "id": "2BACL-arabe-l3"
+      },
+      {
+       "t": "سؤال الذات: السياق ومدارسه (الديوان، الرابطة القلمية، أبولو)",
+       "id": "2BACL-arabe-l4"
+      },
+      {
+       "t": "شعر سؤال الذات: خصائصه المضمونية والفنية",
+       "id": "2BACL-arabe-l5"
+      },
+      {
+       "t": "تحليل نص شعري رومانسي",
+       "id": "2BACL-arabe-l6"
+      }
+     ]
+    },
+    {
+     "u": "الدورة الأولى / المجزوءة الثانية: من تكسير البنية إلى تجديد الرؤيا",
+     "l": [
+      {
+       "t": "تكسير البنية: السياق ونشأة شعر التفعيلة",
+       "id": "2BACL-arabe-l7"
+      },
+      {
+       "t": "شعر تكسير البنية: خصائص البنية الإيقاعية واللغة والصورة",
+       "id": "2BACL-arabe-l8"
+      },
+      {
+       "t": "تحليل نص من شعر تكسير البنية",
+       "id": "2BACL-arabe-l9"
+      },
+      {
+       "t": "تجديد الرؤيا: المفهوم والسياق",
+       "id": "2BACL-arabe-l10"
+      },
+      {
+       "t": "شعر الرؤيا: خصائصه المضمونية والفنية",
+       "id": "2BACL-arabe-l11"
+      },
+      {
+       "t": "تحليل نص من شعر تجديد الرؤيا",
+       "id": "2BACL-arabe-l12"
+      }
+     ]
+    },
+    {
+     "u": "الدورة الأولى / علوم اللغة",
+     "l": [
+      {
+       "t": "التوازي",
+       "id": "2BACL-arabe-l13"
+      },
+      {
+       "t": "التكرار",
+       "id": "2BACL-arabe-l14"
+      },
+      {
+       "t": "الصورة الشعرية: مكوناتها",
+       "id": "2BACL-arabe-l15"
+      },
+      {
+       "t": "الصورة الشعرية: وظائفها",
+       "id": "2BACL-arabe-l16"
+      },
+      {
+       "t": "السطر الشعري والمقطع الشعري",
+       "id": "2BACL-arabe-l17"
+      },
+      {
+       "t": "الوقفة العروضية والوقفة الدلالية",
+       "id": "2BACL-arabe-l18"
+      },
+      {
+       "t": "الرمز",
+       "id": "2BACL-arabe-l19"
+      },
+      {
+       "t": "الأسطورة",
+       "id": "2BACL-arabe-l20"
+      }
+     ]
+    },
+    {
+     "u": "الدورة الأولى / التعبير والإنشاء",
+     "l": [
+      {
+       "t": "مهارة كتابة إنشاء أدبي حول نص شعري",
+       "id": "2BACL-arabe-l21"
+      },
+      {
+       "t": "مهارة كتابة إنشاء أدبي حول قضية أدبية",
+       "id": "2BACL-arabe-l22"
+      }
+     ]
+    },
+    {
+     "u": "الدورة الأولى / المؤلفات: «ظاهرة الشعر الحديث» لأحمد المعداوي المجاطي",
+     "l": [
+      {
+       "t": "«ظاهرة الشعر الحديث»: المؤلِّف والكتاب وسياقه النقدي",
+       "id": "2BACL-arabe-l23"
+      },
+      {
+       "t": "الفصل الأول: التطور التدريجي في الشعر الحديث، نحو مضمون ذاتي",
+       "id": "2BACL-arabe-l24"
+      },
+      {
+       "t": "الفصل الأول: التطور التدريجي في الشعر الحديث، نحو شكل جديد",
+       "id": "2BACL-arabe-l25"
+      },
+      {
+       "t": "الفصل الثاني: تجربة الغربة والضياع",
+       "id": "2BACL-arabe-l26"
+      },
+      {
+       "t": "الفصل الثالث: تجربة الحياة والموت",
+       "id": "2BACL-arabe-l27"
+      },
+      {
+       "t": "الفصل الرابع: الشكل الجديد",
+       "id": "2BACL-arabe-l28"
+      },
+      {
+       "t": "«ظاهرة الشعر الحديث»: المنهج والمفاهيم والأسلوب",
+       "id": "2BACL-arabe-l29"
+      },
+      {
+       "t": "منهجية الإجابة عن سؤال المؤلفات حول «ظاهرة الشعر الحديث»",
+       "id": "2BACL-arabe-l30"
+      }
+     ]
+    },
+    {
+     "u": "الدورة الثانية / المجزوءة الثالثة: أشكال نثرية حديثة",
+     "l": [
+      {
+       "t": "القصة القصيرة: النشأة والخصائص الفنية",
+       "id": "2BACL-arabe-l31"
+      },
+      {
+       "t": "تحليل نص قصصي",
+       "id": "2BACL-arabe-l32"
+      },
+      {
+       "t": "المسرحية: النشأة والخصائص الفنية",
+       "id": "2BACL-arabe-l33"
+      },
+      {
+       "t": "تحليل نص مسرحي",
+       "id": "2BACL-arabe-l34"
+      }
+     ]
+    },
+    {
+     "u": "الدورة الثانية / المجزوءة الرابعة: المناهج النقدية الحديثة",
+     "l": [
+      {
+       "t": "المنهج الاجتماعي: الأسس والمفاهيم والرواد",
+       "id": "2BACL-arabe-l35"
+      },
+      {
+       "t": "تحليل نص نقدي من المنهج الاجتماعي",
+       "id": "2BACL-arabe-l36"
+      },
+      {
+       "t": "المنهج البنيوي: الأسس والمفاهيم والرواد",
+       "id": "2BACL-arabe-l37"
+      },
+      {
+       "t": "تحليل نص نقدي من المنهج البنيوي",
+       "id": "2BACL-arabe-l38"
+      }
+     ]
+    },
+    {
+     "u": "الدورة الثانية / علوم اللغة",
+     "l": [
+      {
+       "t": "الخطاطة السردية",
+       "id": "2BACL-arabe-l39"
+      },
+      {
+       "t": "النموذج العاملي",
+       "id": "2BACL-arabe-l40"
+      },
+      {
+       "t": "الاتساق",
+       "id": "2BACL-arabe-l41"
+      },
+      {
+       "t": "الانسجام",
+       "id": "2BACL-arabe-l42"
+      },
+      {
+       "t": "أساليب الحجاج",
+       "id": "2BACL-arabe-l43"
+      }
+     ]
+    },
+    {
+     "u": "الدورة الثانية / التعبير والإنشاء",
+     "l": [
+      {
+       "t": "مهارة كتابة إنشاء أدبي حول نص نثري إبداعي",
+       "id": "2BACL-arabe-l44"
+      },
+      {
+       "t": "مهارة كتابة إنشاء أدبي حول قضية نقدية",
+       "id": "2BACL-arabe-l45"
+      },
+      {
+       "t": "مهارة كتابة موضوع إنشائي حول قولة نقدية",
+       "id": "2BACL-arabe-l46"
+      }
+     ]
+    },
+    {
+     "u": "الدورة الثانية / المؤلفات: «اللص والكلاب» لنجيب محفوظ",
+     "l": [
+      {
+       "t": "«اللص والكلاب»: الكاتب وسياق الرواية ودلالة العنوان",
+       "id": "2BACL-arabe-l47"
+      },
+      {
+       "t": "تتبع الحدث: تلخيص الرواية وحبكتها",
+       "id": "2BACL-arabe-l48"
+      },
+      {
+       "t": "القوى الفاعلة: الشخصيات وعلاقاتها",
+       "id": "2BACL-arabe-l49"
+      },
+      {
+       "t": "البعد النفسي في الرواية",
+       "id": "2BACL-arabe-l50"
+      },
+      {
+       "t": "البعد الاجتماعي في الرواية",
+       "id": "2BACL-arabe-l51"
+      },
+      {
+       "t": "البنية السردية: الزمان والمكان والرؤية السردية",
+       "id": "2BACL-arabe-l52"
+      },
+      {
+       "t": "الأسلوب: اللغة والحوار والمونولوج الداخلي",
+       "id": "2BACL-arabe-l53"
+      },
+      {
+       "t": "رهانات الرواية ومنهجية الإجابة عن سؤال المؤلفات",
+       "id": "2BACL-arabe-l54"
+      }
+     ]
+    }
+   ]
+  },
+  "math": {
+   "conf": "low",
+   "units": [
+    {
+     "u": "الدورة الأولى / المتتاليات العددية",
+     "l": [
+      {
+       "t": "تذكير: المتتاليات الحسابية والهندسية",
+       "f": "Rappels : suites arithmétiques et géométriques",
+       "id": "2BACL-math-l1"
+      },
+      {
+       "t": "المتتاليات الترجعية من نوع u(n+1)=au(n)+b",
+       "f": "Suites récurrentes du type u(n+1)=au(n)+b",
+       "id": "2BACL-math-l2"
+      },
+      {
+       "t": "نهاية متتالية عددية",
+       "f": "Limite d’une suite numérique",
+       "id": "2BACL-math-l3"
+      }
+     ]
+    },
+    {
+     "u": "الدورة الأولى / الاشتقاق ودراسة الدوال",
+     "l": [
+      {
+       "t": "النهايات والفروع اللانهائية: المقاربات",
+       "f": "Limites et branches infinies : asymptotes",
+       "id": "2BACL-math-l4"
+      },
+      {
+       "t": "الدالة المشتقة وتغيرات دالة",
+       "f": "Fonction dérivée et variations",
+       "id": "2BACL-math-l5"
+      },
+      {
+       "t": "دراسة الدوال الحدودية",
+       "f": "Étude des fonctions polynômes",
+       "id": "2BACL-math-l6"
+      },
+      {
+       "t": "دراسة الدوال الجذرية",
+       "f": "Étude des fonctions rationnelles",
+       "id": "2BACL-math-l7"
+      },
+      {
+       "t": "الدوال الأصلية",
+       "f": "Fonctions primitives",
+       "id": "2BACL-math-l8"
+      }
+     ]
+    },
+    {
+     "u": "الدورة الثانية / الدوال اللوغاريتمية",
+     "l": [
+      {
+       "t": "دالة اللوغاريتم النبيري: التعريف والخاصيات الجبرية",
+       "f": "Fonction logarithme népérien : définition et propriétés algébriques",
+       "id": "2BACL-math-l9"
+      },
+      {
+       "t": "معادلات ومتراجحات تتضمن اللوغاريتم",
+       "f": "Équations et inéquations avec le logarithme",
+       "id": "2BACL-math-l10"
+      },
+      {
+       "t": "نهايات دالة اللوغاريتم ومشتقتها",
+       "f": "Limites et dérivée de la fonction logarithme",
+       "id": "2BACL-math-l11"
+      },
+      {
+       "t": "دراسة دوال تتضمن اللوغاريتم",
+       "f": "Étude de fonctions comportant un logarithme",
+       "id": "2BACL-math-l12"
+      }
+     ]
+    },
+    {
+     "u": "الدورة الثانية / الدوال الأسية",
+     "l": [
+      {
+       "t": "الدالة الأسية النبيرية: التعريف والخاصيات الجبرية",
+       "f": "Fonction exponentielle : définition et propriétés algébriques",
+       "id": "2BACL-math-l13"
+      },
+      {
+       "t": "معادلات ومتراجحات تتضمن الأسية",
+       "f": "Équations et inéquations avec l’exponentielle",
+       "id": "2BACL-math-l14"
+      },
+      {
+       "t": "نهايات الدالة الأسية ومشتقتها",
+       "f": "Limites et dérivée de la fonction exponentielle",
+       "id": "2BACL-math-l15"
+      },
+      {
+       "t": "دراسة دوال تتضمن الأسية",
+       "f": "Étude de fonctions comportant une exponentielle",
+       "id": "2BACL-math-l16"
+      }
+     ]
+    },
+    {
+     "u": "الدورة الثانية / التعداد والاحتمالات",
+     "l": [
+      {
+       "t": "التعداد: الترتيبات والتبديلات والتأليفات",
+       "f": "Dénombrement : arrangements, permutations et combinaisons",
+       "id": "2BACL-math-l17"
+      },
+      {
+       "t": "التجربة العشوائية والأحداث",
+       "f": "Expérience aléatoire et événements",
+       "id": "2BACL-math-l18"
+      },
+      {
+       "t": "احتمال حدث وفرضية تساوي الاحتمالات",
+       "f": "Probabilité d’un événement et équiprobabilité",
+       "id": "2BACL-math-l19"
+      },
+      {
+       "t": "الاحتمال الشرطي والأحداث المستقلة",
+       "f": "Probabilité conditionnelle et événements indépendants",
+       "id": "2BACL-math-l20"
+      },
+      {
+       "t": "المتغير العشوائي: قانون الاحتمال والأمل الرياضي",
+       "f": "Variable aléatoire : loi de probabilité et espérance",
+       "id": "2BACL-math-l21"
+      },
+      {
+       "t": "الاختبارات المتكررة والقانون الحداني",
+       "f": "Épreuves répétées et loi binomiale",
+       "id": "2BACL-math-l22"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "TC": {
+  "francais": {
+   "conf": "medium",
+   "units": [
+    {
+     "u": "Semestre 1 / Module 1 : Consolidation des acquis (genres et types de textes)",
+     "l": [
+      {
+       "t": "Les genres littéraires",
+       "id": "TC-francais-o1"
+      },
+      {
+       "t": "Les types de textes (narratif, descriptif, explicatif, argumentatif)",
+       "id": "TC-francais-o2"
+      },
+      {
+       "t": "L’image, l’affiche, la bande dessinée",
+       "id": "TC-francais-o3"
+      },
+      {
+       "t": "La poésie : versification et images",
+       "id": "TC-francais-o4"
+      }
+     ]
+    },
+    {
+     "u": "Semestre 1 / Module 2 : Étudier une nouvelle réaliste (Maupassant, « Aux champs » ou « La Ficelle », au choix)",
+     "l": [
+      {
+       "t": "La nouvelle : définition, structure et formes",
+       "id": "TC-francais-2"
+      },
+      {
+       "t": "Maupassant et la nouvelle réaliste : auteur et contexte",
+       "id": "TC-francais-l1"
+      },
+      {
+       "t": "Les points de vue narratifs",
+       "id": "TC-francais-1"
+      },
+      {
+       "t": "Le schéma narratif et le schéma actantiel",
+       "id": "TC-francais-l2"
+      },
+      {
+       "t": "« Aux champs » : résumé, structure et personnages",
+       "id": "TC-francais-l3"
+      },
+      {
+       "t": "« Aux champs » : thèmes, procédés et étude de texte",
+       "id": "TC-francais-l4"
+      },
+      {
+       "t": "« La Ficelle » : résumé, structure et personnages",
+       "id": "TC-francais-l5"
+      },
+      {
+       "t": "« La Ficelle » : thèmes, procédés et étude de texte",
+       "id": "TC-francais-l6"
+      }
+     ]
+    },
+    {
+     "u": "Semestre 2 / Module 3 : Étudier une nouvelle fantastique (Mérimée, « La Vénus d’Ille » ou Gautier, « Le Chevalier double », au choix)",
+     "l": [
+      {
+       "t": "Le registre fantastique : hésitation, indices et procédés",
+       "id": "TC-francais-l7"
+      },
+      {
+       "t": "« La Vénus d’Ille » : auteur, contexte, résumé et structure",
+       "id": "TC-francais-o5"
+      },
+      {
+       "t": "« La Vénus d’Ille » : personnages et thèmes",
+       "id": "TC-francais-l8"
+      },
+      {
+       "t": "« La Vénus d’Ille » : procédés du fantastique et étude de texte",
+       "id": "TC-francais-l9"
+      },
+      {
+       "t": "« Le Chevalier double » : auteur, contexte, résumé et structure",
+       "id": "TC-francais-l10"
+      },
+      {
+       "t": "« Le Chevalier double » : personnages, thème du double et étude de texte",
+       "id": "TC-francais-l11"
+      }
+     ]
+    },
+    {
+     "u": "Semestre 2 / Module 4 : Étudier une comédie (Molière, « Le Bourgeois gentilhomme »)",
+     "l": [
+      {
+       "t": "Le théâtre : vocabulaire, double énonciation et comédie classique",
+       "id": "TC-francais-l12"
+      },
+      {
+       "t": "« Le Bourgeois gentilhomme » : Molière, contexte et comédie-ballet",
+       "id": "TC-francais-o6"
+      },
+      {
+       "t": "« Le Bourgeois gentilhomme » : résumé et structure",
+       "id": "TC-francais-l13"
+      },
+      {
+       "t": "« Le Bourgeois gentilhomme » : personnages",
+       "id": "TC-francais-l14"
+      },
+      {
+       "t": "« Le Bourgeois gentilhomme » : thèmes et satire sociale",
+       "id": "TC-francais-l15"
+      },
+      {
+       "t": "« Le Bourgeois gentilhomme » : formes du comique",
+       "id": "TC-francais-l16"
+      },
+      {
+       "t": "« Le Bourgeois gentilhomme » : entraînement à l’étude de texte",
+       "id": "TC-francais-l17"
+      }
+     ]
+    },
+    {
+     "u": "Langue",
+     "l": [
+      {
+       "t": "La situation d’énonciation : énoncé ancré et énoncé coupé",
+       "id": "TC-francais-l18"
+      },
+      {
+       "t": "Les temps du récit : imparfait, passé simple et plus-que-parfait",
+       "id": "TC-francais-l19"
+      },
+      {
+       "t": "Les expansions du nom et la caractérisation",
+       "id": "TC-francais-l20"
+      },
+      {
+       "t": "Le discours rapporté : direct, indirect et indirect libre",
+       "id": "TC-francais-o7"
+      },
+      {
+       "t": "Les indicateurs de temps et de lieu et les connecteurs",
+       "id": "TC-francais-l21"
+      },
+      {
+       "t": "Le champ lexical, la dénotation et la connotation",
+       "id": "TC-francais-l22"
+      },
+      {
+       "t": "Les figures de style : analogie, opposition, insistance",
+       "id": "TC-francais-l23"
+      },
+      {
+       "t": "Les registres de langue et les registres littéraires",
+       "id": "TC-francais-l24"
+      }
+     ]
+    },
+    {
+     "u": "Production écrite",
+     "l": [
+      {
+       "t": "Rédiger un récit réaliste",
+       "id": "TC-francais-l25"
+      },
+      {
+       "t": "Rédiger un récit fantastique",
+       "id": "TC-francais-l26"
+      },
+      {
+       "t": "Écrire un portrait et une description",
+       "id": "TC-francais-l27"
+      },
+      {
+       "t": "Écrire une scène de comédie",
+       "id": "TC-francais-l28"
+      },
+      {
+       "t": "Le résumé de texte",
+       "id": "TC-francais-3"
+      },
+      {
+       "t": "L’argumentation : thème, thèse, arguments et exemples",
+       "id": "TC-francais-4"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "1BAC": {
+  "francais": {
+   "conf": "medium",
+   "units": [
+    {
+     "u": "Semestre 1 / Œuvre 1 : Ahmed Sefrioui, « La Boîte à merveilles »",
+     "l": [
+      {
+       "t": "Le récit de vie : autobiographie et roman autobiographique",
+       "id": "1BAC-francais-4"
+      },
+      {
+       "t": "« La Boîte à merveilles » : auteur et contexte",
+       "id": "1BAC-francais-l1"
+      },
+      {
+       "t": "« La Boîte à merveilles » : résumé et structure",
+       "id": "1BAC-francais-l2"
+      },
+      {
+       "t": "« La Boîte à merveilles » : personnages",
+       "id": "1BAC-francais-l3"
+      },
+      {
+       "t": "« La Boîte à merveilles » : thèmes (solitude, enfance, traditions, place de la femme)",
+       "id": "1BAC-francais-l4"
+      },
+      {
+       "t": "« La Boîte à merveilles » : lieux et temps du récit (Dar Chouafa, la médina de Fès)",
+       "id": "1BAC-francais-l5"
+      },
+      {
+       "t": "« La Boîte à merveilles » : procédés et style (double regard du narrateur)",
+       "id": "1BAC-francais-l6"
+      },
+      {
+       "t": "« La Boîte à merveilles » : entraînement à l’étude de texte",
+       "id": "1BAC-francais-l7"
+      }
+     ]
+    },
+    {
+     "u": "Œuvre 2 : Jean Anouilh, « Antigone »",
+     "l": [
+      {
+       "t": "La tragédie, de l’Antiquité à la tragédie moderne",
+       "id": "1BAC-francais-2"
+      },
+      {
+       "t": "« Antigone » : auteur, contexte et mythe antique",
+       "id": "1BAC-francais-l8"
+      },
+      {
+       "t": "« Antigone » : résumé et structure",
+       "id": "1BAC-francais-l9"
+      },
+      {
+       "t": "« Antigone » : personnages",
+       "id": "1BAC-francais-l10"
+      },
+      {
+       "t": "« Antigone » : thèmes (révolte, pouvoir, devoir, bonheur, mort)",
+       "id": "1BAC-francais-l11"
+      },
+      {
+       "t": "L’affrontement entre Antigone et Créon",
+       "id": "1BAC-francais-l12"
+      },
+      {
+       "t": "« Antigone » : procédés et style (chœur, didascalies, anachronismes, tragique)",
+       "id": "1BAC-francais-l13"
+      },
+      {
+       "t": "« Antigone » : entraînement à l’étude de texte",
+       "id": "1BAC-francais-l14"
+      }
+     ]
+    },
+    {
+     "u": "Œuvre 3 : Victor Hugo, « Le Dernier Jour d’un condamné »",
+     "l": [
+      {
+       "t": "Le roman à thèse",
+       "id": "1BAC-francais-3"
+      },
+      {
+       "t": "« Le Dernier Jour d’un condamné » : auteur, contexte et préface",
+       "id": "1BAC-francais-l15"
+      },
+      {
+       "t": "« Le Dernier Jour d’un condamné » : résumé et structure",
+       "id": "1BAC-francais-l16"
+      },
+      {
+       "t": "« Le Dernier Jour d’un condamné » : personnages",
+       "id": "1BAC-francais-l17"
+      },
+      {
+       "t": "« Le Dernier Jour d’un condamné » : thèmes (peine de mort, prison, temps, souffrance)",
+       "id": "1BAC-francais-l18"
+      },
+      {
+       "t": "« Le Dernier Jour d’un condamné » : procédés et style (journal fictif, monologue intérieur, registre pathétique)",
+       "id": "1BAC-francais-l19"
+      },
+      {
+       "t": "« Le Dernier Jour d’un condamné » : entraînement à l’étude de texte",
+       "id": "1BAC-francais-l20"
+      }
+     ]
+    },
+    {
+     "u": "Langue",
+     "l": [
+      {
+       "t": "L’énonciation : situation et indices d’énonciation",
+       "id": "1BAC-francais-l21"
+      },
+      {
+       "t": "La modalisation : certitude, doute et jugement",
+       "id": "1BAC-francais-l22"
+      },
+      {
+       "t": "Le discours rapporté : direct et indirect",
+       "id": "1BAC-francais-l23"
+      },
+      {
+       "t": "Le discours indirect libre et le discours narrativisé",
+       "id": "1BAC-francais-l24"
+      },
+      {
+       "t": "L’interrogation directe et indirecte",
+       "id": "1BAC-francais-l25"
+      },
+      {
+       "t": "Les figures d’analogie : comparaison, métaphore, personnification",
+       "id": "1BAC-francais-l26"
+      },
+      {
+       "t": "Les figures d’opposition : antithèse, oxymore, antiphrase",
+       "id": "1BAC-francais-l27"
+      },
+      {
+       "t": "Les figures d’insistance et d’atténuation : anaphore, énumération, gradation, hyperbole, litote, euphémisme",
+       "id": "1BAC-francais-l28"
+      },
+      {
+       "t": "Les figures de substitution : métonymie, synecdoque, périphrase",
+       "id": "1BAC-francais-l29"
+      },
+      {
+       "t": "Les registres littéraires : tragique, pathétique, lyrique, comique, ironique, polémique",
+       "id": "1BAC-francais-l30"
+      },
+      {
+       "t": "Le champ lexical et le vocabulaire des sentiments",
+       "id": "1BAC-francais-l31"
+      },
+      {
+       "t": "Exprimer la cause, la conséquence, le but et l’opposition",
+       "id": "1BAC-francais-o2"
+      },
+      {
+       "t": "Exprimer la condition, l’hypothèse et la concession",
+       "id": "1BAC-francais-l32"
+      }
+     ]
+    },
+    {
+     "u": "Production écrite",
+     "l": [
+      {
+       "t": "Analyser un sujet et trouver des arguments",
+       "id": "1BAC-francais-l33"
+      },
+      {
+       "t": "Rédiger un texte argumentatif",
+       "id": "1BAC-francais-o3"
+      },
+      {
+       "t": "Construire un paragraphe argumentatif : argument, explication, exemple",
+       "id": "1BAC-francais-l34"
+      },
+      {
+       "t": "Rédiger l’introduction et la conclusion",
+       "id": "1BAC-francais-l35"
+      },
+      {
+       "t": "Défendre, réfuter ou discuter un point de vue : le plan dialectique",
+       "id": "1BAC-francais-l36"
+      }
+     ]
+    },
+    {
+     "u": "Examen régional",
+     "l": [
+      {
+       "t": "Méthodologie de l’examen régional",
+       "id": "1BAC-francais-1"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "2BAC": {
+  "francais": {
+   "conf": "medium",
+   "units": [
+    {
+     "u": "Semestre 1 / Module 1 : Voltaire, « Candide ou l’optimisme »",
+     "l": [
+      {
+       "t": "« Candide » : Voltaire, les Lumières et le conte philosophique",
+       "id": "2BAC-francais-o1"
+      },
+      {
+       "t": "« Candide » : résumé et structure",
+       "id": "2BAC-francais-l1"
+      },
+      {
+       "t": "« Candide » : personnages",
+       "id": "2BAC-francais-l2"
+      },
+      {
+       "t": "« Candide » : thèmes (optimisme et mal, guerre, intolérance, esclavage)",
+       "id": "2BAC-francais-l3"
+      },
+      {
+       "t": "L’Eldorado et le jardin : utopie et leçon du conte",
+       "id": "2BAC-francais-l4"
+      },
+      {
+       "t": "« Candide » : procédés et style (ironie, parodie, satire)",
+       "id": "2BAC-francais-l5"
+      },
+      {
+       "t": "« Candide » : entraînement à l’étude de texte",
+       "id": "2BAC-francais-l6"
+      }
+     ]
+    },
+    {
+     "u": "Semestre 1 / Module 2 : Mohammed Khaïr-Eddine, « Il était une fois un vieux couple heureux »",
+     "l": [
+      {
+       "t": "« Il était une fois un vieux couple heureux » : auteur, contexte et roman maghrébin",
+       "id": "2BAC-francais-o2"
+      },
+      {
+       "t": "« Il était une fois un vieux couple heureux » : résumé et structure",
+       "id": "2BAC-francais-l7"
+      },
+      {
+       "t": "« Il était une fois un vieux couple heureux » : personnages",
+       "id": "2BAC-francais-l8"
+      },
+      {
+       "t": "« Il était une fois un vieux couple heureux » : thèmes (bonheur simple, nature, tradition et modernité)",
+       "id": "2BAC-francais-l9"
+      },
+      {
+       "t": "« Il était une fois un vieux couple heureux » : procédés et style (description, poésie, oralité)",
+       "id": "2BAC-francais-l10"
+      },
+      {
+       "t": "« Il était une fois un vieux couple heureux » : entraînement à l’étude de texte",
+       "id": "2BAC-francais-l11"
+      }
+     ]
+    },
+    {
+     "u": "Semestre 2 / Module 3 : Honoré de Balzac, « Le Père Goriot »",
+     "l": [
+      {
+       "t": "« Le Père Goriot » : Balzac, le réalisme et « La Comédie humaine »",
+       "id": "2BAC-francais-o3"
+      },
+      {
+       "t": "« Le Père Goriot » : résumé et structure",
+       "id": "2BAC-francais-l12"
+      },
+      {
+       "t": "« Le Père Goriot » : Goriot et ses filles",
+       "id": "2BAC-francais-l13"
+      },
+      {
+       "t": "« Le Père Goriot » : Rastignac, Vautrin et la société parisienne",
+       "id": "2BAC-francais-l14"
+      },
+      {
+       "t": "« Le Père Goriot » : thèmes (argent, ambition, paternité, apprentissage)",
+       "id": "2BAC-francais-l15"
+      },
+      {
+       "t": "« Le Père Goriot » : procédés et style (description réaliste, portrait, narrateur omniscient)",
+       "id": "2BAC-francais-l16"
+      },
+      {
+       "t": "« Le Père Goriot » : entraînement à l’étude de texte",
+       "id": "2BAC-francais-l17"
+      }
+     ]
+    },
+    {
+     "u": "Langue",
+     "l": [
+      {
+       "t": "Les outils de la langue pour analyser un texte",
+       "id": "2BAC-francais-o4"
+      },
+      {
+       "t": "L’énonciation et la modalisation",
+       "id": "2BAC-francais-l18"
+      },
+      {
+       "t": "Le discours rapporté et ses effets",
+       "id": "2BAC-francais-l19"
+      },
+      {
+       "t": "Les figures de style et leur interprétation",
+       "id": "2BAC-francais-l20"
+      },
+      {
+       "t": "L’ironie et les registres satirique et polémique",
+       "id": "2BAC-francais-l21"
+      },
+      {
+       "t": "Les registres lyrique, pathétique et réaliste",
+       "id": "2BAC-francais-l22"
+      },
+      {
+       "t": "Les connecteurs et les rapports logiques",
+       "id": "2BAC-francais-l23"
+      },
+      {
+       "t": "La cohérence du texte : reprises et progression thématique",
+       "id": "2BAC-francais-l24"
+      },
+      {
+       "t": "Le lexique de l’argumentation et du jugement",
+       "id": "2BAC-francais-l25"
+      }
+     ]
+    },
+    {
+     "u": "Production écrite",
+     "l": [
+      {
+       "t": "L’argumentation : stratégies et types de raisonnement",
+       "id": "2BAC-francais-1"
+      },
+      {
+       "t": "La production écrite : méthode générale",
+       "id": "2BAC-francais-2"
+      },
+      {
+       "t": "Le plan thématique, le plan dialectique et le plan analytique",
+       "id": "2BAC-francais-l26"
+      },
+      {
+       "t": "L’essai argumentatif : rédiger et illustrer",
+       "id": "2BAC-francais-l27"
+      },
+      {
+       "t": "Concéder et réfuter",
+       "id": "2BAC-francais-l28"
+      },
+      {
+       "t": "Le compte rendu critique d’une œuvre",
+       "id": "2BAC-francais-l29"
+      }
+     ]
+    },
+    {
+     "u": "Oral",
+     "l": [
+      {
+       "t": "Préparer l’oral : exposé et débat",
+       "id": "2BAC-francais-3"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

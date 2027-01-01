@@ -1,0 +1,1966 @@
+{
+ "TC": {
+  "math": {
+   "conf": "high",
+   "units": [
+    {
+     "u": "Semestre 1 — Arithmétique",
+     "l": [
+      {
+       "t": "الحسابيات في ℕ: الأعداد الزوجية والفردية، المضاعفات والقواسم",
+       "f": "Arithmétique dans ℕ : parité, multiples, diviseurs et critères de divisibilité",
+       "id": "TC-math-o1"
+      },
+      {
+       "t": "الأعداد الأولية والتفكيك إلى جداء عوامل أولية",
+       "f": "Nombres premiers et décomposition en facteurs premiers",
+       "id": "TC-math-k1"
+      },
+      {
+       "t": "القاسم المشترك الأكبر والمضاعف المشترك الأصغر",
+       "f": "PGCD et PPCM de deux entiers naturels",
+       "id": "TC-math-k2"
+      }
+     ]
+    },
+    {
+     "u": "Semestre 1 — Calcul vectoriel et projection",
+     "l": [
+      {
+       "t": "الحساب المتجهي في المستوى: تساوي متجهتين، المجموع وعلاقة شال",
+       "f": "Calcul vectoriel dans le plan : égalité, somme de vecteurs et relation de Chasles",
+       "id": "TC-math-5"
+      },
+      {
+       "t": "ضرب متجهة في عدد حقيقي والاستقامية",
+       "f": "Produit d'un vecteur par un réel et colinéarité",
+       "id": "TC-math-k3"
+      },
+      {
+       "t": "منتصف قطعة ومركز ثقل مثلث: الصيغ المتجهية",
+       "f": "Milieu d'un segment et centre de gravité : caractérisations vectorielles",
+       "id": "TC-math-k4"
+      },
+      {
+       "t": "الإسقاط في المستوى ومبرهنة طاليس",
+       "f": "La projection dans le plan et le théorème de Thalès",
+       "id": "TC-math-o2"
+      }
+     ]
+    },
+    {
+     "u": "Semestre 1 — Ensembles de nombres et ordre",
+     "l": [
+      {
+       "t": "مجموعات الأعداد ℕ و ℤ و 𝔻 و ℚ و ℝ",
+       "f": "Les ensembles de nombres ℕ, ℤ, 𝔻, ℚ et ℝ",
+       "id": "TC-math-2"
+      },
+      {
+       "t": "العمليات في ℝ: القوى والجذور المربعة والمتطابقات الهامة",
+       "f": "Opérations dans ℝ : puissances, racines carrées et identités remarquables",
+       "id": "TC-math-k5"
+      },
+      {
+       "t": "الترتيب في ℝ: خاصيات الترتيب والمجالات",
+       "f": "L'ordre dans ℝ : propriétés et intervalles",
+       "id": "TC-math-3"
+      },
+      {
+       "t": "القيمة المطلقة وخاصياتها",
+       "f": "La valeur absolue et ses propriétés",
+       "id": "TC-math-k6"
+      },
+      {
+       "t": "التأطير والتقريب والتقريبات العشرية",
+       "f": "Encadrement, approximation et approximations décimales",
+       "id": "TC-math-k7"
+      }
+     ]
+    },
+    {
+     "u": "Semestre 1 — La droite dans le plan",
+     "l": [
+      {
+       "t": "المعلم في المستوى: إحداثيات نقطة ومتجهة، شرط الاستقامية والمسافة",
+       "f": "Repère du plan : coordonnées, condition de colinéarité (déterminant) et distance",
+       "id": "TC-math-k8"
+      },
+      {
+       "t": "المستقيم في المستوى: تمثيل بارامتري ومعادلة ديكارتية",
+       "f": "La droite dans le plan : représentation paramétrique et équation cartésienne",
+       "id": "TC-math-6"
+      },
+      {
+       "t": "الأوضاع النسبية لمستقيمين في المستوى",
+       "f": "Positions relatives de deux droites du plan",
+       "id": "TC-math-k9"
+      }
+     ]
+    },
+    {
+     "u": "Semestre 1 — Les polynômes",
+     "l": [
+      {
+       "t": "الحدوديات: الدرجة والتساوي والعمليات",
+       "f": "Les polynômes : degré, égalité et opérations",
+       "id": "TC-math-4"
+      },
+      {
+       "t": "القسمة على x − a وجذر حدودية والتعميل",
+       "f": "Division par x − a, racine d'un polynôme et factorisation",
+       "id": "TC-math-k10"
+      }
+     ]
+    },
+    {
+     "u": "Semestre 1 — Équations, inéquations et systèmes",
+     "l": [
+      {
+       "t": "المعادلات والمتراجحات من الدرجة الأولى بمجهول واحد",
+       "f": "Équations et inéquations du premier degré à une inconnue",
+       "id": "TC-math-k11"
+      },
+      {
+       "t": "المعادلات من الدرجة الثانية بمجهول واحد: المميز",
+       "f": "Équations du second degré à une inconnue : le discriminant",
+       "id": "TC-math-1"
+      },
+      {
+       "t": "إشارة ثلاثية الحدود والمتراجحات من الدرجة الثانية",
+       "f": "Signe du trinôme et inéquations du second degré",
+       "id": "TC-math-k12"
+      },
+      {
+       "t": "نظمات معادلتين من الدرجة الأولى بمجهولين",
+       "f": "Systèmes de deux équations du premier degré à deux inconnues",
+       "id": "TC-math-k13"
+      },
+      {
+       "t": "المتراجحات من الدرجة الأولى بمجهولين وتجويه المستوى",
+       "f": "Inéquations du premier degré à deux inconnues et régionnement du plan",
+       "id": "TC-math-k14"
+      }
+     ]
+    },
+    {
+     "u": "Semestre 1 — Trigonométrie (partie 1)",
+     "l": [
+      {
+       "t": "الحساب المثلثي: الدائرة المثلثية والأفاصيل المنحنية",
+       "f": "Trigonométrie : radian, cercle trigonométrique et abscisses curvilignes",
+       "id": "TC-math-o3"
+      },
+      {
+       "t": "النسب المثلثية لعدد حقيقي والعلاقات بينها",
+       "f": "Rapports trigonométriques d'un réel et relations entre eux",
+       "id": "TC-math-k15"
+      },
+      {
+       "t": "النسب المثلثية للزوايا المرتبطة",
+       "f": "Lignes trigonométriques des angles associés",
+       "id": "TC-math-k16"
+      }
+     ]
+    },
+    {
+     "u": "Semestre 1 — Statistiques",
+     "l": [
+      {
+       "t": "الإحصاء: الجداول والتمثيلات المبيانية للمتسلسلات الإحصائية",
+       "f": "Statistiques : tableaux et représentations graphiques",
+       "id": "TC-math-o4"
+      },
+      {
+       "t": "وسيطات الوضع: المنوال والقيمة الوسطية والمعدل الحسابي",
+       "f": "Paramètres de position : mode, médiane et moyenne",
+       "id": "TC-math-k17"
+      },
+      {
+       "t": "وسيطات التشتت: الانحراف المتوسط والمغايرة والانحراف الطرازي",
+       "f": "Paramètres de dispersion : écart moyen, variance et écart-type",
+       "id": "TC-math-k18"
+      }
+     ]
+    },
+    {
+     "u": "Semestre 2 — Trigonométrie (partie 2)",
+     "l": [
+      {
+       "t": "التمثيل المبياني للدالتين sin و cos",
+       "f": "Représentation graphique des fonctions sinus et cosinus",
+       "id": "TC-math-k19"
+      },
+      {
+       "t": "المعادلات المثلثية الأساسية",
+       "f": "Équations trigonométriques fondamentales",
+       "id": "TC-math-o5"
+      },
+      {
+       "t": "المتراجحات المثلثية على مجال",
+       "f": "Inéquations trigonométriques sur un intervalle",
+       "id": "TC-math-k20"
+      },
+      {
+       "t": "الزوايا المحيطية والرباعيات الدائرية وعلاقات الجيب في مثلث",
+       "f": "Angles inscrits, quadrilatères inscriptibles et loi des sinus dans un triangle",
+       "id": "TC-math-k21"
+      }
+     ]
+    },
+    {
+     "u": "Semestre 2 — Fonctions numériques",
+     "l": [
+      {
+       "t": "عموميات حول الدوال العددية: مجموعة التعريف، الزوجية والتمثيل المبياني",
+       "f": "Généralités sur les fonctions : ensemble de définition, parité et courbe",
+       "id": "TC-math-7"
+      },
+      {
+       "t": "تغيرات دالة عددية والقيم القصوى والدنيا",
+       "f": "Variations d'une fonction, maximum et minimum",
+       "id": "TC-math-k22"
+      },
+      {
+       "t": "دراسة الدالة الحدودية من الدرجة الثانية: الشلجم",
+       "f": "Fonction polynôme du second degré : la parabole",
+       "id": "TC-math-k23"
+      },
+      {
+       "t": "دراسة الدالة المتخاطة: الهذلول",
+       "f": "Fonction homographique : l'hyperbole",
+       "id": "TC-math-k24"
+      },
+      {
+       "t": "الحل المبياني للمعادلات والمتراجحات",
+       "f": "Résolution graphique d'équations et d'inéquations",
+       "id": "TC-math-k25"
+      }
+     ]
+    },
+    {
+     "u": "Semestre 2 — Transformations du plan",
+     "l": [
+      {
+       "t": "التحويلات في المستوى: التماثل المركزي والتماثل المحوري والإزاحة",
+       "f": "Transformations du plan : symétries axiale et centrale, translation",
+       "id": "TC-math-o6"
+      },
+      {
+       "t": "التحاكي وخاصياته",
+       "f": "L'homothétie et ses propriétés",
+       "id": "TC-math-k26"
+      },
+      {
+       "t": "صور الأشكال بالتحويلات وحل مسائل هندسية",
+       "f": "Images de figures par les transformations et résolution de problèmes",
+       "id": "TC-math-k27"
+      }
+     ]
+    },
+    {
+     "u": "Semestre 2 — Produit scalaire",
+     "l": [
+      {
+       "t": "الجداء السلمي في المستوى: التعريف والخاصيات",
+       "f": "Le produit scalaire dans le plan : définition et propriétés",
+       "id": "TC-math-o7"
+      },
+      {
+       "t": "تطبيقات الجداء السلمي: العلاقات المترية، مبرهنة الكاشي ومبرهنة المتوسط",
+       "f": "Applications du produit scalaire : relations métriques, théorèmes d'Al-Kashi et de la médiane",
+       "id": "TC-math-k28"
+      }
+     ]
+    },
+    {
+     "u": "Semestre 2 — Géométrie dans l'espace",
+     "l": [
+      {
+       "t": "موضوعات الفضاء والأوضاع النسبية للمستقيمات والمستويات",
+       "f": "Axiomes de l'espace et positions relatives de droites et de plans",
+       "id": "TC-math-k29"
+      },
+      {
+       "t": "التوازي في الفضاء",
+       "f": "Le parallélisme dans l'espace",
+       "id": "TC-math-o8"
+      },
+      {
+       "t": "التعامد في الفضاء",
+       "f": "L'orthogonalité dans l'espace",
+       "id": "TC-math-k30"
+      },
+      {
+       "t": "مساحات وحجوم المجسمات الاعتيادية",
+       "f": "Aires et volumes des solides usuels",
+       "id": "TC-math-k31"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "1BAC": {
+  "math": {
+   "conf": "high",
+   "units": [
+    {
+     "u": "Semestre 1 — Notions de logique",
+     "l": [
+      {
+       "t": "مبادئ في المنطق: العبارات والدوال العبارية والمكممات والعمليات المنطقية",
+       "f": "Propositions, fonctions propositionnelles, quantificateurs et opérations logiques",
+       "id": "1BAC-math-k1"
+      },
+      {
+       "t": "الاستدلالات الرياضية: الخلف، الاستلزام المضاد للعكس، فصل الحالات والترجع",
+       "f": "Raisonnements : absurde, contraposée, disjonction des cas et récurrence",
+       "id": "1BAC-math-2"
+      }
+     ]
+    },
+    {
+     "u": "Semestre 1 — Généralités sur les fonctions",
+     "l": [
+      {
+       "t": "عموميات حول الدوال العددية: دالة مكبورة، مصغورة، محدودة والمطاريف",
+       "f": "Généralités sur les fonctions : fonctions majorées, minorées, bornées et extremums",
+       "id": "1BAC-math-o1"
+      },
+      {
+       "t": "مقارنة دالتين، الدالة الدورية والوضع النسبي لمنحنيين",
+       "f": "Comparaison de fonctions, fonctions périodiques et position relative de courbes",
+       "id": "1BAC-math-k2"
+      },
+      {
+       "t": "رتابة دالة ومركب دالتين",
+       "f": "Monotonie et composée de deux fonctions",
+       "id": "1BAC-math-k3"
+      },
+      {
+       "t": "التمثيل المبياني للدوال x ↦ ax³ و x ↦ √(x+a) ودالة الجزء الصحيح",
+       "f": "Représentation graphique des fonctions x ↦ ax³, x ↦ √(x+a) et partie entière",
+       "id": "1BAC-math-k4"
+      }
+     ]
+    },
+    {
+     "u": "Semestre 1 — Le barycentre",
+     "l": [
+      {
+       "t": "مرجح نقطتين متزنتين",
+       "f": "Barycentre de deux points pondérés",
+       "id": "1BAC-math-4"
+      },
+      {
+       "t": "مرجح ثلاث نقط وأربع نقط وخاصية التجميعية",
+       "f": "Barycentre de trois et quatre points, associativité",
+       "id": "1BAC-math-k5"
+      },
+      {
+       "t": "تطبيقات المرجح: الاستقامية وتقاطع المستقيمات ومجموعات النقط",
+       "f": "Applications du barycentre : alignement, concours et ensembles de points",
+       "id": "1BAC-math-k6"
+      }
+     ]
+    },
+    {
+     "u": "Semestre 1 — Produit scalaire et cercle",
+     "l": [
+      {
+       "t": "تحليلية الجداء السلمي في المستوى: المنظم والمسافة والزوايا",
+       "f": "Expression analytique du produit scalaire : norme, distance et angles",
+       "id": "1BAC-math-5"
+      },
+      {
+       "t": "المتجهة المنظمية على مستقيم ومسافة نقطة عن مستقيم",
+       "f": "Vecteur normal à une droite et distance d'un point à une droite",
+       "id": "1BAC-math-k7"
+      },
+      {
+       "t": "الدائرة: المعادلة الديكارتية والتمثيل البارامتري",
+       "f": "Le cercle : équation cartésienne et représentation paramétrique",
+       "id": "1BAC-math-k8"
+      },
+      {
+       "t": "الأوضاع النسبية لدائرة ومستقيم والمماس لدائرة",
+       "f": "Positions relatives d'un cercle et d'une droite, tangente au cercle",
+       "id": "1BAC-math-k9"
+      }
+     ]
+    },
+    {
+     "u": "Semestre 1 — Suites numériques",
+     "l": [
+      {
+       "t": "عموميات حول المتتاليات: متتالية ترجعية، مكبورة ومصغورة والرتابة",
+       "f": "Généralités sur les suites : suites récurrentes, bornées et monotonie",
+       "id": "1BAC-math-k10"
+      },
+      {
+       "t": "المتتاليات الحسابية والمتتاليات الهندسية",
+       "f": "Suites arithmétiques et suites géométriques",
+       "id": "1BAC-math-1"
+      },
+      {
+       "t": "دراسة متتاليات ترجعية باستعمال متتالية مساعدة",
+       "f": "Étude de suites récurrentes à l'aide d'une suite auxiliaire",
+       "id": "1BAC-math-k11"
+      }
+     ]
+    },
+    {
+     "u": "Semestre 1 — Calcul trigonométrique",
+     "l": [
+      {
+       "t": "صيغ الجمع وصيغ الزاوية المضاعفة",
+       "f": "Formules d'addition et de duplication",
+       "id": "1BAC-math-6"
+      },
+      {
+       "t": "تحويل الجداءات إلى مجاميع والمجاميع إلى جداءات",
+       "f": "Transformation de produits en sommes et de sommes en produits",
+       "id": "1BAC-math-k12"
+      },
+      {
+       "t": "تحويل a cos x + b sin x والمعادلات والمتراجحات المثلثية",
+       "f": "Transformation de a cos x + b sin x, équations et inéquations trigonométriques",
+       "id": "1BAC-math-k13"
+      }
+     ]
+    },
+    {
+     "u": "Semestre 2 — Limites",
+     "l": [
+      {
+       "t": "نهاية دالة عددية: النهاية المنتهية واللامنتهية في نقطة وفي اللانهاية",
+       "f": "Limites d'une fonction : limites finies et infinies, en un point et à l'infini",
+       "id": "1BAC-math-3"
+      },
+      {
+       "t": "العمليات على النهايات والأشكال غير المحددة",
+       "f": "Opérations sur les limites et formes indéterminées",
+       "id": "1BAC-math-k14"
+      },
+      {
+       "t": "النهايات والترتيب ونهايات الدوال المثلثية",
+       "f": "Limites et ordre, limites trigonométriques",
+       "id": "1BAC-math-k15"
+      }
+     ]
+    },
+    {
+     "u": "Semestre 2 — La rotation",
+     "l": [
+      {
+       "t": "الدوران في المستوى: التعريف والخاصيات",
+       "f": "La rotation dans le plan : définition et propriétés",
+       "id": "1BAC-math-o2"
+      },
+      {
+       "t": "صور الأشكال بدوران ومركب دورانين وتطبيقات",
+       "f": "Images de figures, composée de deux rotations et applications",
+       "id": "1BAC-math-k16"
+      }
+     ]
+    },
+    {
+     "u": "Semestre 2 — Dérivation",
+     "l": [
+      {
+       "t": "قابلية اشتقاق دالة في نقطة والعدد المشتق والمماس",
+       "f": "Dérivabilité en un point, nombre dérivé et tangente",
+       "id": "1BAC-math-k17"
+      },
+      {
+       "t": "الدالة المشتقة والعمليات على الدوال المشتقة",
+       "f": "Fonction dérivée et opérations sur les dérivées",
+       "id": "1BAC-math-k18"
+      },
+      {
+       "t": "تطبيقات الاشتقاق: الرتابة والمطاريف",
+       "f": "Applications de la dérivation : variations et extremums",
+       "id": "1BAC-math-k19"
+      },
+      {
+       "t": "المعادلة التفاضلية y″ + ω²y = 0",
+       "f": "L'équation différentielle y″ + ω²y = 0",
+       "id": "1BAC-math-k20"
+      }
+     ]
+    },
+    {
+     "u": "Semestre 2 — Vecteurs de l'espace",
+     "l": [
+      {
+       "t": "متجهات الفضاء: الحساب المتجهي والاستقامية",
+       "f": "Vecteurs de l'espace : calcul vectoriel et colinéarité",
+       "id": "1BAC-math-o3"
+      },
+      {
+       "t": "الاستوائية: متجهات مستوائية ونقط مستوائية",
+       "f": "Coplanarité de vecteurs et de points",
+       "id": "1BAC-math-k21"
+      }
+     ]
+    },
+    {
+     "u": "Semestre 2 — Étude des fonctions",
+     "l": [
+      {
+       "t": "الفروع اللانهائية: المقاربات والاتجاهات المقاربة",
+       "f": "Branches infinies : asymptotes et directions asymptotiques",
+       "id": "1BAC-math-k22"
+      },
+      {
+       "t": "تقعر منحنى ونقط الانعطاف ومحور ومركز التماثل",
+       "f": "Concavité, points d'inflexion, axe et centre de symétrie",
+       "id": "1BAC-math-k23"
+      },
+      {
+       "t": "دراسة وتمثيل الدوال الحدودية والجذرية",
+       "f": "Étude et représentation graphique de fonctions polynômes et rationnelles",
+       "id": "1BAC-math-o4"
+      },
+      {
+       "t": "دراسة الدوال اللاجذرية والدوال المثلثية",
+       "f": "Étude de fonctions irrationnelles et trigonométriques",
+       "id": "1BAC-math-k24"
+      }
+     ]
+    },
+    {
+     "u": "Semestre 2 — Géométrie analytique de l'espace",
+     "l": [
+      {
+       "t": "المعلم في الفضاء: إحداثيات نقطة ومتجهة والمحددة",
+       "f": "Repère de l'espace : coordonnées, colinéarité et déterminant de trois vecteurs",
+       "id": "1BAC-math-k25"
+      },
+      {
+       "t": "تمثيل بارامتري لمستقيم ومعادلة ديكارتية لمستوى",
+       "f": "Représentation paramétrique d'une droite et équation cartésienne d'un plan",
+       "id": "1BAC-math-o5"
+      },
+      {
+       "t": "الأوضاع النسبية للمستقيمات والمستويات في الفضاء تحليليا",
+       "f": "Positions relatives de droites et de plans : étude analytique",
+       "id": "1BAC-math-k26"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "1BACSM": {
+  "math": {
+   "conf": "high",
+   "units": [
+    {
+     "u": "Semestre 1 — Notions de logique",
+     "l": [
+      {
+       "t": "العبارات والدوال العبارية والمكممات",
+       "f": "Propositions, fonctions propositionnelles et quantificateurs",
+       "id": "1BACSM-math-k1"
+      },
+      {
+       "t": "العمليات المنطقية والقوانين المنطقية",
+       "f": "Opérations logiques et lois logiques",
+       "id": "1BACSM-math-k2"
+      },
+      {
+       "t": "الاستدلالات الرياضية: الخلف والاستلزام المضاد للعكس وفصل الحالات والتكافؤات المتتالية",
+       "f": "Raisonnements : absurde, contraposée, disjonction des cas et équivalences successives",
+       "id": "1BACSM-math-k3"
+      },
+      {
+       "t": "الاستدلال بالترجع",
+       "f": "Le raisonnement par récurrence",
+       "id": "1BACSM-math-k4"
+      }
+     ]
+    },
+    {
+     "u": "Semestre 1 — Ensembles et applications",
+     "l": [
+      {
+       "t": "المجموعات: التضمن، التقاطع، الاتحاد، الفرق، المتمم والجداء الديكارتي",
+       "f": "Ensembles : inclusion, parties, opérations et produit cartésien",
+       "id": "1BACSM-math-k5"
+      },
+      {
+       "t": "التطبيقات: الصورة المباشرة والصورة العكسية",
+       "f": "Applications : image directe et image réciproque",
+       "id": "1BACSM-math-k6"
+      },
+      {
+       "t": "التطبيق التبايني والشمولي والتقابلي والتقابل العكسي",
+       "f": "Injection, surjection, bijection et application réciproque",
+       "id": "1BACSM-math-k7"
+      },
+      {
+       "t": "مركب تطبيقين",
+       "f": "Composée de deux applications",
+       "id": "1BACSM-math-k8"
+      }
+     ]
+    },
+    {
+     "u": "Semestre 1 — Généralités sur les fonctions",
+     "l": [
+      {
+       "t": "الدوال المكبورة والمصغورة والمحدودة والمطاريف",
+       "f": "Fonctions majorées, minorées, bornées et extremums",
+       "id": "1BACSM-math-k9"
+      },
+      {
+       "t": "مقارنة الدوال والدوال الدورية",
+       "f": "Comparaison de fonctions et fonctions périodiques",
+       "id": "1BACSM-math-k10"
+      },
+      {
+       "t": "مركب دالتين ورتابته",
+       "f": "Composée de deux fonctions et monotonie",
+       "id": "1BACSM-math-k11"
+      },
+      {
+       "t": "دوال مرجعية: x ↦ ax³ و x ↦ √(x+a) ودالة الجزء الصحيح",
+       "f": "Fonctions de référence : x ↦ ax³, x ↦ √(x+a) et partie entière",
+       "id": "1BACSM-math-k12"
+      }
+     ]
+    },
+    {
+     "u": "Semestre 1 — Le barycentre",
+     "l": [
+      {
+       "t": "مرجح نقطتين متزنتين",
+       "f": "Barycentre de deux points pondérés",
+       "id": "1BACSM-math-k13"
+      },
+      {
+       "t": "مرجح ثلاث وأربع نقط والتجميعية والإحداثيات",
+       "f": "Barycentre de trois et quatre points : associativité et coordonnées",
+       "id": "1BACSM-math-k14"
+      },
+      {
+       "t": "تطبيقات المرجح: الاستقامية وتلاقي المستقيمات ومجموعات النقط",
+       "f": "Applications : alignement, concours de droites et ensembles de points",
+       "id": "1BACSM-math-k15"
+      }
+     ]
+    },
+    {
+     "u": "Semestre 1 — Produit scalaire et cercle",
+     "l": [
+      {
+       "t": "الصيغة التحليلية للجداء السلمي في المستوى وتطبيقاتها",
+       "f": "Expression analytique du produit scalaire dans le plan et applications",
+       "id": "1BACSM-math-k16"
+      },
+      {
+       "t": "المستقيم والمتجهة المنظمية ومسافة نقطة عن مستقيم",
+       "f": "Droite et vecteur normal, distance d'un point à une droite",
+       "id": "1BACSM-math-k17"
+      },
+      {
+       "t": "الدائرة: المعادلات والتمثيل البارامتري",
+       "f": "Le cercle : équations et représentation paramétrique",
+       "id": "1BACSM-math-k18"
+      },
+      {
+       "t": "الأوضاع النسبية لدائرة ومستقيم والمماسات",
+       "f": "Positions relatives d'un cercle et d'une droite, tangentes",
+       "id": "1BACSM-math-k19"
+      }
+     ]
+    },
+    {
+     "u": "Semestre 1 — Calcul trigonométrique",
+     "l": [
+      {
+       "t": "صيغ الجمع وصيغ الزاوية المضاعفة ونصف الزاوية",
+       "f": "Formules d'addition, de duplication et de l'angle moitié",
+       "id": "1BACSM-math-k20"
+      },
+      {
+       "t": "تحويل الجداءات إلى مجاميع والمجاميع إلى جداءات",
+       "f": "Transformation de produits en sommes et de sommes en produits",
+       "id": "1BACSM-math-k21"
+      },
+      {
+       "t": "تحويل a cos x + b sin x والمعادلات والمتراجحات المثلثية",
+       "f": "Transformation de a cos x + b sin x, équations et inéquations trigonométriques",
+       "id": "1BACSM-math-k22"
+      }
+     ]
+    },
+    {
+     "u": "Semestre 1 — Suites numériques",
+     "l": [
+      {
+       "t": "عموميات حول المتتاليات: الترجع والحصر والرتابة",
+       "f": "Généralités sur les suites : récurrence, suites bornées et monotonie",
+       "id": "1BACSM-math-k23"
+      },
+      {
+       "t": "المتتاليات الحسابية",
+       "f": "Suites arithmétiques",
+       "id": "1BACSM-math-k24"
+      },
+      {
+       "t": "المتتاليات الهندسية",
+       "f": "Suites géométriques",
+       "id": "1BACSM-math-k25"
+      },
+      {
+       "t": "دراسة متتاليات ترجعية مركبة",
+       "f": "Étude de suites récurrentes à l'aide de suites auxiliaires",
+       "id": "1BACSM-math-k26"
+      }
+     ]
+    },
+    {
+     "u": "Semestre 1 — Limites",
+     "l": [
+      {
+       "t": "نهاية دالة في نقطة والنهاية على اليمين وعلى اليسار",
+       "f": "Limite d'une fonction en un point, limites à droite et à gauche",
+       "id": "1BACSM-math-k27"
+      },
+      {
+       "t": "النهايات في اللانهاية ونهايات الدوال الحدودية والجذرية",
+       "f": "Limites à l'infini, fonctions polynômes et rationnelles",
+       "id": "1BACSM-math-k28"
+      },
+      {
+       "t": "العمليات على النهايات ورفع الأشكال غير المحددة والدوال اللاجذرية",
+       "f": "Opérations, levée des indéterminations et fonctions irrationnelles",
+       "id": "1BACSM-math-k29"
+      },
+      {
+       "t": "النهايات والترتيب ونهايات الدوال المثلثية",
+       "f": "Limites et ordre, limites trigonométriques",
+       "id": "1BACSM-math-k30"
+      }
+     ]
+    },
+    {
+     "u": "Semestre 1 — La rotation",
+     "l": [
+      {
+       "t": "الدوران في المستوى: التعريف والدوران العكسي والخاصيات",
+       "f": "La rotation : définition, rotation réciproque et propriétés",
+       "id": "1BACSM-math-k31"
+      },
+      {
+       "t": "مركب دورانين وتطبيقات الدوران في حل المسائل",
+       "f": "Composée de deux rotations et résolution de problèmes",
+       "id": "1BACSM-math-k32"
+      }
+     ]
+    },
+    {
+     "u": "Semestre 2 — Dérivation",
+     "l": [
+      {
+       "t": "قابلية الاشتقاق في نقطة والمماس والتقريب التآلفي",
+       "f": "Dérivabilité en un point, tangente et approximation affine",
+       "id": "1BACSM-math-k33"
+      },
+      {
+       "t": "الدالة المشتقة والعمليات والمشتقات المتتالية",
+       "f": "Fonction dérivée, opérations et dérivées successives",
+       "id": "1BACSM-math-k34"
+      },
+      {
+       "t": "الاشتقاق والرتابة والمطاريف",
+       "f": "Dérivation, variations et extremums",
+       "id": "1BACSM-math-k35"
+      },
+      {
+       "t": "المعادلة التفاضلية y″ + ω²y = 0",
+       "f": "L'équation différentielle y″ + ω²y = 0",
+       "id": "1BACSM-math-k36"
+      }
+     ]
+    },
+    {
+     "u": "Semestre 2 — Étude des fonctions",
+     "l": [
+      {
+       "t": "الفروع اللانهائية لمنحنى دالة",
+       "f": "Branches infinies d'une courbe",
+       "id": "1BACSM-math-k37"
+      },
+      {
+       "t": "التقعر ونقط الانعطاف وعناصر التماثل",
+       "f": "Concavité, points d'inflexion et éléments de symétrie",
+       "id": "1BACSM-math-k38"
+      },
+      {
+       "t": "دراسة وتمثيل الدوال الحدودية والجذرية واللاجذرية",
+       "f": "Étude et représentation de fonctions polynômes, rationnelles et irrationnelles",
+       "id": "1BACSM-math-k39"
+      },
+      {
+       "t": "دراسة وتمثيل الدوال المثلثية",
+       "f": "Étude et représentation de fonctions trigonométriques",
+       "id": "1BACSM-math-k40"
+      }
+     ]
+    },
+    {
+     "u": "Semestre 2 — Vecteurs et géométrie analytique de l'espace",
+     "l": [
+      {
+       "t": "متجهات الفضاء والاستقامية",
+       "f": "Vecteurs de l'espace et colinéarité",
+       "id": "1BACSM-math-k41"
+      },
+      {
+       "t": "المتجهات المستوائية والأساس في الفضاء",
+       "f": "Vecteurs coplanaires et base de l'espace",
+       "id": "1BACSM-math-k42"
+      },
+      {
+       "t": "المعلم في الفضاء والإحداثيات والمحددة",
+       "f": "Repère de l'espace, coordonnées et déterminant",
+       "id": "1BACSM-math-k43"
+      },
+      {
+       "t": "تمثيل بارامتري لمستقيم ومعادلة مستوى",
+       "f": "Représentation paramétrique d'une droite et équation d'un plan",
+       "id": "1BACSM-math-k44"
+      },
+      {
+       "t": "الأوضاع النسبية للمستقيمات والمستويات",
+       "f": "Positions relatives de droites et de plans",
+       "id": "1BACSM-math-k45"
+      }
+     ]
+    },
+    {
+     "u": "Semestre 2 — Dénombrement",
+     "l": [
+      {
+       "t": "رئيسي مجموعة منتهية والمبدأ الأساسي للتعداد",
+       "f": "Cardinal d'un ensemble fini et principe fondamental du dénombrement",
+       "id": "1BACSM-math-k46"
+      },
+      {
+       "t": "الترتيبات والتبديلات",
+       "f": "Arrangements avec et sans répétition, permutations",
+       "id": "1BACSM-math-k47"
+      },
+      {
+       "t": "التأليفات وصيغة حدانية نيوتن",
+       "f": "Combinaisons, triangle de Pascal et formule du binôme de Newton",
+       "id": "1BACSM-math-k48"
+      }
+     ]
+    },
+    {
+     "u": "Semestre 2 — Produit scalaire dans l'espace et sphère",
+     "l": [
+      {
+       "t": "الجداء السلمي في الفضاء وصيغته التحليلية",
+       "f": "Produit scalaire dans l'espace et expression analytique",
+       "id": "1BACSM-math-k49"
+      },
+      {
+       "t": "المتجهة المنظمية على مستوى والتعامد ومسافة نقطة عن مستوى",
+       "f": "Vecteur normal à un plan, orthogonalité et distance d'un point à un plan",
+       "id": "1BACSM-math-k50"
+      },
+      {
+       "t": "الفلكة: المعادلة الديكارتية",
+       "f": "La sphère : équation cartésienne",
+       "id": "1BACSM-math-k51"
+      },
+      {
+       "t": "الأوضاع النسبية لفلكة ومستوى ولفلكة ومستقيم",
+       "f": "Positions relatives d'une sphère avec un plan ou une droite",
+       "id": "1BACSM-math-k52"
+      }
+     ]
+    },
+    {
+     "u": "Semestre 2 — Arithmétique dans ℤ",
+     "l": [
+      {
+       "t": "قابلية القسمة والقسمة الإقليدية في ℤ",
+       "f": "Divisibilité et division euclidienne dans ℤ",
+       "id": "1BACSM-math-k53"
+      },
+      {
+       "t": "الأعداد الأولية والتفكيك إلى عوامل أولية",
+       "f": "Nombres premiers et décomposition en facteurs premiers",
+       "id": "1BACSM-math-k54"
+      },
+      {
+       "t": "القاسم المشترك الأكبر والمضاعف المشترك الأصغر وخوارزمية إقليدس",
+       "f": "PGCD, PPCM et algorithme d'Euclide",
+       "id": "1BACSM-math-k55"
+      },
+      {
+       "t": "الموافقة بترديد n والمجموعة ℤ/nℤ",
+       "f": "Congruence modulo n et ensemble ℤ/nℤ",
+       "id": "1BACSM-math-k56"
+      }
+     ]
+    },
+    {
+     "u": "Semestre 2 — Produit vectoriel",
+     "l": [
+      {
+       "t": "توجيه الفضاء والجداء المتجهي: التعريف والخاصيات",
+       "f": "Orientation de l'espace et produit vectoriel : définition et propriétés",
+       "id": "1BACSM-math-k57"
+      },
+      {
+       "t": "الصيغة التحليلية للجداء المتجهي وتطبيقاتها: المساحة والمسافة ومعادلة مستوى",
+       "f": "Expression analytique du produit vectoriel et applications : aire, distance, équation d'un plan",
+       "id": "1BACSM-math-k58"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "2BAC": {
+  "math": {
+   "conf": "high",
+   "units": [
+    {
+     "u": "Semestre 1 — Limites et continuité",
+     "l": [
+      {
+       "t": "اتصال دالة في نقطة وعلى مجال وتذكير بالنهايات",
+       "f": "Continuité en un point et sur un intervalle, rappels sur les limites",
+       "id": "2BAC-math-3"
+      },
+      {
+       "t": "صورة مجال بدالة متصلة ومبرهنة القيم الوسيطية",
+       "f": "Image d'un intervalle et théorème des valeurs intermédiaires",
+       "id": "2BAC-math-k1"
+      },
+      {
+       "t": "الدالة العكسية لدالة متصلة ورتيبة قطعا",
+       "f": "Fonction réciproque d'une fonction continue strictement monotone",
+       "id": "2BAC-math-k2"
+      },
+      {
+       "t": "دالة الجذر من الرتبة n والقوى الجذرية",
+       "f": "Fonction racine n-ième et puissances rationnelles",
+       "id": "2BAC-math-k3"
+      }
+     ]
+    },
+    {
+     "u": "Semestre 1 — Dérivation et étude des fonctions",
+     "l": [
+      {
+       "t": "الاشتقاق: مشتقة مركب دالتين ومشتقة الدالة العكسية",
+       "f": "Dérivée d'une composée et d'une fonction réciproque",
+       "id": "2BAC-math-k4"
+      },
+      {
+       "t": "دراسة الدوال: الرتابة والتقعر والفروع اللانهائية",
+       "f": "Étude de fonctions : variations, concavité et branches infinies",
+       "id": "2BAC-math-4"
+      }
+     ]
+    },
+    {
+     "u": "Semestre 1 — Suites numériques",
+     "l": [
+      {
+       "t": "نهاية متتالية عددية ومصاديق التقارب",
+       "f": "Limite d'une suite et critères de convergence",
+       "id": "2BAC-math-o1"
+      },
+      {
+       "t": "نهاية المتتاليات الهندسية ومتتاليات من الشكل uₙ₊₁ = auₙ + b",
+       "f": "Limite de qⁿ et de nʳ, suites uₙ₊₁ = auₙ + b",
+       "id": "2BAC-math-k5"
+      },
+      {
+       "t": "المتتاليات الترجعية من الشكل uₙ₊₁ = f(uₙ)",
+       "f": "Suites récurrentes uₙ₊₁ = f(uₙ)",
+       "id": "2BAC-math-k6"
+      }
+     ]
+    },
+    {
+     "u": "Semestre 1 — Fonctions primitives",
+     "l": [
+      {
+       "t": "الدوال الأصلية لدالة متصلة على مجال",
+       "f": "Fonctions primitives d'une fonction continue",
+       "id": "2BAC-math-o2"
+      },
+      {
+       "t": "حساب الدوال الأصلية: الدوال الاعتيادية والصيغ المركبة",
+       "f": "Calcul de primitives : fonctions usuelles et formes composées",
+       "id": "2BAC-math-k7"
+      }
+     ]
+    },
+    {
+     "u": "Semestre 1 — Fonctions logarithmiques",
+     "l": [
+      {
+       "t": "دالة اللوغاريتم النبيري: التعريف والخاصيات الجبرية",
+       "f": "Fonction logarithme népérien : définition et propriétés algébriques",
+       "id": "2BAC-math-5"
+      },
+      {
+       "t": "النهايات الاعتيادية ودراسة دالة اللوغاريتم النبيري",
+       "f": "Limites usuelles et étude de la fonction ln",
+       "id": "2BAC-math-k8"
+      },
+      {
+       "t": "المشتقة اللوغاريتمية ودراسة دوال تتضمن ln",
+       "f": "Dérivée logarithmique et étude de fonctions comportant ln",
+       "id": "2BAC-math-k9"
+      },
+      {
+       "t": "دالة اللوغاريتم للأساس a واللوغاريتم العشري",
+       "f": "Logarithme de base a et logarithme décimal",
+       "id": "2BAC-math-k10"
+      }
+     ]
+    },
+    {
+     "u": "Semestre 1 — Nombres complexes (partie 1)",
+     "l": [
+      {
+       "t": "الأعداد العقدية: الشكل الجبري والمرافق",
+       "f": "Nombres complexes : forme algébrique et conjugué",
+       "id": "2BAC-math-2"
+      },
+      {
+       "t": "التمثيل الهندسي ومعيار عدد عقدي",
+       "f": "Représentation géométrique et module d'un nombre complexe",
+       "id": "2BAC-math-k11"
+      },
+      {
+       "t": "عمدة عدد عقدي والشكل المثلثي",
+       "f": "Argument et forme trigonométrique",
+       "id": "2BAC-math-k12"
+      },
+      {
+       "t": "الأعداد العقدية والهندسة: الاستقامية والتعامد والزوايا",
+       "f": "Nombres complexes et géométrie : alignement, orthogonalité et angles",
+       "id": "2BAC-math-k13"
+      }
+     ]
+    },
+    {
+     "u": "Semestre 2 — Fonctions exponentielles",
+     "l": [
+      {
+       "t": "الدالة الأسية النبيرية: التعريف والخاصيات الجبرية",
+       "f": "Fonction exponentielle népérienne : définition et propriétés algébriques",
+       "id": "2BAC-math-1"
+      },
+      {
+       "t": "النهايات الاعتيادية ومشتقة الدالة الأسية",
+       "f": "Limites usuelles et dérivée de l'exponentielle",
+       "id": "2BAC-math-k14"
+      },
+      {
+       "t": "دراسة دوال تتضمن الدالة الأسية",
+       "f": "Étude de fonctions comportant l'exponentielle",
+       "id": "2BAC-math-k15"
+      },
+      {
+       "t": "الدالة الأسية للأساس a",
+       "f": "Fonction exponentielle de base a",
+       "id": "2BAC-math-k16"
+      }
+     ]
+    },
+    {
+     "u": "Semestre 2 — Nombres complexes (partie 2)",
+     "l": [
+      {
+       "t": "الترميز الأسي وصيغتا موافر وأولير",
+       "f": "Notation exponentielle, formules de Moivre et d'Euler",
+       "id": "2BAC-math-k17"
+      },
+      {
+       "t": "المعادلات من الدرجة الثانية بمعاملات حقيقية في ℂ",
+       "f": "Équations du second degré à coefficients réels dans ℂ",
+       "id": "2BAC-math-o3"
+      },
+      {
+       "t": "الكتابة العقدية للإزاحة والتحاكي والدوران",
+       "f": "Écriture complexe de la translation, de l'homothétie et de la rotation",
+       "id": "2BAC-math-k18"
+      }
+     ]
+    },
+    {
+     "u": "Semestre 2 — Calcul intégral",
+     "l": [
+      {
+       "t": "تكامل دالة متصلة على قطعة وخاصياته",
+       "f": "Intégrale d'une fonction continue sur un segment et propriétés",
+       "id": "2BAC-math-6"
+      },
+      {
+       "t": "التكامل والترتيب والقيمة المتوسطة",
+       "f": "Intégrale et ordre, valeur moyenne",
+       "id": "2BAC-math-k19"
+      },
+      {
+       "t": "تقنيات الحساب: المكاملة بالأجزاء",
+       "f": "Techniques de calcul : intégration par parties",
+       "id": "2BAC-math-k20"
+      },
+      {
+       "t": "حساب المساحات والحجوم",
+       "f": "Calcul d'aires et de volumes",
+       "id": "2BAC-math-k21"
+      }
+     ]
+    },
+    {
+     "u": "Semestre 2 — Équations différentielles",
+     "l": [
+      {
+       "t": "المعادلة التفاضلية y′ = ay + b",
+       "f": "Équation différentielle y′ = ay + b",
+       "id": "2BAC-math-o4"
+      },
+      {
+       "t": "المعادلة التفاضلية y″ + ay′ + by = 0",
+       "f": "Équation différentielle y″ + ay′ + by = 0",
+       "id": "2BAC-math-k22"
+      }
+     ]
+    },
+    {
+     "u": "Semestre 2 — Géométrie dans l'espace",
+     "l": [
+      {
+       "t": "الجداء السلمي في الفضاء ومعادلة مستوى معرف بنقطة ومتجهة منظمية",
+       "f": "Produit scalaire dans l'espace et plan défini par un point et un vecteur normal",
+       "id": "2BAC-math-k23"
+      },
+      {
+       "t": "الفلكة: المعادلة والأوضاع النسبية مع مستوى أو مستقيم",
+       "f": "La sphère : équation et positions relatives avec un plan ou une droite",
+       "id": "2BAC-math-o5"
+      },
+      {
+       "t": "الجداء المتجهي: التعريف والصيغة التحليلية",
+       "f": "Le produit vectoriel : définition et expression analytique",
+       "id": "2BAC-math-o6"
+      },
+      {
+       "t": "تطبيقات الجداء المتجهي: المساحة والمسافة عن مستقيم ومعادلة مستوى",
+       "f": "Applications du produit vectoriel : aire, distance à une droite et équation d'un plan",
+       "id": "2BAC-math-k24"
+      }
+     ]
+    },
+    {
+     "u": "Semestre 2 — Dénombrement et probabilités",
+     "l": [
+      {
+       "t": "التعداد: المبدأ الأساسي والترتيبات والتبديلات والتأليفات",
+       "f": "Dénombrement : principe fondamental, arrangements, permutations et combinaisons",
+       "id": "2BAC-math-k25"
+      },
+      {
+       "t": "احتمال حدث وفرضية تساوي الاحتمالات",
+       "f": "Probabilité d'un événement et équiprobabilité",
+       "id": "2BAC-math-7"
+      },
+      {
+       "t": "الاحتمال الشرطي والأحداث المستقلة",
+       "f": "Probabilité conditionnelle et événements indépendants",
+       "id": "2BAC-math-k26"
+      },
+      {
+       "t": "المتغير العشوائي: قانون الاحتمال والأمل الرياضي والمغايرة",
+       "f": "Variable aléatoire : loi, espérance et variance",
+       "id": "2BAC-math-k27"
+      },
+      {
+       "t": "الاختبارات المتكررة والقانون الحداني",
+       "f": "Épreuves répétées et loi binomiale",
+       "id": "2BAC-math-k28"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "2BACSMA": {
+  "math": {
+   "conf": "medium",
+   "units": [
+    {
+     "u": "Semestre 1 — Limites et continuité",
+     "l": [
+      {
+       "t": "الاتصال في نقطة وعلى مجال والعمليات ومركب دالتين متصلتين",
+       "f": "Continuité en un point et sur un intervalle, opérations et composée",
+       "id": "2BACSMA-math-k1"
+      },
+      {
+       "t": "صورة مجال ومبرهنة القيم الوسيطية والتفرع الثنائي",
+       "f": "Image d'un intervalle, théorème des valeurs intermédiaires et dichotomie",
+       "id": "2BACSMA-math-k2"
+      },
+      {
+       "t": "الدالة العكسية لدالة متصلة ورتيبة قطعا",
+       "f": "Fonction réciproque d'une fonction continue strictement monotone",
+       "id": "2BACSMA-math-k3"
+      },
+      {
+       "t": "دالة الجذر من الرتبة n والقوى الجذرية",
+       "f": "Fonction racine n-ième et puissances rationnelles",
+       "id": "2BACSMA-math-k4"
+      },
+      {
+       "t": "دالة قوس الظل Arctan",
+       "f": "La fonction Arctangente",
+       "id": "2BACSMA-math-k5"
+      }
+     ]
+    },
+    {
+     "u": "Semestre 1 — Dérivation, accroissements finis et étude des fonctions",
+     "l": [
+      {
+       "t": "قابلية الاشتقاق ومشتقة المركب ومشتقة الدالة العكسية",
+       "f": "Dérivabilité, dérivée d'une composée et d'une fonction réciproque",
+       "id": "2BACSMA-math-k6"
+      },
+      {
+       "t": "مبرهنة رول ومبرهنة التزايدات المنتهية",
+       "f": "Théorème de Rolle et théorème des accroissements finis",
+       "id": "2BACSMA-math-k7"
+      },
+      {
+       "t": "متفاوتة التزايدات المنتهية وتطبيقاتها على الرتابة",
+       "f": "Inégalité des accroissements finis et applications aux variations",
+       "id": "2BACSMA-math-k8"
+      },
+      {
+       "t": "دراسة الدوال: التقعر والفروع اللانهائية والتمثيل المبياني",
+       "f": "Étude de fonctions : concavité, branches infinies et courbe",
+       "id": "2BACSMA-math-k9"
+      },
+      {
+       "t": "الدوال الأصلية",
+       "f": "Fonctions primitives",
+       "id": "2BACSMA-math-k10"
+      }
+     ]
+    },
+    {
+     "u": "Semestre 1 — Suites numériques",
+     "l": [
+      {
+       "t": "نهاية متتالية: التعريف والعمليات والترتيب",
+       "f": "Limite d'une suite : définition, opérations et ordre",
+       "id": "2BACSMA-math-k11"
+      },
+      {
+       "t": "مصاديق التقارب والمتتاليات الرتيبة",
+       "f": "Critères de convergence et suites monotones bornées",
+       "id": "2BACSMA-math-k12"
+      },
+      {
+       "t": "المتتاليتان المتحاديتان",
+       "f": "Suites adjacentes",
+       "id": "2BACSMA-math-k13"
+      },
+      {
+       "t": "المتتاليات الترجعية uₙ₊₁ = f(uₙ)",
+       "f": "Suites récurrentes uₙ₊₁ = f(uₙ)",
+       "id": "2BACSMA-math-k14"
+      },
+      {
+       "t": "المتتاليات المعرفة بحلول معادلات fₙ(x) = 0",
+       "f": "Suites définies par les solutions d'équations fₙ(x) = 0",
+       "id": "2BACSMA-math-k15"
+      }
+     ]
+    },
+    {
+     "u": "Semestre 1 — Fonctions logarithmiques",
+     "l": [
+      {
+       "t": "دالة اللوغاريتم النبيري: التعريف والخاصيات الجبرية",
+       "f": "Fonction logarithme népérien : définition et propriétés algébriques",
+       "id": "2BACSMA-math-k16"
+      },
+      {
+       "t": "النهايات الاعتيادية والمشتقة اللوغاريتمية",
+       "f": "Limites usuelles et dérivée logarithmique",
+       "id": "2BACSMA-math-k17"
+      },
+      {
+       "t": "دراسة دوال لوغاريتمية واللوغاريتم للأساس a",
+       "f": "Étude de fonctions logarithmiques, logarithme de base a",
+       "id": "2BACSMA-math-k18"
+      }
+     ]
+    },
+    {
+     "u": "Semestre 1 — Fonctions exponentielles",
+     "l": [
+      {
+       "t": "الدالة الأسية النبيرية: التعريف والخاصيات والنهايات",
+       "f": "Fonction exponentielle népérienne : définition, propriétés et limites",
+       "id": "2BACSMA-math-k19"
+      },
+      {
+       "t": "الدالة الأسية للأساس a ودوال القوى والتزايد المقارن",
+       "f": "Exponentielle de base a, fonctions puissances et croissances comparées",
+       "id": "2BACSMA-math-k20"
+      },
+      {
+       "t": "دراسة دوال تتضمن الأسية واللوغاريتم",
+       "f": "Étude de fonctions mêlant exponentielle et logarithme",
+       "id": "2BACSMA-math-k21"
+      }
+     ]
+    },
+    {
+     "u": "Semestre 1 — Nombres complexes (partie 1)",
+     "l": [
+      {
+       "t": "الشكل الجبري لعدد عقدي والمرافق",
+       "f": "Forme algébrique et conjugué d'un nombre complexe",
+       "id": "2BACSMA-math-k22"
+      },
+      {
+       "t": "المعيار والتمثيل الهندسي",
+       "f": "Module et représentation géométrique",
+       "id": "2BACSMA-math-k23"
+      },
+      {
+       "t": "العمدة والشكل المثلثي",
+       "f": "Argument et forme trigonométrique",
+       "id": "2BACSMA-math-k24"
+      },
+      {
+       "t": "الأعداد العقدية والهندسة: الاستقامية والزوايا والتداور",
+       "f": "Complexes et géométrie : alignement, angles et points cocycliques",
+       "id": "2BACSMA-math-k25"
+      }
+     ]
+    },
+    {
+     "u": "Semestre 1 — Arithmétique dans ℤ",
+     "l": [
+      {
+       "t": "قابلية القسمة والقسمة الإقليدية والموافقة بترديد n",
+       "f": "Divisibilité, division euclidienne et congruences",
+       "id": "2BACSMA-math-k26"
+      },
+      {
+       "t": "القاسم المشترك الأكبر وخوارزمية إقليدس ومبرهنة بوزو",
+       "f": "PGCD, algorithme d'Euclide et théorème de Bézout",
+       "id": "2BACSMA-math-k27"
+      },
+      {
+       "t": "الأعداد الأولية فيما بينها ومبرهنة غوص",
+       "f": "Nombres premiers entre eux et théorème de Gauss",
+       "id": "2BACSMA-math-k28"
+      },
+      {
+       "t": "المعادلة ax + by = c في ℤ²",
+       "f": "Équation diophantienne ax + by = c dans ℤ²",
+       "id": "2BACSMA-math-k29"
+      },
+      {
+       "t": "المعادلات والنظمات بالموافقة: ax ≡ b [n]",
+       "f": "Équations et systèmes de congruences : ax ≡ b [n]",
+       "id": "2BACSMA-math-k30"
+      },
+      {
+       "t": "الأعداد الأولية والتفكيك إلى جداء عوامل أولية",
+       "f": "Nombres premiers et décomposition en facteurs premiers",
+       "id": "2BACSMA-math-k31"
+      },
+      {
+       "t": "مبرهنة فيرما الصغرى وتطبيقاتها",
+       "f": "Petit théorème de Fermat et applications",
+       "id": "2BACSMA-math-k32"
+      },
+      {
+       "t": "أنظمة العد",
+       "f": "Systèmes de numération",
+       "id": "2BACSMA-math-k33"
+      }
+     ]
+    },
+    {
+     "u": "Semestre 2 — Nombres complexes (partie 2)",
+     "l": [
+      {
+       "t": "الترميز الأسي وصيغتا موافر وأولير وإخطاط الحدوديات المثلثية",
+       "f": "Notation exponentielle, formules de Moivre et d'Euler, linéarisation",
+       "id": "2BACSMA-math-k34"
+      },
+      {
+       "t": "الجذور من الرتبة n لعدد عقدي",
+       "f": "Racines n-ièmes d'un nombre complexe",
+       "id": "2BACSMA-math-k35"
+      },
+      {
+       "t": "المعادلات من الدرجة الثانية بمعاملات عقدية",
+       "f": "Équations du second degré à coefficients complexes",
+       "id": "2BACSMA-math-k36"
+      },
+      {
+       "t": "الكتابة العقدية للتحويلات: الإزاحة والتحاكي والدوران",
+       "f": "Écriture complexe des transformations : translation, homothétie et rotation",
+       "id": "2BACSMA-math-k37"
+      }
+     ]
+    },
+    {
+     "u": "Semestre 2 — Calcul intégral",
+     "l": [
+      {
+       "t": "تكامل دالة متصلة على قطعة وخاصياته",
+       "f": "Intégrale d'une fonction continue sur un segment et propriétés",
+       "id": "2BACSMA-math-k38"
+      },
+      {
+       "t": "المكاملة بالأجزاء والمكاملة بتغيير المتغير",
+       "f": "Intégration par parties et par changement de variable",
+       "id": "2BACSMA-math-k39"
+      },
+      {
+       "t": "التكامل والترتيب والقيمة المتوسطة",
+       "f": "Intégrale et ordre, théorème de la moyenne",
+       "id": "2BACSMA-math-k40"
+      },
+      {
+       "t": "الدوال المعرفة بتكامل",
+       "f": "Fonctions définies par une intégrale",
+       "id": "2BACSMA-math-k41"
+      },
+      {
+       "t": "مجاميع ريمان ونهايات المتتاليات",
+       "f": "Sommes de Riemann et limites de suites",
+       "id": "2BACSMA-math-k42"
+      },
+      {
+       "t": "حساب المساحات والحجوم",
+       "f": "Calcul d'aires et de volumes",
+       "id": "2BACSMA-math-k43"
+      }
+     ]
+    },
+    {
+     "u": "Semestre 2 — Équations différentielles",
+     "l": [
+      {
+       "t": "المعادلة التفاضلية y′ = ay + b",
+       "f": "Équation différentielle y′ = ay + b",
+       "id": "2BACSMA-math-k44"
+      },
+      {
+       "t": "المعادلة التفاضلية y″ + ay′ + by = 0",
+       "f": "Équation différentielle y″ + ay′ + by = 0",
+       "id": "2BACSMA-math-k45"
+      },
+      {
+       "t": "معادلات تفاضلية تؤول إلى المعادلات المرجعية",
+       "f": "Équations différentielles se ramenant aux formes de référence",
+       "id": "2BACSMA-math-k46"
+      }
+     ]
+    },
+    {
+     "u": "Semestre 2 — Structures algébriques et matrices",
+     "l": [
+      {
+       "t": "قانون تركيب داخلي: التجميعية والتبادلية والعنصر المحايد والمماثل",
+       "f": "Loi de composition interne : associativité, commutativité, élément neutre et symétrique",
+       "id": "2BACSMA-math-k47"
+      },
+      {
+       "t": "الجزء المستقر والتشاكل",
+       "f": "Partie stable et homomorphisme",
+       "id": "2BACSMA-math-k48"
+      },
+      {
+       "t": "الزمرة والزمرة التبادلية",
+       "f": "Groupe et groupe commutatif",
+       "id": "2BACSMA-math-k49"
+      },
+      {
+       "t": "الزمرة الجزئية وتشاكل الزمر",
+       "f": "Sous-groupe et morphisme de groupes",
+       "id": "2BACSMA-math-k50"
+      },
+      {
+       "t": "الحلقة: الحلقة الكاملة وقواسم الصفر والحلقة ℤ/nℤ",
+       "f": "Anneau : anneau intègre, diviseurs de zéro et anneau ℤ/nℤ",
+       "id": "2BACSMA-math-k51"
+      },
+      {
+       "t": "الجسم",
+       "f": "Corps",
+       "id": "2BACSMA-math-k52"
+      },
+      {
+       "t": "المصفوفات المربعة من الرتبة 2 و3: الجمع والضرب",
+       "f": "Matrices carrées d'ordre 2 et 3 : addition et multiplication",
+       "id": "2BACSMA-math-k53"
+      },
+      {
+       "t": "المصفوفات القابلة للقلب وبنيات مجموعات المصفوفات",
+       "f": "Matrices inversibles et structures d'ensembles de matrices",
+       "id": "2BACSMA-math-k54"
+      }
+     ]
+    },
+    {
+     "u": "Semestre 2 — Espaces vectoriels réels",
+     "l": [
+      {
+       "t": "الفضاء المتجهي الحقيقي: التعريف والأمثلة وقواعد الحساب",
+       "f": "Espace vectoriel réel : définition, exemples et règles de calcul",
+       "id": "2BACSMA-math-k55"
+      },
+      {
+       "t": "الفضاء المتجهي الجزئي",
+       "f": "Sous-espace vectoriel",
+       "id": "2BACSMA-math-k56"
+      },
+      {
+       "t": "التأليفات الخطية والأسر المولدة",
+       "f": "Combinaisons linéaires et familles génératrices",
+       "id": "2BACSMA-math-k57"
+      },
+      {
+       "t": "الأسر الحرة والأسر المقيدة",
+       "f": "Familles libres et familles liées",
+       "id": "2BACSMA-math-k58"
+      },
+      {
+       "t": "الأساس والبعد وإحداثيات متجهة",
+       "f": "Base, dimension et coordonnées d'un vecteur",
+       "id": "2BACSMA-math-k59"
+      }
+     ]
+    },
+    {
+     "u": "Semestre 2 — Probabilités",
+     "l": [
+      {
+       "t": "الفضاء الاحتمالي وتطبيقات التعداد",
+       "f": "Espace probabilisé et applications du dénombrement",
+       "id": "2BACSMA-math-k60"
+      },
+      {
+       "t": "الاحتمال الشرطي والاستقلالية وصيغة الاحتمالات الكلية",
+       "f": "Probabilité conditionnelle, indépendance et probabilités totales",
+       "id": "2BACSMA-math-k61"
+      },
+      {
+       "t": "المتغير العشوائي: القانون ودالة التجزيء والأمل والمغايرة",
+       "f": "Variable aléatoire : loi, fonction de répartition, espérance et variance",
+       "id": "2BACSMA-math-k62"
+      },
+      {
+       "t": "الاختبارات المتكررة والقانون الحداني",
+       "f": "Épreuves répétées et loi binomiale",
+       "id": "2BACSMA-math-k63"
+      }
+     ]
+    },
+    {
+     "u": "Semestre 2 — Coniques",
+     "l": [
+      {
+       "t": "الشلجم: البؤرة والدليل والمعادلة المختصرة",
+       "f": "La parabole : foyer, directrice et équation réduite",
+       "id": "2BACSMA-math-k64"
+      },
+      {
+       "t": "الإهليلج: المعادلة المختصرة والعناصر المميزة والمماس",
+       "f": "L'ellipse : équation réduite, éléments caractéristiques et tangente",
+       "id": "2BACSMA-math-k65"
+      },
+      {
+       "t": "الهذلول: المعادلة المختصرة والمقاربان والمماس",
+       "f": "L'hyperbole : équation réduite, asymptotes et tangente",
+       "id": "2BACSMA-math-k66"
+      },
+      {
+       "t": "المنحنيات من الدرجة الثانية",
+       "f": "Courbes du second degré",
+       "id": "2BACSMA-math-k67"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "1BACE": {
+  "math": {
+   "conf": "high",
+   "units": [
+    {
+     "u": "Notions de logique",
+     "l": [
+      {
+       "t": "العبارات والمكممات والعمليات المنطقية",
+       "f": "Propositions, quantificateurs et opérations logiques",
+       "id": "1BACE-math-k1"
+      },
+      {
+       "t": "الاستدلالات الرياضية والاستدلال بالترجع",
+       "f": "Raisonnements mathématiques et récurrence",
+       "id": "1BACE-math-k2"
+      }
+     ]
+    },
+    {
+     "u": "Équations, inéquations et systèmes",
+     "l": [
+      {
+       "t": "المعادلات والمتراجحات من الدرجة الثانية بمجهول واحد",
+       "f": "Équations et inéquations du second degré à une inconnue",
+       "id": "1BACE-math-k3"
+      },
+      {
+       "t": "نظمات المعادلات الخطية",
+       "f": "Systèmes d'équations linéaires",
+       "id": "1BACE-math-k4"
+      },
+      {
+       "t": "المتراجحات بمجهولين ومبادئ البرمجة الخطية",
+       "f": "Inéquations à deux inconnues et initiation à la programmation linéaire",
+       "id": "1BACE-math-k5"
+      }
+     ]
+    },
+    {
+     "u": "Calcul matriciel",
+     "l": [
+      {
+       "t": "المصفوفات: التعريف والجمع والضرب في عدد حقيقي",
+       "f": "Matrices : définition, addition et produit par un réel",
+       "id": "1BACE-math-k6"
+      },
+      {
+       "t": "جداء مصفوفتين",
+       "f": "Produit de deux matrices",
+       "id": "1BACE-math-k7"
+      },
+      {
+       "t": "مقلوب مصفوفة وحل النظمات",
+       "f": "Inverse d'une matrice et résolution de systèmes",
+       "id": "1BACE-math-k8"
+      }
+     ]
+    },
+    {
+     "u": "Dénombrement",
+     "l": [
+      {
+       "t": "المبدأ الأساسي للتعداد والترتيبات والتبديلات",
+       "f": "Principe fondamental du dénombrement, arrangements et permutations",
+       "id": "1BACE-math-k9"
+      },
+      {
+       "t": "التأليفات وتطبيقاتها",
+       "f": "Combinaisons et applications",
+       "id": "1BACE-math-k10"
+      }
+     ]
+    },
+    {
+     "u": "Suites numériques",
+     "l": [
+      {
+       "t": "عموميات حول المتتاليات العددية",
+       "f": "Généralités sur les suites numériques",
+       "id": "1BACE-math-k11"
+      },
+      {
+       "t": "المتتاليات الحسابية وتطبيقاتها الاقتصادية",
+       "f": "Suites arithmétiques et applications économiques",
+       "id": "1BACE-math-k12"
+      },
+      {
+       "t": "المتتاليات الهندسية وتطبيقاتها: الفائدة المركبة",
+       "f": "Suites géométriques et applications : intérêts composés",
+       "id": "1BACE-math-k13"
+      }
+     ]
+    },
+    {
+     "u": "Logarithme décimal",
+     "l": [
+      {
+       "t": "اللوغاريتم العشري: التعريف والخاصيات",
+       "f": "Le logarithme décimal : définition et propriétés",
+       "id": "1BACE-math-k14"
+      },
+      {
+       "t": "معادلات ومتراجحات باستعمال اللوغاريتم العشري",
+       "f": "Équations et inéquations avec le logarithme décimal",
+       "id": "1BACE-math-k15"
+      }
+     ]
+    },
+    {
+     "u": "Généralités sur les fonctions",
+     "l": [
+      {
+       "t": "مجموعة التعريف والزوجية والرتابة والمطاريف",
+       "f": "Ensemble de définition, parité, monotonie et extremums",
+       "id": "1BACE-math-k16"
+      },
+      {
+       "t": "الدوال المرجعية والحل المبياني",
+       "f": "Fonctions de référence et lecture graphique",
+       "id": "1BACE-math-k17"
+      }
+     ]
+    },
+    {
+     "u": "Limites",
+     "l": [
+      {
+       "t": "نهاية دالة في نقطة وفي اللانهاية",
+       "f": "Limite d'une fonction en un point et à l'infini",
+       "id": "1BACE-math-k18"
+      },
+      {
+       "t": "العمليات على النهايات والأشكال غير المحددة",
+       "f": "Opérations sur les limites et formes indéterminées",
+       "id": "1BACE-math-k19"
+      }
+     ]
+    },
+    {
+     "u": "Dérivation",
+     "l": [
+      {
+       "t": "العدد المشتق والمماس",
+       "f": "Nombre dérivé et tangente",
+       "id": "1BACE-math-k20"
+      },
+      {
+       "t": "الدالة المشتقة والعمليات على المشتقات",
+       "f": "Fonction dérivée et opérations",
+       "id": "1BACE-math-k21"
+      },
+      {
+       "t": "الاشتقاق والرتابة والمطاريف: مسائل الاستمثال",
+       "f": "Dérivation, variations et extremums : problèmes d'optimisation",
+       "id": "1BACE-math-k22"
+      }
+     ]
+    },
+    {
+     "u": "Étude et représentation des fonctions",
+     "l": [
+      {
+       "t": "المقاربات والفروع اللانهائية",
+       "f": "Asymptotes et branches infinies",
+       "id": "1BACE-math-k23"
+      },
+      {
+       "t": "دراسة وتمثيل الدوال الحدودية",
+       "f": "Étude et représentation de fonctions polynômes",
+       "id": "1BACE-math-k24"
+      },
+      {
+       "t": "دراسة وتمثيل الدوال الجذرية",
+       "f": "Étude et représentation de fonctions rationnelles",
+       "id": "1BACE-math-k25"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "2BACECO": {
+  "math": {
+   "conf": "medium",
+   "units": [
+    {
+     "u": "Limites et continuité",
+     "l": [
+      {
+       "t": "اتصال دالة وتذكير بالنهايات",
+       "f": "Continuité d'une fonction et rappels sur les limites",
+       "id": "2BACECO-math-k1"
+      },
+      {
+       "t": "مبرهنة القيم الوسيطية وحل المعادلات",
+       "f": "Théorème des valeurs intermédiaires et résolution d'équations",
+       "id": "2BACECO-math-k2"
+      },
+      {
+       "t": "الدالة العكسية ودالة الجذر من الرتبة n",
+       "f": "Fonction réciproque et racine n-ième",
+       "id": "2BACECO-math-k3"
+      }
+     ]
+    },
+    {
+     "u": "Dérivation et étude des fonctions",
+     "l": [
+      {
+       "t": "قابلية الاشتقاق وحساب المشتقات",
+       "f": "Dérivabilité et calcul de dérivées",
+       "id": "2BACECO-math-k4"
+      },
+      {
+       "t": "الرتابة والمطاريف والتقعر",
+       "f": "Variations, extremums et concavité",
+       "id": "2BACECO-math-k5"
+      },
+      {
+       "t": "دراسة وتمثيل دالة والتطبيقات الاقتصادية: الكلفة والربح",
+       "f": "Étude complète d'une fonction et applications économiques : coût et bénéfice",
+       "id": "2BACECO-math-k6"
+      }
+     ]
+    },
+    {
+     "u": "Suites numériques",
+     "l": [
+      {
+       "t": "المتتاليات الحسابية والهندسية وتطبيقاتها الاقتصادية",
+       "f": "Suites arithmétiques et géométriques, applications économiques",
+       "id": "2BACECO-math-k7"
+      },
+      {
+       "t": "نهاية متتالية ومصاديق التقارب",
+       "f": "Limite d'une suite et critères de convergence",
+       "id": "2BACECO-math-k8"
+      },
+      {
+       "t": "المتتاليات من الشكل uₙ₊₁ = auₙ + b",
+       "f": "Suites de la forme uₙ₊₁ = auₙ + b",
+       "id": "2BACECO-math-k9"
+      },
+      {
+       "t": "المتتاليات من الشكل uₙ₊₁ = f(uₙ)",
+       "f": "Suites de la forme uₙ₊₁ = f(uₙ)",
+       "id": "2BACECO-math-k10"
+      }
+     ]
+    },
+    {
+     "u": "Fonctions logarithmiques",
+     "l": [
+      {
+       "t": "دالة اللوغاريتم النبيري: الخاصيات الجبرية والمعادلات",
+       "f": "Fonction logarithme népérien : propriétés algébriques et équations",
+       "id": "2BACECO-math-k11"
+      },
+      {
+       "t": "النهايات الاعتيادية ومشتقة ln(u)",
+       "f": "Limites usuelles et dérivée de ln(u)",
+       "id": "2BACECO-math-k12"
+      },
+      {
+       "t": "دراسة دوال لوغاريتمية",
+       "f": "Étude de fonctions logarithmiques",
+       "id": "2BACECO-math-k13"
+      }
+     ]
+    },
+    {
+     "u": "Fonctions exponentielles",
+     "l": [
+      {
+       "t": "الدالة الأسية النبيرية: الخاصيات الجبرية والمعادلات",
+       "f": "Fonction exponentielle népérienne : propriétés algébriques et équations",
+       "id": "2BACECO-math-k14"
+      },
+      {
+       "t": "النهايات الاعتيادية ومشتقة exp(u)",
+       "f": "Limites usuelles et dérivée de exp(u)",
+       "id": "2BACECO-math-k15"
+      },
+      {
+       "t": "دراسة دوال أسية",
+       "f": "Étude de fonctions exponentielles",
+       "id": "2BACECO-math-k16"
+      }
+     ]
+    },
+    {
+     "u": "Primitives et calcul intégral",
+     "l": [
+      {
+       "t": "الدوال الأصلية",
+       "f": "Fonctions primitives",
+       "id": "2BACECO-math-k17"
+      },
+      {
+       "t": "حساب التكامل وخاصياته",
+       "f": "Calcul d'intégrales et propriétés",
+       "id": "2BACECO-math-k18"
+      },
+      {
+       "t": "المكاملة بالأجزاء",
+       "f": "Intégration par parties",
+       "id": "2BACECO-math-k19"
+      },
+      {
+       "t": "حساب المساحات",
+       "f": "Calcul d'aires",
+       "id": "2BACECO-math-k20"
+      }
+     ]
+    },
+    {
+     "u": "Dénombrement et probabilités",
+     "l": [
+      {
+       "t": "نماذج التعداد",
+       "f": "Modèles de dénombrement",
+       "id": "2BACECO-math-k21"
+      },
+      {
+       "t": "احتمال حدث: الاتحاد والتقاطع والحدث المضاد",
+       "f": "Probabilité d'un événement : réunion, intersection et contraire",
+       "id": "2BACECO-math-k22"
+      },
+      {
+       "t": "الاحتمال الشرطي والاستقلالية",
+       "f": "Probabilité conditionnelle et indépendance",
+       "id": "2BACECO-math-k23"
+      },
+      {
+       "t": "المتغير العشوائي: القانون والأمل الرياضي والانحراف الطرازي",
+       "f": "Variable aléatoire : loi, espérance et écart-type",
+       "id": "2BACECO-math-k24"
+      },
+      {
+       "t": "القانون الحداني",
+       "f": "La loi binomiale",
+       "id": "2BACECO-math-k25"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

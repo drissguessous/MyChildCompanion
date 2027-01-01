@@ -1,0 +1,2542 @@
+{
+ "TCT": {
+  "si": {
+   "conf": "low",
+   "units": [
+    {
+     "u": "Unité 1 : Le système et son environnement – analyse fonctionnelle",
+     "l": [
+      {
+       "t": "Le système technique : définition, domaines et exemples",
+       "f": "Le système technique : définition, domaines et exemples",
+       "id": "TCT-si-t1"
+      },
+      {
+       "t": "Le produit et le besoin : énoncé du besoin (bête à cornes)",
+       "f": "Le produit et le besoin : énoncé du besoin (bête à cornes)",
+       "id": "TCT-si-t2"
+      },
+      {
+       "t": "Fonction globale d'un système : matière d'œuvre, valeur ajoutée, actigramme A-0",
+       "f": "Fonction globale d'un système : matière d'œuvre, valeur ajoutée, actigramme A-0",
+       "id": "TCT-si-t3"
+      },
+      {
+       "t": "Milieu environnant et fonctions de service (diagramme pieuvre)",
+       "f": "Milieu environnant et fonctions de service (diagramme pieuvre)",
+       "id": "TCT-si-t4"
+      },
+      {
+       "t": "Cahier des charges fonctionnel : critères, niveaux et flexibilité",
+       "f": "Cahier des charges fonctionnel : critères, niveaux et flexibilité",
+       "id": "TCT-si-t5"
+      },
+      {
+       "t": "Des fonctions aux solutions techniques : diagramme FAST",
+       "f": "Des fonctions aux solutions techniques : diagramme FAST",
+       "id": "TCT-si-t6"
+      },
+      {
+       "t": "Structure d'un système automatisé : partie commande, partie opérative et pupitre",
+       "f": "Structure d'un système automatisé : partie commande, partie opérative et pupitre",
+       "id": "TCT-si-t7"
+      },
+      {
+       "t": "Chaîne d'énergie et chaîne d'information",
+       "f": "Chaîne d'énergie et chaîne d'information",
+       "id": "TCT-si-t8"
+      }
+     ]
+    },
+    {
+     "u": "Unité 2 : Chaîne d'énergie",
+     "l": [
+      {
+       "t": "Alimenter : sources et formes d'énergie (électrique, pneumatique, hydraulique)",
+       "f": "Alimenter : sources et formes d'énergie (électrique, pneumatique, hydraulique)",
+       "id": "TCT-si-t9"
+      },
+      {
+       "t": "Alimenter en énergie électrique : réseau, piles, accumulateurs et panneaux solaires",
+       "f": "Alimenter en énergie électrique : réseau, piles, accumulateurs et panneaux solaires",
+       "id": "TCT-si-t10"
+      },
+      {
+       "t": "Alimenter en énergie pneumatique : production et conditionnement de l'air comprimé",
+       "f": "Alimenter en énergie pneumatique : production et conditionnement de l'air comprimé",
+       "id": "TCT-si-t11"
+      },
+      {
+       "t": "Distribuer l'énergie électrique : interrupteur, relais et contacteur",
+       "f": "Distribuer l'énergie électrique : interrupteur, relais et contacteur",
+       "id": "TCT-si-t12"
+      },
+      {
+       "t": "Distribuer l'énergie pneumatique : les distributeurs",
+       "f": "Distribuer l'énergie pneumatique : les distributeurs",
+       "id": "TCT-si-t13"
+      },
+      {
+       "t": "Convertir l'énergie électrique : moteur à courant continu et autres actionneurs électriques",
+       "f": "Convertir l'énergie électrique : moteur à courant continu et autres actionneurs électriques",
+       "id": "TCT-si-t14"
+      },
+      {
+       "t": "Convertir l'énergie pneumatique : les vérins",
+       "f": "Convertir l'énergie pneumatique : les vérins",
+       "id": "TCT-si-t15"
+      },
+      {
+       "t": "Transmettre l'énergie mécanique : poulies-courroie, chaîne et engrenages",
+       "f": "Transmettre l'énergie mécanique : poulies-courroie, chaîne et engrenages",
+       "id": "TCT-si-t16"
+      }
+     ]
+    },
+    {
+     "u": "Unité 3 : Chaîne d'information",
+     "l": [
+      {
+       "t": "Acquérir l'information : rôle et types de capteurs",
+       "f": "Acquérir l'information : rôle et types de capteurs",
+       "id": "TCT-si-t17"
+      },
+      {
+       "t": "Nature de l'information : signal logique, analogique et numérique",
+       "f": "Nature de l'information : signal logique, analogique et numérique",
+       "id": "TCT-si-t18"
+      },
+      {
+       "t": "Systèmes de numération et codage : décimal, binaire et hexadécimal",
+       "f": "Systèmes de numération et codage : décimal, binaire et hexadécimal",
+       "id": "TCT-si-t19"
+      },
+      {
+       "t": "Fonctions logiques de base : OUI, NON, ET, OU",
+       "f": "Fonctions logiques de base : OUI, NON, ET, OU",
+       "id": "TCT-si-t20"
+      },
+      {
+       "t": "Fonctions NAND et NOR, logigrammes et chronogrammes",
+       "f": "Fonctions NAND et NOR, logigrammes et chronogrammes",
+       "id": "TCT-si-t21"
+      },
+      {
+       "t": "Algèbre de Boole et simplification algébrique des équations logiques",
+       "f": "Algèbre de Boole et simplification algébrique des équations logiques",
+       "id": "TCT-si-t22"
+      },
+      {
+       "t": "Traiter l'information : logique câblée et logique programmée",
+       "f": "Traiter l'information : logique câblée et logique programmée",
+       "id": "TCT-si-t23"
+      },
+      {
+       "t": "Communiquer l'information : voyants, afficheurs et interface homme-machine",
+       "f": "Communiquer l'information : voyants, afficheurs et interface homme-machine",
+       "id": "TCT-si-t24"
+      }
+     ]
+    },
+    {
+     "u": "Unité 4 : Représentation graphique et modélisation",
+     "l": [
+      {
+       "t": "Outils de la communication technique : croquis, schéma, perspective et éclaté",
+       "f": "Outils de la communication technique : croquis, schéma, perspective et éclaté",
+       "id": "TCT-si-t25"
+      },
+      {
+       "t": "Règles du dessin technique : formats, cartouche, traits et échelles",
+       "f": "Règles du dessin technique : formats, cartouche, traits et échelles",
+       "id": "TCT-si-t26"
+      },
+      {
+       "t": "La projection orthogonale et la correspondance des vues",
+       "f": "La projection orthogonale et la correspondance des vues",
+       "id": "TCT-si-t27"
+      },
+      {
+       "t": "La coupe simple et les hachures",
+       "f": "La coupe simple et les hachures",
+       "id": "TCT-si-t28"
+      },
+      {
+       "t": "La cotation dimensionnelle",
+       "f": "La cotation dimensionnelle",
+       "id": "TCT-si-t29"
+      },
+      {
+       "t": "Lecture d'un dessin d'ensemble et nomenclature",
+       "f": "Lecture d'un dessin d'ensemble et nomenclature",
+       "id": "TCT-si-t30"
+      },
+      {
+       "t": "Les liaisons mécaniques : degrés de liberté et symboles normalisés",
+       "f": "Les liaisons mécaniques : degrés de liberté et symboles normalisés",
+       "id": "TCT-si-t31"
+      },
+      {
+       "t": "Initiation au modeleur volumique (CAO)",
+       "f": "Initiation au modeleur volumique (CAO)",
+       "id": "TCT-si-t32"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "1BACT": {
+  "si": {
+   "conf": "low",
+   "units": [
+    {
+     "u": "Partie commune (STE et STM) / Analyse fonctionnelle",
+     "l": [
+      {
+       "t": "Analyse fonctionnelle externe : expression du besoin et cahier des charges fonctionnel",
+       "f": "Analyse fonctionnelle externe : expression du besoin et cahier des charges fonctionnel",
+       "id": "1BACT-si-t1"
+      },
+      {
+       "t": "Analyse fonctionnelle interne : diagramme FAST",
+       "f": "Analyse fonctionnelle interne : diagramme FAST",
+       "id": "1BACT-si-t2"
+      },
+      {
+       "t": "Analyse descendante : niveaux A-0 et A0 (SADT)",
+       "f": "Analyse descendante : niveaux A-0 et A0 (SADT)",
+       "id": "1BACT-si-t3"
+      }
+     ]
+    },
+    {
+     "u": "Partie commune (STE et STM) / Chaîne d'énergie",
+     "l": [
+      {
+       "t": "Alimenter : réseau électrique monophasé et grandeurs sinusoïdales",
+       "f": "Alimenter : réseau électrique monophasé et grandeurs sinusoïdales",
+       "id": "1BACT-si-t4"
+      },
+      {
+       "t": "Puissances active, réactive et apparente en monophasé",
+       "f": "Puissances active, réactive et apparente en monophasé",
+       "id": "1BACT-si-t5"
+      },
+      {
+       "t": "Sécurité électrique : protection des personnes et du matériel",
+       "f": "Sécurité électrique : protection des personnes et du matériel",
+       "id": "1BACT-si-t6"
+      },
+      {
+       "t": "Alimenter en énergie pneumatique : compresseur, réseau et unité de conditionnement",
+       "f": "Alimenter en énergie pneumatique : compresseur, réseau et unité de conditionnement",
+       "id": "1BACT-si-t7"
+      },
+      {
+       "t": "Distribuer l'énergie électrique : sectionneur, contacteur, relais thermique",
+       "f": "Distribuer l'énergie électrique : sectionneur, contacteur, relais thermique",
+       "id": "1BACT-si-t8"
+      },
+      {
+       "t": "Distribuer l'énergie pneumatique : distributeurs et commandes",
+       "f": "Distribuer l'énergie pneumatique : distributeurs et commandes",
+       "id": "1BACT-si-t9"
+      },
+      {
+       "t": "Convertir : vérins pneumatiques et calcul des efforts",
+       "f": "Convertir : vérins pneumatiques et calcul des efforts",
+       "id": "1BACT-si-t10"
+      },
+      {
+       "t": "Convertir : moteur à courant continu, constitution et fonctionnement",
+       "f": "Convertir : moteur à courant continu, constitution et fonctionnement",
+       "id": "1BACT-si-t11"
+      }
+     ]
+    },
+    {
+     "u": "Partie commune (STE et STM) / Chaîne d'information",
+     "l": [
+      {
+       "t": "Acquérir : capteurs tout ou rien et détecteurs de proximité",
+       "f": "Acquérir : capteurs tout ou rien et détecteurs de proximité",
+       "id": "1BACT-si-t12"
+      },
+      {
+       "t": "Numération et codes : binaire, hexadécimal, BCD et Gray",
+       "f": "Numération et codes : binaire, hexadécimal, BCD et Gray",
+       "id": "1BACT-si-t13"
+      },
+      {
+       "t": "Simplification des fonctions logiques : tableau de Karnaugh",
+       "f": "Simplification des fonctions logiques : tableau de Karnaugh",
+       "id": "1BACT-si-t14"
+      },
+      {
+       "t": "Le GRAFCET : étapes, transitions et règles d'évolution",
+       "f": "Le GRAFCET : étapes, transitions et règles d'évolution",
+       "id": "1BACT-si-t15"
+      },
+      {
+       "t": "GRAFCET : sélection et simultanéité de séquences",
+       "f": "GRAFCET : sélection et simultanéité de séquences",
+       "id": "1BACT-si-t16"
+      },
+      {
+       "t": "L'automate programmable industriel : structure et programmation",
+       "f": "L'automate programmable industriel : structure et programmation",
+       "id": "1BACT-si-t17"
+      }
+     ]
+    },
+    {
+     "u": "Partie commune (STE et STM) / Représentation et liaisons",
+     "l": [
+      {
+       "t": "Dessin technique : coupes, sections et perspectives",
+       "f": "Dessin technique : coupes, sections et perspectives",
+       "id": "1BACT-si-t18"
+      },
+      {
+       "t": "Filetages, taraudages et éléments filetés",
+       "f": "Filetages, taraudages et éléments filetés",
+       "id": "1BACT-si-t19"
+      },
+      {
+       "t": "Liaisons mécaniques et schéma cinématique",
+       "f": "Liaisons mécaniques et schéma cinématique",
+       "id": "1BACT-si-t20"
+      }
+     ]
+    },
+    {
+     "u": "Technologies électriques (STE) / Énergie électrique",
+     "l": [
+      {
+       "t": "Lois générales de l'électricité : lois des nœuds et des mailles, diviseurs",
+       "f": "Lois générales de l'électricité : lois des nœuds et des mailles, diviseurs",
+       "id": "1BACT-si-t21"
+      },
+      {
+       "t": "Théorèmes de Thévenin et de superposition",
+       "f": "Théorèmes de Thévenin et de superposition",
+       "id": "1BACT-si-t22"
+      },
+      {
+       "t": "Diodes et redressement monophasé non commandé",
+       "f": "Diodes et redressement monophasé non commandé",
+       "id": "1BACT-si-t23"
+      },
+      {
+       "t": "Filtrage et stabilisation : l'alimentation continue stabilisée",
+       "f": "Filtrage et stabilisation : l'alimentation continue stabilisée",
+       "id": "1BACT-si-t24"
+      },
+      {
+       "t": "Le transistor bipolaire en commutation",
+       "f": "Le transistor bipolaire en commutation",
+       "id": "1BACT-si-t25"
+      },
+      {
+       "t": "Le relais et la commande statique d'une charge",
+       "f": "Le relais et la commande statique d'une charge",
+       "id": "1BACT-si-t26"
+      },
+      {
+       "t": "Le hacheur série et la variation de vitesse du moteur à courant continu",
+       "f": "Le hacheur série et la variation de vitesse du moteur à courant continu",
+       "id": "1BACT-si-t27"
+      },
+      {
+       "t": "Le moteur à courant continu : bilan de puissances et rendement",
+       "f": "Le moteur à courant continu : bilan de puissances et rendement",
+       "id": "1BACT-si-t28"
+      },
+      {
+       "t": "Démarrage direct d'un moteur asynchrone triphasé : schémas de puissance et de commande",
+       "f": "Démarrage direct d'un moteur asynchrone triphasé : schémas de puissance et de commande",
+       "id": "1BACT-si-t29"
+      },
+      {
+       "t": "Installations photovoltaïques et sources autonomes",
+       "f": "Installations photovoltaïques et sources autonomes",
+       "id": "1BACT-si-t30"
+      }
+     ]
+    },
+    {
+     "u": "Technologies électriques (STE) / Traitement de l'information",
+     "l": [
+      {
+       "t": "Conditionnement du signal : l'amplificateur opérationnel en régime linéaire",
+       "f": "Conditionnement du signal : l'amplificateur opérationnel en régime linéaire",
+       "id": "1BACT-si-t31"
+      },
+      {
+       "t": "L'amplificateur opérationnel en comparateur",
+       "f": "L'amplificateur opérationnel en comparateur",
+       "id": "1BACT-si-t32"
+      },
+      {
+       "t": "Logique combinatoire : codeurs, décodeurs et transcodeurs",
+       "f": "Logique combinatoire : codeurs, décodeurs et transcodeurs",
+       "id": "1BACT-si-t33"
+      },
+      {
+       "t": "Logique combinatoire : multiplexeurs et démultiplexeurs",
+       "f": "Logique combinatoire : multiplexeurs et démultiplexeurs",
+       "id": "1BACT-si-t34"
+      },
+      {
+       "t": "Logique combinatoire : additionneurs et comparateurs",
+       "f": "Logique combinatoire : additionneurs et comparateurs",
+       "id": "1BACT-si-t35"
+      },
+      {
+       "t": "Logique séquentielle : bascules RS, D et JK",
+       "f": "Logique séquentielle : bascules RS, D et JK",
+       "id": "1BACT-si-t36"
+      },
+      {
+       "t": "Compteurs et décompteurs",
+       "f": "Compteurs et décompteurs",
+       "id": "1BACT-si-t37"
+      },
+      {
+       "t": "Registres à décalage",
+       "f": "Registres à décalage",
+       "id": "1BACT-si-t38"
+      },
+      {
+       "t": "La temporisation et la production de signaux d'horloge",
+       "f": "La temporisation et la production de signaux d'horloge",
+       "id": "1BACT-si-t39"
+      },
+      {
+       "t": "Circuits logiques programmables (PLD) : structure et programmation",
+       "f": "Circuits logiques programmables (PLD) : structure et programmation",
+       "id": "1BACT-si-t40"
+      },
+      {
+       "t": "Communiquer : afficheurs et liaisons série et parallèle",
+       "f": "Communiquer : afficheurs et liaisons série et parallèle",
+       "id": "1BACT-si-t41"
+      }
+     ]
+    },
+    {
+     "u": "Technologies mécaniques (STM) / Conception et construction",
+     "l": [
+      {
+       "t": "Tolérances dimensionnelles et ajustements ISO",
+       "f": "Tolérances dimensionnelles et ajustements ISO",
+       "id": "1BACT-si-t42"
+      },
+      {
+       "t": "Spécifications géométriques et états de surface",
+       "f": "Spécifications géométriques et états de surface",
+       "id": "1BACT-si-t43"
+      },
+      {
+       "t": "Assemblages démontables : vis, goujons, clavettes et goupilles",
+       "f": "Assemblages démontables : vis, goujons, clavettes et goupilles",
+       "id": "1BACT-si-t44"
+      },
+      {
+       "t": "Assemblages permanents : rivetage, soudage et collage",
+       "f": "Assemblages permanents : rivetage, soudage et collage",
+       "id": "1BACT-si-t45"
+      },
+      {
+       "t": "Guidage en rotation : coussinets et paliers lisses",
+       "f": "Guidage en rotation : coussinets et paliers lisses",
+       "id": "1BACT-si-t46"
+      },
+      {
+       "t": "Guidage en rotation : roulements",
+       "f": "Guidage en rotation : roulements",
+       "id": "1BACT-si-t47"
+      },
+      {
+       "t": "Guidage en translation",
+       "f": "Guidage en translation",
+       "id": "1BACT-si-t48"
+      },
+      {
+       "t": "Lubrification et étanchéité",
+       "f": "Lubrification et étanchéité",
+       "id": "1BACT-si-t49"
+      },
+      {
+       "t": "Transmission par poulies-courroies et par chaînes",
+       "f": "Transmission par poulies-courroies et par chaînes",
+       "id": "1BACT-si-t50"
+      },
+      {
+       "t": "Transmission par engrenages : roues cylindriques à denture droite",
+       "f": "Transmission par engrenages : roues cylindriques à denture droite",
+       "id": "1BACT-si-t51"
+      },
+      {
+       "t": "Conception assistée par ordinateur : pièces, assemblages et mise en plan",
+       "f": "Conception assistée par ordinateur : pièces, assemblages et mise en plan",
+       "id": "1BACT-si-t52"
+      }
+     ]
+    },
+    {
+     "u": "Technologies mécaniques (STM) / Mécanique et matériaux",
+     "l": [
+      {
+       "t": "Modélisation des actions mécaniques : forces, moments et torseurs",
+       "f": "Modélisation des actions mécaniques : forces, moments et torseurs",
+       "id": "1BACT-si-t53"
+      },
+      {
+       "t": "Statique : équilibre d'un solide soumis à deux ou trois forces",
+       "f": "Statique : équilibre d'un solide soumis à deux ou trois forces",
+       "id": "1BACT-si-t54"
+      },
+      {
+       "t": "Statique : principe fondamental et résolution analytique",
+       "f": "Statique : principe fondamental et résolution analytique",
+       "id": "1BACT-si-t55"
+      },
+      {
+       "t": "Frottement et adhérence",
+       "f": "Frottement et adhérence",
+       "id": "1BACT-si-t56"
+      },
+      {
+       "t": "Cinématique : mouvement de translation et de rotation d'un solide",
+       "f": "Cinématique : mouvement de translation et de rotation d'un solide",
+       "id": "1BACT-si-t57"
+      },
+      {
+       "t": "Matériaux : désignation des aciers, fontes et alliages",
+       "f": "Matériaux : désignation des aciers, fontes et alliages",
+       "id": "1BACT-si-t58"
+      },
+      {
+       "t": "Propriétés mécaniques des matériaux : essais de traction et de dureté",
+       "f": "Propriétés mécaniques des matériaux : essais de traction et de dureté",
+       "id": "1BACT-si-t59"
+      }
+     ]
+    },
+    {
+     "u": "Technologies mécaniques (STM) / Production",
+     "l": [
+      {
+       "t": "Obtention des pièces brutes : moulage, forgeage et estampage",
+       "f": "Obtention des pièces brutes : moulage, forgeage et estampage",
+       "id": "1BACT-si-t60"
+      },
+      {
+       "t": "Procédés d'usinage : tournage",
+       "f": "Procédés d'usinage : tournage",
+       "id": "1BACT-si-t61"
+      },
+      {
+       "t": "Procédés d'usinage : fraisage et perçage",
+       "f": "Procédés d'usinage : fraisage et perçage",
+       "id": "1BACT-si-t62"
+      },
+      {
+       "t": "Outils de coupe et conditions de coupe",
+       "f": "Outils de coupe et conditions de coupe",
+       "id": "1BACT-si-t63"
+      },
+      {
+       "t": "Mise en position et maintien en position : isostatisme",
+       "f": "Mise en position et maintien en position : isostatisme",
+       "id": "1BACT-si-t64"
+      },
+      {
+       "t": "Gamme d'usinage et contrat de phase",
+       "f": "Gamme d'usinage et contrat de phase",
+       "id": "1BACT-si-t65"
+      },
+      {
+       "t": "Métrologie et contrôle des pièces",
+       "f": "Métrologie et contrôle des pièces",
+       "id": "1BACT-si-t66"
+      },
+      {
+       "t": "Commande numérique : axes, origines et programmation de base",
+       "f": "Commande numérique : axes, origines et programmation de base",
+       "id": "1BACT-si-t67"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "2BACSMB": {
+  "si": {
+   "conf": "low",
+   "units": [
+    {
+     "u": "Analyse fonctionnelle et modélisation",
+     "l": [
+      {
+       "t": "Analyse fonctionnelle d'un système pluritechnique : besoin, FAST et SADT",
+       "f": "Analyse fonctionnelle d'un système pluritechnique : besoin, FAST et SADT",
+       "id": "2BACSMB-si-t1"
+      },
+      {
+       "t": "Chaîne d'énergie et chaîne d'information d'un système",
+       "f": "Chaîne d'énergie et chaîne d'information d'un système",
+       "id": "2BACSMB-si-t2"
+      },
+      {
+       "t": "Représentation graphique : lecture d'un dessin d'ensemble et dessin de définition",
+       "f": "Représentation graphique : lecture d'un dessin d'ensemble et dessin de définition",
+       "id": "2BACSMB-si-t3"
+      },
+      {
+       "t": "Liaisons mécaniques et schéma cinématique",
+       "f": "Liaisons mécaniques et schéma cinématique",
+       "id": "2BACSMB-si-t4"
+      }
+     ]
+    },
+    {
+     "u": "Chaîne d'énergie / Alimenter et distribuer",
+     "l": [
+      {
+       "t": "Alimentation électrique : réseau monophasé et triphasé, puissances",
+       "f": "Alimentation électrique : réseau monophasé et triphasé, puissances",
+       "id": "2BACSMB-si-t5"
+      },
+      {
+       "t": "Énergies renouvelables : énergie solaire photovoltaïque et éolienne",
+       "f": "Énergies renouvelables : énergie solaire photovoltaïque et éolienne",
+       "id": "2BACSMB-si-t6"
+      },
+      {
+       "t": "Transformation et redressement : alimentation continue",
+       "f": "Transformation et redressement : alimentation continue",
+       "id": "2BACSMB-si-t7"
+      },
+      {
+       "t": "Distribuer l'énergie électrique : contacteur, relais et protections",
+       "f": "Distribuer l'énergie électrique : contacteur, relais et protections",
+       "id": "2BACSMB-si-t8"
+      },
+      {
+       "t": "Modulation de l'énergie : le hacheur",
+       "f": "Modulation de l'énergie : le hacheur",
+       "id": "2BACSMB-si-t9"
+      },
+      {
+       "t": "Alimenter et distribuer en énergie pneumatique et hydraulique",
+       "f": "Alimenter et distribuer en énergie pneumatique et hydraulique",
+       "id": "2BACSMB-si-t10"
+      }
+     ]
+    },
+    {
+     "u": "Chaîne d'énergie / Convertir",
+     "l": [
+      {
+       "t": "Le moteur à courant continu : modèle électrique, couple et vitesse",
+       "f": "Le moteur à courant continu : modèle électrique, couple et vitesse",
+       "id": "2BACSMB-si-t11"
+      },
+      {
+       "t": "Le moteur à courant continu : bilan de puissances, rendement et point de fonctionnement",
+       "f": "Le moteur à courant continu : bilan de puissances, rendement et point de fonctionnement",
+       "id": "2BACSMB-si-t12"
+      },
+      {
+       "t": "Le moteur asynchrone triphasé",
+       "f": "Le moteur asynchrone triphasé",
+       "id": "2BACSMB-si-t13"
+      },
+      {
+       "t": "Les vérins : efforts, vitesse et débit",
+       "f": "Les vérins : efforts, vitesse et débit",
+       "id": "2BACSMB-si-t14"
+      }
+     ]
+    },
+    {
+     "u": "Chaîne d'énergie / Transmettre",
+     "l": [
+      {
+       "t": "Accouplements, embrayages et freins",
+       "f": "Accouplements, embrayages et freins",
+       "id": "2BACSMB-si-t15"
+      },
+      {
+       "t": "Transmission par poulies-courroies, chaînes et roues de friction",
+       "f": "Transmission par poulies-courroies, chaînes et roues de friction",
+       "id": "2BACSMB-si-t16"
+      },
+      {
+       "t": "Engrenages et trains d'engrenages : rapport de transmission",
+       "f": "Engrenages et trains d'engrenages : rapport de transmission",
+       "id": "2BACSMB-si-t17"
+      },
+      {
+       "t": "Transformation de mouvement : vis-écrou, bielle-manivelle, cames et pignon-crémaillère",
+       "f": "Transformation de mouvement : vis-écrou, bielle-manivelle, cames et pignon-crémaillère",
+       "id": "2BACSMB-si-t18"
+      },
+      {
+       "t": "Guidages en rotation et en translation",
+       "f": "Guidages en rotation et en translation",
+       "id": "2BACSMB-si-t19"
+      }
+     ]
+    },
+    {
+     "u": "Chaîne d'énergie / Comportement mécanique",
+     "l": [
+      {
+       "t": "Statique des solides : actions mécaniques et équilibre",
+       "f": "Statique des solides : actions mécaniques et équilibre",
+       "id": "2BACSMB-si-t20"
+      },
+      {
+       "t": "Cinématique et dynamique du solide en translation et en rotation",
+       "f": "Cinématique et dynamique du solide en translation et en rotation",
+       "id": "2BACSMB-si-t21"
+      },
+      {
+       "t": "Énergie et puissance mécaniques, rendement d'une transmission",
+       "f": "Énergie et puissance mécaniques, rendement d'une transmission",
+       "id": "2BACSMB-si-t22"
+      },
+      {
+       "t": "Résistance des matériaux : traction, compression et cisaillement",
+       "f": "Résistance des matériaux : traction, compression et cisaillement",
+       "id": "2BACSMB-si-t23"
+      },
+      {
+       "t": "Résistance des matériaux : torsion simple",
+       "f": "Résistance des matériaux : torsion simple",
+       "id": "2BACSMB-si-t24"
+      },
+      {
+       "t": "Résistance des matériaux : flexion plane simple",
+       "f": "Résistance des matériaux : flexion plane simple",
+       "id": "2BACSMB-si-t25"
+      }
+     ]
+    },
+    {
+     "u": "Chaîne d'information",
+     "l": [
+      {
+       "t": "Acquérir : capteurs et grandeurs physiques",
+       "f": "Acquérir : capteurs et grandeurs physiques",
+       "id": "2BACSMB-si-t26"
+      },
+      {
+       "t": "Conditionner le signal : amplificateur opérationnel et comparateur",
+       "f": "Conditionner le signal : amplificateur opérationnel et comparateur",
+       "id": "2BACSMB-si-t27"
+      },
+      {
+       "t": "Conversion analogique-numérique et numérique-analogique",
+       "f": "Conversion analogique-numérique et numérique-analogique",
+       "id": "2BACSMB-si-t28"
+      },
+      {
+       "t": "Logique combinatoire : équations, simplification et logigrammes",
+       "f": "Logique combinatoire : équations, simplification et logigrammes",
+       "id": "2BACSMB-si-t29"
+      },
+      {
+       "t": "Logique séquentielle : bascules et compteurs",
+       "f": "Logique séquentielle : bascules et compteurs",
+       "id": "2BACSMB-si-t30"
+      },
+      {
+       "t": "Le GRAFCET et l'automate programmable",
+       "f": "Le GRAFCET et l'automate programmable",
+       "id": "2BACSMB-si-t31"
+      },
+      {
+       "t": "Systèmes programmables : microcontrôleur et algorigramme",
+       "f": "Systèmes programmables : microcontrôleur et algorigramme",
+       "id": "2BACSMB-si-t32"
+      },
+      {
+       "t": "Notion de système asservi : boucle ouverte et boucle fermée",
+       "f": "Notion de système asservi : boucle ouverte et boucle fermée",
+       "id": "2BACSMB-si-t33"
+      },
+      {
+       "t": "Communiquer : liaisons série, parallèle et réseaux",
+       "f": "Communiquer : liaisons série, parallèle et réseaux",
+       "id": "2BACSMB-si-t34"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "2BACSTE": {
+  "si": {
+   "conf": "medium",
+   "units": [
+    {
+     "u": "Unité ADC / Fonction Alimenter",
+     "l": [
+      {
+       "t": "Système triphasé : tensions simples et composées, couplages étoile et triangle",
+       "f": "Système triphasé : tensions simples et composées, couplages étoile et triangle",
+       "id": "2BACSTE-si-t1"
+      },
+      {
+       "t": "Puissances en triphasé et méthode de Boucherot",
+       "f": "Puissances en triphasé et méthode de Boucherot",
+       "id": "2BACSTE-si-t2"
+      },
+      {
+       "t": "Mesure des puissances : méthode des deux wattmètres",
+       "f": "Mesure des puissances : méthode des deux wattmètres",
+       "id": "2BACSTE-si-t3"
+      },
+      {
+       "t": "Relèvement du facteur de puissance",
+       "f": "Relèvement du facteur de puissance",
+       "id": "2BACSTE-si-t4"
+      },
+      {
+       "t": "Réseau national : production, transport et interconnexion",
+       "f": "Réseau national : production, transport et interconnexion",
+       "id": "2BACSTE-si-t5"
+      },
+      {
+       "t": "Postes de transformation et distribution moyenne et basse tension",
+       "f": "Postes de transformation et distribution moyenne et basse tension",
+       "id": "2BACSTE-si-t6"
+      },
+      {
+       "t": "Transformateur monophasé : constitution, essais et fonctionnement à vide",
+       "f": "Transformateur monophasé : constitution, essais et fonctionnement à vide",
+       "id": "2BACSTE-si-t7"
+      },
+      {
+       "t": "Transformateur monophasé en charge : schéma équivalent, approximation de Kapp et rendement",
+       "f": "Transformateur monophasé en charge : schéma équivalent, approximation de Kapp et rendement",
+       "id": "2BACSTE-si-t8"
+      },
+      {
+       "t": "Transformateur triphasé : couplages et rapport de transformation",
+       "f": "Transformateur triphasé : couplages et rapport de transformation",
+       "id": "2BACSTE-si-t9"
+      },
+      {
+       "t": "Régimes de neutre TT, TN et IT : protection des personnes",
+       "f": "Régimes de neutre TT, TN et IT : protection des personnes",
+       "id": "2BACSTE-si-t10"
+      },
+      {
+       "t": "Protection du matériel : sectionneur, fusibles et disjoncteur",
+       "f": "Protection du matériel : sectionneur, fusibles et disjoncteur",
+       "id": "2BACSTE-si-t11"
+      },
+      {
+       "t": "Mesure et comptage de l'énergie électrique",
+       "f": "Mesure et comptage de l'énergie électrique",
+       "id": "2BACSTE-si-t12"
+      }
+     ]
+    },
+    {
+     "u": "Unité ADC / Fonction Distribuer",
+     "l": [
+      {
+       "t": "Redressement non commandé monophasé et triphasé",
+       "f": "Redressement non commandé monophasé et triphasé",
+       "id": "2BACSTE-si-t13"
+      },
+      {
+       "t": "Redressement commandé : le thyristor et les ponts commandés",
+       "f": "Redressement commandé : le thyristor et les ponts commandés",
+       "id": "2BACSTE-si-t14"
+      },
+      {
+       "t": "Le gradateur",
+       "f": "Le gradateur",
+       "id": "2BACSTE-si-t15"
+      },
+      {
+       "t": "L'onduleur monophasé",
+       "f": "L'onduleur monophasé",
+       "id": "2BACSTE-si-t16"
+      },
+      {
+       "t": "Variateurs de vitesse pour moteur asynchrone",
+       "f": "Variateurs de vitesse pour moteur asynchrone",
+       "id": "2BACSTE-si-t17"
+      },
+      {
+       "t": "Modulation de l'énergie hydraulique : le distributeur proportionnel",
+       "f": "Modulation de l'énergie hydraulique : le distributeur proportionnel",
+       "id": "2BACSTE-si-t18"
+      }
+     ]
+    },
+    {
+     "u": "Unité ADC / Fonction Convertir",
+     "l": [
+      {
+       "t": "Machine synchrone : constitution et fonctionnement en alternateur",
+       "f": "Machine synchrone : constitution et fonctionnement en alternateur",
+       "id": "2BACSTE-si-t19"
+      },
+      {
+       "t": "Alternateur : modèle équivalent, réaction d'induit et bilan de puissances",
+       "f": "Alternateur : modèle équivalent, réaction d'induit et bilan de puissances",
+       "id": "2BACSTE-si-t20"
+      },
+      {
+       "t": "Moteur synchrone et autopilotage",
+       "f": "Moteur synchrone et autopilotage",
+       "id": "2BACSTE-si-t21"
+      },
+      {
+       "t": "Moteur asynchrone triphasé : principe, glissement et bilan de puissances",
+       "f": "Moteur asynchrone triphasé : principe, glissement et bilan de puissances",
+       "id": "2BACSTE-si-t22"
+      },
+      {
+       "t": "Moteur asynchrone triphasé : caractéristique mécanique et point de fonctionnement",
+       "f": "Moteur asynchrone triphasé : caractéristique mécanique et point de fonctionnement",
+       "id": "2BACSTE-si-t23"
+      },
+      {
+       "t": "Procédés de démarrage et de freinage du moteur asynchrone",
+       "f": "Procédés de démarrage et de freinage du moteur asynchrone",
+       "id": "2BACSTE-si-t24"
+      },
+      {
+       "t": "Moteur pas à pas à aimant permanent",
+       "f": "Moteur pas à pas à aimant permanent",
+       "id": "2BACSTE-si-t25"
+      },
+      {
+       "t": "Convertisseurs hydrauliques : vérins en commande proportionnelle",
+       "f": "Convertisseurs hydrauliques : vérins en commande proportionnelle",
+       "id": "2BACSTE-si-t26"
+      }
+     ]
+    },
+    {
+     "u": "Unité ATC / Fonction Acquérir",
+     "l": [
+      {
+       "t": "Capteurs analogiques : position, vitesse, température et effort",
+       "f": "Capteurs analogiques : position, vitesse, température et effort",
+       "id": "2BACSTE-si-t27"
+      },
+      {
+       "t": "Capteurs numériques : codeurs incrémentaux et absolus",
+       "f": "Capteurs numériques : codeurs incrémentaux et absolus",
+       "id": "2BACSTE-si-t28"
+      },
+      {
+       "t": "Conditionnement : amplification par amplificateur opérationnel",
+       "f": "Conditionnement : amplification par amplificateur opérationnel",
+       "id": "2BACSTE-si-t29"
+      },
+      {
+       "t": "Filtres actifs et diagrammes de Bode",
+       "f": "Filtres actifs et diagrammes de Bode",
+       "id": "2BACSTE-si-t30"
+      },
+      {
+       "t": "Mise en forme des signaux",
+       "f": "Mise en forme des signaux",
+       "id": "2BACSTE-si-t31"
+      },
+      {
+       "t": "Conversion numérique-analogique (CNA)",
+       "f": "Conversion numérique-analogique (CNA)",
+       "id": "2BACSTE-si-t32"
+      },
+      {
+       "t": "Conversion analogique-numérique (CAN)",
+       "f": "Conversion analogique-numérique (CAN)",
+       "id": "2BACSTE-si-t33"
+      },
+      {
+       "t": "Conversions tension-fréquence et courant-tension",
+       "f": "Conversions tension-fréquence et courant-tension",
+       "id": "2BACSTE-si-t34"
+      }
+     ]
+    },
+    {
+     "u": "Unité ATC / Fonction Traiter",
+     "l": [
+      {
+       "t": "Circuits logiques programmables : architecture des PLD",
+       "f": "Circuits logiques programmables : architecture des PLD",
+       "id": "2BACSTE-si-t35"
+      },
+      {
+       "t": "Programmation des PLD en langage de description (ABEL/HDL)",
+       "f": "Programmation des PLD en langage de description (ABEL/HDL)",
+       "id": "2BACSTE-si-t36"
+      },
+      {
+       "t": "GRAFCET : points de vue, macro-étapes et coordination de tâches",
+       "f": "GRAFCET : points de vue, macro-étapes et coordination de tâches",
+       "id": "2BACSTE-si-t37"
+      },
+      {
+       "t": "Mise en œuvre du GRAFCET : mise en équation et automate programmable",
+       "f": "Mise en œuvre du GRAFCET : mise en équation et automate programmable",
+       "id": "2BACSTE-si-t38"
+      },
+      {
+       "t": "Microcontrôleur PIC : architecture, mémoire et registres",
+       "f": "Microcontrôleur PIC : architecture, mémoire et registres",
+       "id": "2BACSTE-si-t39"
+      },
+      {
+       "t": "Microcontrôleur PIC : ports d'entrées-sorties et jeu d'instructions assembleur",
+       "f": "Microcontrôleur PIC : ports d'entrées-sorties et jeu d'instructions assembleur",
+       "id": "2BACSTE-si-t40"
+      },
+      {
+       "t": "Microcontrôleur PIC : temporisation, compteurs et sous-programmes",
+       "f": "Microcontrôleur PIC : temporisation, compteurs et sous-programmes",
+       "id": "2BACSTE-si-t41"
+      },
+      {
+       "t": "Microcontrôleur PIC : interruptions et conversion analogique-numérique",
+       "f": "Microcontrôleur PIC : interruptions et conversion analogique-numérique",
+       "id": "2BACSTE-si-t42"
+      },
+      {
+       "t": "Programmation graphique et en Basic d'un microcontrôleur",
+       "f": "Programmation graphique et en Basic d'un microcontrôleur",
+       "id": "2BACSTE-si-t43"
+      },
+      {
+       "t": "Systèmes asservis : définitions, schémas blocs et fonction de transfert",
+       "f": "Systèmes asservis : définitions, schémas blocs et fonction de transfert",
+       "id": "2BACSTE-si-t44"
+      },
+      {
+       "t": "Systèmes asservis du premier et du second ordre",
+       "f": "Systèmes asservis du premier et du second ordre",
+       "id": "2BACSTE-si-t45"
+      },
+      {
+       "t": "Performances d'un système asservi : stabilité, précision et rapidité",
+       "f": "Performances d'un système asservi : stabilité, précision et rapidité",
+       "id": "2BACSTE-si-t46"
+      },
+      {
+       "t": "Asservissement de vitesse d'un moteur à courant continu",
+       "f": "Asservissement de vitesse d'un moteur à courant continu",
+       "id": "2BACSTE-si-t47"
+      },
+      {
+       "t": "Correction des systèmes asservis : correcteurs P, PI et PID",
+       "f": "Correction des systèmes asservis : correcteurs P, PI et PID",
+       "id": "2BACSTE-si-t48"
+      }
+     ]
+    },
+    {
+     "u": "Unité ATC / Fonction Communiquer",
+     "l": [
+      {
+       "t": "Réseaux informatiques : LAN, MAN, WAN, topologies et pyramide CIM",
+       "f": "Réseaux informatiques : LAN, MAN, WAN, topologies et pyramide CIM",
+       "id": "2BACSTE-si-t49"
+      },
+      {
+       "t": "Réseau Ethernet et protocole TCP/IP : adressage",
+       "f": "Réseau Ethernet et protocole TCP/IP : adressage",
+       "id": "2BACSTE-si-t50"
+      },
+      {
+       "t": "Liaison RS485 et réseau ModBus",
+       "f": "Liaison RS485 et réseau ModBus",
+       "id": "2BACSTE-si-t51"
+      },
+      {
+       "t": "Le réseau de terrain ASI",
+       "f": "Le réseau de terrain ASI",
+       "id": "2BACSTE-si-t52"
+      },
+      {
+       "t": "Le bus USB",
+       "f": "Le bus USB",
+       "id": "2BACSTE-si-t53"
+      }
+     ]
+    },
+    {
+     "u": "Unité Transmission / Fonction Transmettre",
+     "l": [
+      {
+       "t": "Les accouplements",
+       "f": "Les accouplements",
+       "id": "2BACSTE-si-t54"
+      },
+      {
+       "t": "Les embrayages",
+       "f": "Les embrayages",
+       "id": "2BACSTE-si-t55"
+      },
+      {
+       "t": "Les freins",
+       "f": "Les freins",
+       "id": "2BACSTE-si-t56"
+      },
+      {
+       "t": "Roues de friction",
+       "f": "Roues de friction",
+       "id": "2BACSTE-si-t57"
+      },
+      {
+       "t": "Transmission par poulies et courroies",
+       "f": "Transmission par poulies et courroies",
+       "id": "2BACSTE-si-t58"
+      },
+      {
+       "t": "Transmission par chaînes",
+       "f": "Transmission par chaînes",
+       "id": "2BACSTE-si-t59"
+      },
+      {
+       "t": "Engrenages cylindriques et coniques : caractéristiques et rapport",
+       "f": "Engrenages cylindriques et coniques : caractéristiques et rapport",
+       "id": "2BACSTE-si-t60"
+      },
+      {
+       "t": "Roue et vis sans fin",
+       "f": "Roue et vis sans fin",
+       "id": "2BACSTE-si-t61"
+      },
+      {
+       "t": "Trains d'engrenages simples et épicycloïdaux",
+       "f": "Trains d'engrenages simples et épicycloïdaux",
+       "id": "2BACSTE-si-t62"
+      },
+      {
+       "t": "Boîtes de vitesses",
+       "f": "Boîtes de vitesses",
+       "id": "2BACSTE-si-t63"
+      },
+      {
+       "t": "Transformation de mouvement : bielle-manivelle",
+       "f": "Transformation de mouvement : bielle-manivelle",
+       "id": "2BACSTE-si-t64"
+      },
+      {
+       "t": "Transformation de mouvement : cames",
+       "f": "Transformation de mouvement : cames",
+       "id": "2BACSTE-si-t65"
+      },
+      {
+       "t": "Transformation de mouvement : vis-écrou",
+       "f": "Transformation de mouvement : vis-écrou",
+       "id": "2BACSTE-si-t66"
+      },
+      {
+       "t": "Actionneurs rotatifs pneumatiques, hydrauliques et électriques",
+       "f": "Actionneurs rotatifs pneumatiques, hydrauliques et électriques",
+       "id": "2BACSTE-si-t67"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "2BACSTM": {
+  "si": {
+   "conf": "medium",
+   "units": [
+    {
+     "u": "Chaîne d'énergie / Alimenter en énergie",
+     "l": [
+      {
+       "t": "Hydrostatique : pression et principe fondamental",
+       "f": "Hydrostatique : pression et principe fondamental",
+       "id": "2BACSTM-si-t1"
+      },
+      {
+       "t": "Théorèmes de Pascal et d'Archimède",
+       "f": "Théorèmes de Pascal et d'Archimède",
+       "id": "2BACSTM-si-t2"
+      },
+      {
+       "t": "Cinématique des fluides incompressibles : débits et équation de continuité",
+       "f": "Cinématique des fluides incompressibles : débits et équation de continuité",
+       "id": "2BACSTM-si-t3"
+      },
+      {
+       "t": "Dynamique des fluides : théorème de Bernoulli",
+       "f": "Dynamique des fluides : théorème de Bernoulli",
+       "id": "2BACSTM-si-t4"
+      },
+      {
+       "t": "Écoulements, viscosité et pertes de charge",
+       "f": "Écoulements, viscosité et pertes de charge",
+       "id": "2BACSTM-si-t5"
+      },
+      {
+       "t": "Théorème de Bernoulli généralisé : puissance d'une pompe ou d'une turbine",
+       "f": "Théorème de Bernoulli généralisé : puissance d'une pompe ou d'une turbine",
+       "id": "2BACSTM-si-t6"
+      },
+      {
+       "t": "Instrumentation : mesure de pression et de débit",
+       "f": "Instrumentation : mesure de pression et de débit",
+       "id": "2BACSTM-si-t7"
+      },
+      {
+       "t": "Production d'énergie hydraulique : pompes, réservoirs, filtres et limiteurs de pression",
+       "f": "Production d'énergie hydraulique : pompes, réservoirs, filtres et limiteurs de pression",
+       "id": "2BACSTM-si-t8"
+      },
+      {
+       "t": "Production d'énergie pneumatique : compresseurs, régulateurs et tuyauteries",
+       "f": "Production d'énergie pneumatique : compresseurs, régulateurs et tuyauteries",
+       "id": "2BACSTM-si-t9"
+      }
+     ]
+    },
+    {
+     "u": "Chaîne d'énergie / Distribuer l'énergie",
+     "l": [
+      {
+       "t": "Distributeurs pneumatiques et hydrauliques",
+       "f": "Distributeurs pneumatiques et hydrauliques",
+       "id": "2BACSTM-si-t10"
+      },
+      {
+       "t": "Schémas normalisés des circuits hydrauliques et pneumatiques",
+       "f": "Schémas normalisés des circuits hydrauliques et pneumatiques",
+       "id": "2BACSTM-si-t11"
+      },
+      {
+       "t": "Préactionneurs électriques : contacteurs et relais",
+       "f": "Préactionneurs électriques : contacteurs et relais",
+       "id": "2BACSTM-si-t12"
+      },
+      {
+       "t": "Variateurs de vitesse",
+       "f": "Variateurs de vitesse",
+       "id": "2BACSTM-si-t13"
+      }
+     ]
+    },
+    {
+     "u": "Chaîne d'énergie / Convertir l'énergie : actionneurs",
+     "l": [
+      {
+       "t": "Moteurs électriques : caractéristiques, choix et commande",
+       "f": "Moteurs électriques : caractéristiques, choix et commande",
+       "id": "2BACSTM-si-t14"
+      },
+      {
+       "t": "Vérins pneumatiques et hydrauliques : dimensionnement et commande",
+       "f": "Vérins pneumatiques et hydrauliques : dimensionnement et commande",
+       "id": "2BACSTM-si-t15"
+      },
+      {
+       "t": "Moteurs hydrauliques et pneumatiques",
+       "f": "Moteurs hydrauliques et pneumatiques",
+       "id": "2BACSTM-si-t16"
+      }
+     ]
+    },
+    {
+     "u": "Chaîne d'énergie / Convertir l'énergie : résistance des matériaux",
+     "l": [
+      {
+       "t": "Hypothèses de la résistance des matériaux et torseur de cohésion",
+       "f": "Hypothèses de la résistance des matériaux et torseur de cohésion",
+       "id": "2BACSTM-si-t17"
+      },
+      {
+       "t": "Contraintes, déformations et loi de Hooke",
+       "f": "Contraintes, déformations et loi de Hooke",
+       "id": "2BACSTM-si-t18"
+      },
+      {
+       "t": "Traction simple et condition de résistance",
+       "f": "Traction simple et condition de résistance",
+       "id": "2BACSTM-si-t19"
+      },
+      {
+       "t": "Compression simple et flambage",
+       "f": "Compression simple et flambage",
+       "id": "2BACSTM-si-t20"
+      },
+      {
+       "t": "Cisaillement simple",
+       "f": "Cisaillement simple",
+       "id": "2BACSTM-si-t21"
+      },
+      {
+       "t": "Torsion simple",
+       "f": "Torsion simple",
+       "id": "2BACSTM-si-t22"
+      },
+      {
+       "t": "Flexion plane simple : efforts tranchants et moments fléchissants",
+       "f": "Flexion plane simple : efforts tranchants et moments fléchissants",
+       "id": "2BACSTM-si-t23"
+      },
+      {
+       "t": "Flexion plane simple : contraintes, déformée et condition de résistance",
+       "f": "Flexion plane simple : contraintes, déformée et condition de résistance",
+       "id": "2BACSTM-si-t24"
+      }
+     ]
+    },
+    {
+     "u": "Chaîne d'énergie / Transmettre l'énergie : étude mécanique",
+     "l": [
+      {
+       "t": "Méthodologie d'isolement et bilan des actions mécaniques",
+       "f": "Méthodologie d'isolement et bilan des actions mécaniques",
+       "id": "2BACSTM-si-t25"
+      },
+      {
+       "t": "Cinématique du solide : translation, rotation et mouvement plan",
+       "f": "Cinématique du solide : translation, rotation et mouvement plan",
+       "id": "2BACSTM-si-t26"
+      },
+      {
+       "t": "Principe fondamental de la dynamique : solide en translation",
+       "f": "Principe fondamental de la dynamique : solide en translation",
+       "id": "2BACSTM-si-t27"
+      },
+      {
+       "t": "Principe fondamental de la dynamique : solide en rotation autour d'un axe fixe",
+       "f": "Principe fondamental de la dynamique : solide en rotation autour d'un axe fixe",
+       "id": "2BACSTM-si-t28"
+      },
+      {
+       "t": "Moment d'inertie",
+       "f": "Moment d'inertie",
+       "id": "2BACSTM-si-t29"
+      },
+      {
+       "t": "Travail, puissance et énergie cinétique",
+       "f": "Travail, puissance et énergie cinétique",
+       "id": "2BACSTM-si-t30"
+      }
+     ]
+    },
+    {
+     "u": "Chaîne d'énergie / Transmettre l'énergie : composants",
+     "l": [
+      {
+       "t": "Accouplements",
+       "f": "Accouplements",
+       "id": "2BACSTM-si-t31"
+      },
+      {
+       "t": "Embrayages",
+       "f": "Embrayages",
+       "id": "2BACSTM-si-t32"
+      },
+      {
+       "t": "Limiteurs de couple",
+       "f": "Limiteurs de couple",
+       "id": "2BACSTM-si-t33"
+      },
+      {
+       "t": "Freins",
+       "f": "Freins",
+       "id": "2BACSTM-si-t34"
+      },
+      {
+       "t": "Transmission par poulies-courroies",
+       "f": "Transmission par poulies-courroies",
+       "id": "2BACSTM-si-t35"
+      },
+      {
+       "t": "Transmission par chaînes",
+       "f": "Transmission par chaînes",
+       "id": "2BACSTM-si-t36"
+      },
+      {
+       "t": "Engrenages à denture droite et hélicoïdale",
+       "f": "Engrenages à denture droite et hélicoïdale",
+       "id": "2BACSTM-si-t37"
+      },
+      {
+       "t": "Engrenages coniques et roue et vis sans fin",
+       "f": "Engrenages coniques et roue et vis sans fin",
+       "id": "2BACSTM-si-t38"
+      },
+      {
+       "t": "Trains d'engrenages, réducteurs et boîtes de vitesses",
+       "f": "Trains d'engrenages, réducteurs et boîtes de vitesses",
+       "id": "2BACSTM-si-t39"
+      },
+      {
+       "t": "Système vis-écrou",
+       "f": "Système vis-écrou",
+       "id": "2BACSTM-si-t40"
+      },
+      {
+       "t": "Cames et excentriques",
+       "f": "Cames et excentriques",
+       "id": "2BACSTM-si-t41"
+      },
+      {
+       "t": "Systèmes articulés : bielle-manivelle",
+       "f": "Systèmes articulés : bielle-manivelle",
+       "id": "2BACSTM-si-t42"
+      }
+     ]
+    },
+    {
+     "u": "Chaîne d'information / Traiter l'information",
+     "l": [
+      {
+       "t": "Capteurs de position et de vitesse",
+       "f": "Capteurs de position et de vitesse",
+       "id": "2BACSTM-si-t43"
+      },
+      {
+       "t": "Capteurs d'effort et d'accélération",
+       "f": "Capteurs d'effort et d'accélération",
+       "id": "2BACSTM-si-t44"
+      },
+      {
+       "t": "Conversions analogique-numérique et numérique-analogique, comparaison",
+       "f": "Conversions analogique-numérique et numérique-analogique, comparaison",
+       "id": "2BACSTM-si-t45"
+      },
+      {
+       "t": "Asservissements : boucle ouverte et boucle fermée",
+       "f": "Asservissements : boucle ouverte et boucle fermée",
+       "id": "2BACSTM-si-t46"
+      },
+      {
+       "t": "Microcontrôleurs : structure et utilisation",
+       "f": "Microcontrôleurs : structure et utilisation",
+       "id": "2BACSTM-si-t47"
+      },
+      {
+       "t": "Automates programmables industriels",
+       "f": "Automates programmables industriels",
+       "id": "2BACSTM-si-t48"
+      },
+      {
+       "t": "GRAFCET de niveau 1 et de niveau 2",
+       "f": "GRAFCET de niveau 1 et de niveau 2",
+       "id": "2BACSTM-si-t49"
+      }
+     ]
+    },
+    {
+     "u": "Chaîne d'information / Communiquer l'information",
+     "l": [
+      {
+       "t": "Modes de communication : simplex, half-duplex et full-duplex",
+       "f": "Modes de communication : simplex, half-duplex et full-duplex",
+       "id": "2BACSTM-si-t50"
+      },
+      {
+       "t": "Supports de transmission : bande passante, atténuation et immunité au bruit",
+       "f": "Supports de transmission : bande passante, atténuation et immunité au bruit",
+       "id": "2BACSTM-si-t51"
+      },
+      {
+       "t": "Fibres optiques monomodes et multimodes",
+       "f": "Fibres optiques monomodes et multimodes",
+       "id": "2BACSTM-si-t52"
+      }
+     ]
+    },
+    {
+     "u": "Production et fabrication",
+     "l": [
+      {
+       "t": "Étude de fabrication : analyse du dessin de définition et gamme d'usinage",
+       "f": "Étude de fabrication : analyse du dessin de définition et gamme d'usinage",
+       "id": "2BACSTM-si-t53"
+      },
+      {
+       "t": "Cotation de fabrication et simulation d'usinage",
+       "f": "Cotation de fabrication et simulation d'usinage",
+       "id": "2BACSTM-si-t54"
+      },
+      {
+       "t": "Contrat de phase, porte-pièces et isostatisme",
+       "f": "Contrat de phase, porte-pièces et isostatisme",
+       "id": "2BACSTM-si-t55"
+      },
+      {
+       "t": "Conditions de coupe, efforts et puissance de coupe",
+       "f": "Conditions de coupe, efforts et puissance de coupe",
+       "id": "2BACSTM-si-t56"
+      },
+      {
+       "t": "Durée de vie des outils et coût d'usinage",
+       "f": "Durée de vie des outils et coût d'usinage",
+       "id": "2BACSTM-si-t57"
+      },
+      {
+       "t": "Commande numérique : programmation ISO d'une pièce",
+       "f": "Commande numérique : programmation ISO d'une pièce",
+       "id": "2BACSTM-si-t58"
+      },
+      {
+       "t": "Fabrication assistée par ordinateur (FAO)",
+       "f": "Fabrication assistée par ordinateur (FAO)",
+       "id": "2BACSTM-si-t59"
+      },
+      {
+       "t": "Systèmes flexibles de production",
+       "f": "Systèmes flexibles de production",
+       "id": "2BACSTM-si-t60"
+      },
+      {
+       "t": "Contrôle de la qualité en production",
+       "f": "Contrôle de la qualité en production",
+       "id": "2BACSTM-si-t61"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "2BACAG": {
+  "agro": {
+   "conf": "medium",
+   "units": [
+    {
+     "u": "Production végétale / Module 1 : Connaissance du milieu – le secteur agricole",
+     "l": [
+      {
+       "t": "Répartition de la surface agricole utile (SAU) au Maroc",
+       "f": "Répartition de la surface agricole utile (SAU) au Maroc",
+       "id": "2BACAG-agro-t1"
+      },
+      {
+       "t": "Données générales sur le secteur agricole marocain",
+       "f": "Données générales sur le secteur agricole marocain",
+       "id": "2BACAG-agro-t2"
+      },
+      {
+       "t": "La politique agricole au Maroc",
+       "f": "La politique agricole au Maroc",
+       "id": "2BACAG-agro-t3"
+      }
+     ]
+    },
+    {
+     "u": "Production végétale / Module 1 : Connaissance du milieu – la plante cultivée",
+     "l": [
+      {
+       "t": "Connaissance de la plante : organes, cycle et stades de développement",
+       "f": "Connaissance de la plante : organes, cycle et stades de développement",
+       "id": "2BACAG-agro-t4"
+      },
+      {
+       "t": "Multiplication sexuée des plantes cultivées : la semence",
+       "f": "Multiplication sexuée des plantes cultivées : la semence",
+       "id": "2BACAG-agro-t5"
+      },
+      {
+       "t": "Multiplication végétative : bouturage, marcottage, greffage et culture in vitro",
+       "f": "Multiplication végétative : bouturage, marcottage, greffage et culture in vitro",
+       "id": "2BACAG-agro-t6"
+      },
+      {
+       "t": "Notion de rendement et ses composantes",
+       "f": "Notion de rendement et ses composantes",
+       "id": "2BACAG-agro-t7"
+      }
+     ]
+    },
+    {
+     "u": "Production végétale / Module 1 : Connaissance du milieu – le sol agricole",
+     "l": [
+      {
+       "t": "Définition et constituants du sol",
+       "f": "Définition et constituants du sol",
+       "id": "2BACAG-agro-t8"
+      },
+      {
+       "t": "Propriétés physiques du sol : texture, structure et porosité",
+       "f": "Propriétés physiques du sol : texture, structure et porosité",
+       "id": "2BACAG-agro-t9"
+      },
+      {
+       "t": "Propriétés chimiques et biologiques du sol : pH, complexe argilo-humique et activité biologique",
+       "f": "Propriétés chimiques et biologiques du sol : pH, complexe argilo-humique et activité biologique",
+       "id": "2BACAG-agro-t10"
+      }
+     ]
+    },
+    {
+     "u": "Production végétale / Module 2 : Installation des cultures",
+     "l": [
+      {
+       "t": "Objectifs de la préparation du sol",
+       "f": "Objectifs de la préparation du sol",
+       "id": "2BACAG-agro-t11"
+      },
+      {
+       "t": "Façons culturales : labour et travaux superficiels",
+       "f": "Façons culturales : labour et travaux superficiels",
+       "id": "2BACAG-agro-t12"
+      },
+      {
+       "t": "Évolution des techniques de travail du sol : travail minimum et semis direct",
+       "f": "Évolution des techniques de travail du sol : travail minimum et semis direct",
+       "id": "2BACAG-agro-t13"
+      },
+      {
+       "t": "Le semis : période, profondeur, dose et modes",
+       "f": "Le semis : période, profondeur, dose et modes",
+       "id": "2BACAG-agro-t14"
+      },
+      {
+       "t": "La plantation : préparation des plants, densité et techniques",
+       "f": "La plantation : préparation des plants, densité et techniques",
+       "id": "2BACAG-agro-t15"
+      }
+     ]
+    },
+    {
+     "u": "Production végétale / Module 3 : Entretien des cultures et récolte – la fertilisation",
+     "l": [
+      {
+       "t": "Principes et lois de la fertilisation",
+       "f": "Principes et lois de la fertilisation",
+       "id": "2BACAG-agro-t16"
+      },
+      {
+       "t": "Éléments fertilisants : rôles de l'azote, du phosphore et du potassium",
+       "f": "Éléments fertilisants : rôles de l'azote, du phosphore et du potassium",
+       "id": "2BACAG-agro-t17"
+      },
+      {
+       "t": "Amendements et engrais organiques et minéraux",
+       "f": "Amendements et engrais organiques et minéraux",
+       "id": "2BACAG-agro-t18"
+      },
+      {
+       "t": "Pratique de la fertilisation : calcul des doses et plan de fumure",
+       "f": "Pratique de la fertilisation : calcul des doses et plan de fumure",
+       "id": "2BACAG-agro-t19"
+      }
+     ]
+    },
+    {
+     "u": "Production végétale / Module 3 : Entretien des cultures et récolte – l'irrigation",
+     "l": [
+      {
+       "t": "Besoins en eau de la plante : évapotranspiration et coefficient cultural",
+       "f": "Besoins en eau de la plante : évapotranspiration et coefficient cultural",
+       "id": "2BACAG-agro-t20"
+      },
+      {
+       "t": "Réserves en eau du sol : capacité au champ, point de flétrissement et réserve utile",
+       "f": "Réserves en eau du sol : capacité au champ, point de flétrissement et réserve utile",
+       "id": "2BACAG-agro-t21"
+      },
+      {
+       "t": "Bilan hydrique",
+       "f": "Bilan hydrique",
+       "id": "2BACAG-agro-t22"
+      },
+      {
+       "t": "Paramètres de l'irrigation : dose, fréquence et débit",
+       "f": "Paramètres de l'irrigation : dose, fréquence et débit",
+       "id": "2BACAG-agro-t23"
+      },
+      {
+       "t": "Techniques d'irrigation : gravitaire, aspersion et localisée",
+       "f": "Techniques d'irrigation : gravitaire, aspersion et localisée",
+       "id": "2BACAG-agro-t24"
+      }
+     ]
+    },
+    {
+     "u": "Production végétale / Module 3 : Entretien des cultures et récolte – protection et récolte",
+     "l": [
+      {
+       "t": "Ennemis des cultures : maladies, ravageurs et mauvaises herbes",
+       "f": "Ennemis des cultures : maladies, ravageurs et mauvaises herbes",
+       "id": "2BACAG-agro-t25"
+      },
+      {
+       "t": "Méthodes de lutte : culturale, chimique, biologique et intégrée",
+       "f": "Méthodes de lutte : culturale, chimique, biologique et intégrée",
+       "id": "2BACAG-agro-t26"
+      },
+      {
+       "t": "Récolte : choix du stade et conditions climatiques",
+       "f": "Récolte : choix du stade et conditions climatiques",
+       "id": "2BACAG-agro-t27"
+      },
+      {
+       "t": "Récolte : main-d'œuvre, matériel et pertes",
+       "f": "Récolte : main-d'œuvre, matériel et pertes",
+       "id": "2BACAG-agro-t28"
+      }
+     ]
+    },
+    {
+     "u": "Production animale / Module 4 : Animaux d'élevage et productions",
+     "l": [
+      {
+       "t": "Régions du corps et appréciation des animaux d'élevage",
+       "f": "Régions du corps et appréciation des animaux d'élevage",
+       "id": "2BACAG-agro-t29"
+      },
+      {
+       "t": "Races bovines",
+       "f": "Races bovines",
+       "id": "2BACAG-agro-t30"
+      },
+      {
+       "t": "Races ovines et caprines",
+       "f": "Races ovines et caprines",
+       "id": "2BACAG-agro-t31"
+      },
+      {
+       "t": "Les bâtiments d'élevage",
+       "f": "Les bâtiments d'élevage",
+       "id": "2BACAG-agro-t32"
+      },
+      {
+       "t": "Production laitière : la mamelle, la lactation et la traite",
+       "f": "Production laitière : la mamelle, la lactation et la traite",
+       "id": "2BACAG-agro-t33"
+      },
+      {
+       "t": "Production laitière : courbe de lactation et qualité du lait",
+       "f": "Production laitière : courbe de lactation et qualité du lait",
+       "id": "2BACAG-agro-t34"
+      },
+      {
+       "t": "Production de viande bovine : croissance et engraissement",
+       "f": "Production de viande bovine : croissance et engraissement",
+       "id": "2BACAG-agro-t35"
+      },
+      {
+       "t": "Production de viande bovine : rendement et qualité de la carcasse",
+       "f": "Production de viande bovine : rendement et qualité de la carcasse",
+       "id": "2BACAG-agro-t36"
+      }
+     ]
+    },
+    {
+     "u": "Production animale / Module 5 : Alimentation des animaux domestiques",
+     "l": [
+      {
+       "t": "Composition chimique des aliments du bétail",
+       "f": "Composition chimique des aliments du bétail",
+       "id": "2BACAG-agro-t37"
+      },
+      {
+       "t": "Classification des aliments : fourrages, concentrés et compléments",
+       "f": "Classification des aliments : fourrages, concentrés et compléments",
+       "id": "2BACAG-agro-t38"
+      },
+      {
+       "t": "Conservation des fourrages : foin et ensilage",
+       "f": "Conservation des fourrages : foin et ensilage",
+       "id": "2BACAG-agro-t39"
+      },
+      {
+       "t": "La digestion chez les ruminants",
+       "f": "La digestion chez les ruminants",
+       "id": "2BACAG-agro-t40"
+      },
+      {
+       "t": "Besoins alimentaires : entretien et production",
+       "f": "Besoins alimentaires : entretien et production",
+       "id": "2BACAG-agro-t41"
+      },
+      {
+       "t": "Le rationnement des animaux",
+       "f": "Le rationnement des animaux",
+       "id": "2BACAG-agro-t42"
+      }
+     ]
+    },
+    {
+     "u": "Production animale / Module 6 : Reproduction des animaux domestiques",
+     "l": [
+      {
+       "t": "Anatomie de l'appareil génital mâle et femelle",
+       "f": "Anatomie de l'appareil génital mâle et femelle",
+       "id": "2BACAG-agro-t43"
+      },
+      {
+       "t": "Particularités de la reproduction : puberté et cycle sexuel",
+       "f": "Particularités de la reproduction : puberté et cycle sexuel",
+       "id": "2BACAG-agro-t44"
+      },
+      {
+       "t": "Étapes de la reproduction : saillie, insémination, gestation et mise bas",
+       "f": "Étapes de la reproduction : saillie, insémination, gestation et mise bas",
+       "id": "2BACAG-agro-t45"
+      },
+      {
+       "t": "Paramètres de reproduction : fertilité, prolificité et fécondité",
+       "f": "Paramètres de reproduction : fertilité, prolificité et fécondité",
+       "id": "2BACAG-agro-t46"
+      }
+     ]
+    },
+    {
+     "u": "Production animale / Module 7 : Hygiène et prophylaxie",
+     "l": [
+      {
+       "t": "Hygiène des animaux et des bâtiments d'élevage",
+       "f": "Hygiène des animaux et des bâtiments d'élevage",
+       "id": "2BACAG-agro-t47"
+      },
+      {
+       "t": "Maladies infectieuses et parasitaires du bétail",
+       "f": "Maladies infectieuses et parasitaires du bétail",
+       "id": "2BACAG-agro-t48"
+      },
+      {
+       "t": "Prophylaxie médicale et sanitaire",
+       "f": "Prophylaxie médicale et sanitaire",
+       "id": "2BACAG-agro-t49"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "1BACA": {
+  "design": {
+   "conf": "low",
+   "units": [
+    {
+     "u": "Culture plastique",
+     "l": [
+      {
+       "t": "Le point et la ligne comme moyens d'expression",
+       "f": "Le point et la ligne comme moyens d'expression",
+       "id": "1BACA-design-t1"
+      },
+      {
+       "t": "La surface, la forme et le contraste fond-forme",
+       "f": "La surface, la forme et le contraste fond-forme",
+       "id": "1BACA-design-t2"
+      },
+      {
+       "t": "La couleur : cercle chromatique, mélanges et harmonies",
+       "f": "La couleur : cercle chromatique, mélanges et harmonies",
+       "id": "1BACA-design-t3"
+      },
+      {
+       "t": "Contrastes de couleurs et symbolique",
+       "f": "Contrastes de couleurs et symbolique",
+       "id": "1BACA-design-t4"
+      },
+      {
+       "t": "La lumière, l'ombre et les valeurs",
+       "f": "La lumière, l'ombre et les valeurs",
+       "id": "1BACA-design-t5"
+      },
+      {
+       "t": "La matière et la texture",
+       "f": "La matière et la texture",
+       "id": "1BACA-design-t6"
+      },
+      {
+       "t": "Le volume et l'espace",
+       "f": "Le volume et l'espace",
+       "id": "1BACA-design-t7"
+      },
+      {
+       "t": "La composition : équilibre, rythme et mouvement",
+       "f": "La composition : équilibre, rythme et mouvement",
+       "id": "1BACA-design-t8"
+      },
+      {
+       "t": "Dessin d'observation : proportions et croquis",
+       "f": "Dessin d'observation : proportions et croquis",
+       "id": "1BACA-design-t9"
+      },
+      {
+       "t": "La perspective linéaire",
+       "f": "La perspective linéaire",
+       "id": "1BACA-design-t10"
+      }
+     ]
+    },
+    {
+     "u": "Histoire de l'art / La peinture",
+     "l": [
+      {
+       "t": "Naissance et développement de l'art abstrait",
+       "f": "Naissance et développement de l'art abstrait",
+       "id": "1BACA-design-t11"
+      },
+      {
+       "t": "L'abstraction géométrique",
+       "f": "L'abstraction géométrique",
+       "id": "1BACA-design-t12"
+      },
+      {
+       "t": "L'abstraction lyrique",
+       "f": "L'abstraction lyrique",
+       "id": "1BACA-design-t13"
+      },
+      {
+       "t": "L'expressionnisme abstrait",
+       "f": "L'expressionnisme abstrait",
+       "id": "1BACA-design-t14"
+      },
+      {
+       "t": "L'art informel",
+       "f": "L'art informel",
+       "id": "1BACA-design-t15"
+      }
+     ]
+    },
+    {
+     "u": "Histoire de l'art / L'architecture",
+     "l": [
+      {
+       "t": "Le fonctionnalisme",
+       "f": "Le fonctionnalisme",
+       "id": "1BACA-design-t16"
+      },
+      {
+       "t": "L'architecture organique : Frank Lloyd Wright",
+       "f": "L'architecture organique : Frank Lloyd Wright",
+       "id": "1BACA-design-t17"
+      },
+      {
+       "t": "L'expérience de Le Corbusier",
+       "f": "L'expérience de Le Corbusier",
+       "id": "1BACA-design-t18"
+      }
+     ]
+    },
+    {
+     "u": "Histoire de l'art / L'art contemporain",
+     "l": [
+      {
+       "t": "Qu'est-ce que l'art contemporain ?",
+       "f": "Qu'est-ce que l'art contemporain ?",
+       "id": "1BACA-design-t19"
+      },
+      {
+       "t": "L'art en train de se faire : happening et performance",
+       "f": "L'art en train de se faire : happening et performance",
+       "id": "1BACA-design-t20"
+      },
+      {
+       "t": "L'art est partout : installation et art dans la ville",
+       "f": "L'art est partout : installation et art dans la ville",
+       "id": "1BACA-design-t21"
+      },
+      {
+       "t": "Nouveaux moyens d'expression et nouvelles technologies",
+       "f": "Nouveaux moyens d'expression et nouvelles technologies",
+       "id": "1BACA-design-t22"
+      },
+      {
+       "t": "L'art conceptuel",
+       "f": "L'art conceptuel",
+       "id": "1BACA-design-t23"
+      },
+      {
+       "t": "L'art minimal",
+       "f": "L'art minimal",
+       "id": "1BACA-design-t24"
+      },
+      {
+       "t": "Le Land Art",
+       "f": "Le Land Art",
+       "id": "1BACA-design-t25"
+      },
+      {
+       "t": "La photographie",
+       "f": "La photographie",
+       "id": "1BACA-design-t26"
+      },
+      {
+       "t": "L'hyperréalisme",
+       "f": "L'hyperréalisme",
+       "id": "1BACA-design-t27"
+      }
+     ]
+    },
+    {
+     "u": "Histoire de l'art / L'histoire du design",
+     "l": [
+      {
+       "t": "L'évolution de l'objet de design",
+       "f": "L'évolution de l'objet de design",
+       "id": "1BACA-design-t28"
+      },
+      {
+       "t": "Conception et production en série",
+       "f": "Conception et production en série",
+       "id": "1BACA-design-t29"
+      },
+      {
+       "t": "Les techniques du design",
+       "f": "Les techniques du design",
+       "id": "1BACA-design-t30"
+      },
+      {
+       "t": "Styles et pôles du design contemporain en Europe",
+       "f": "Styles et pôles du design contemporain en Europe",
+       "id": "1BACA-design-t31"
+      },
+      {
+       "t": "Styles et pôles du design contemporain aux États-Unis",
+       "f": "Styles et pôles du design contemporain aux États-Unis",
+       "id": "1BACA-design-t32"
+      }
+     ]
+    },
+    {
+     "u": "Design de produit",
+     "l": [
+      {
+       "t": "Introduction au design : définition, domaines et métiers",
+       "f": "Introduction au design : définition, domaines et métiers",
+       "id": "1BACA-design-t33"
+      },
+      {
+       "t": "L'objet : fonction d'usage et fonction d'estime",
+       "f": "L'objet : fonction d'usage et fonction d'estime",
+       "id": "1BACA-design-t34"
+      },
+      {
+       "t": "La démarche de design : du besoin au cahier des charges",
+       "f": "La démarche de design : du besoin au cahier des charges",
+       "id": "1BACA-design-t35"
+      },
+      {
+       "t": "Le croquis de recherche et les planches de tendances",
+       "f": "Le croquis de recherche et les planches de tendances",
+       "id": "1BACA-design-t36"
+      },
+      {
+       "t": "Représentation technique de l'objet : vues, coupes et cotation",
+       "f": "Représentation technique de l'objet : vues, coupes et cotation",
+       "id": "1BACA-design-t37"
+      }
+     ]
+    },
+    {
+     "u": "Design d'environnement",
+     "l": [
+      {
+       "t": "L'espace habité : usages, circulation et ergonomie",
+       "f": "L'espace habité : usages, circulation et ergonomie",
+       "id": "1BACA-design-t38"
+      },
+      {
+       "t": "Plan, coupe et élévation d'un espace",
+       "f": "Plan, coupe et élévation d'un espace",
+       "id": "1BACA-design-t39"
+      },
+      {
+       "t": "Perspective d'intérieur et maquette",
+       "f": "Perspective d'intérieur et maquette",
+       "id": "1BACA-design-t40"
+      },
+      {
+       "t": "Couleur, lumière et matériaux dans l'espace",
+       "f": "Couleur, lumière et matériaux dans l'espace",
+       "id": "1BACA-design-t41"
+      }
+     ]
+    },
+    {
+     "u": "Communication visuelle",
+     "l": [
+      {
+       "t": "Le message visuel : émetteur, récepteur, signe et code",
+       "f": "Le message visuel : émetteur, récepteur, signe et code",
+       "id": "1BACA-design-t42"
+      },
+      {
+       "t": "Lecture et analyse d'une image",
+       "f": "Lecture et analyse d'une image",
+       "id": "1BACA-design-t43"
+      },
+      {
+       "t": "La typographie : familles de caractères et lisibilité",
+       "f": "La typographie : familles de caractères et lisibilité",
+       "id": "1BACA-design-t44"
+      },
+      {
+       "t": "Le pictogramme et la signalétique",
+       "f": "Le pictogramme et la signalétique",
+       "id": "1BACA-design-t45"
+      },
+      {
+       "t": "Le logotype",
+       "f": "Le logotype",
+       "id": "1BACA-design-t46"
+      },
+      {
+       "t": "La mise en page",
+       "f": "La mise en page",
+       "id": "1BACA-design-t47"
+      }
+     ]
+    },
+    {
+     "u": "Infographie",
+     "l": [
+      {
+       "t": "Image matricielle et image vectorielle",
+       "f": "Image matricielle et image vectorielle",
+       "id": "1BACA-design-t48"
+      },
+      {
+       "t": "Résolution, modes colorimétriques et formats de fichiers",
+       "f": "Résolution, modes colorimétriques et formats de fichiers",
+       "id": "1BACA-design-t49"
+      },
+      {
+       "t": "Dessin vectoriel : tracés, formes et texte",
+       "f": "Dessin vectoriel : tracés, formes et texte",
+       "id": "1BACA-design-t50"
+      },
+      {
+       "t": "Retouche d'image : calques, sélections et réglages",
+       "f": "Retouche d'image : calques, sélections et réglages",
+       "id": "1BACA-design-t51"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "2BACA": {
+  "design": {
+   "conf": "low",
+   "units": [
+    {
+     "u": "Design de produit",
+     "l": [
+      {
+       "t": "Méthodologie de projet en design de produit",
+       "f": "Méthodologie de projet en design de produit",
+       "id": "2BACA-design-t1"
+      },
+      {
+       "t": "Analyse du besoin et cahier des charges fonctionnel",
+       "f": "Analyse du besoin et cahier des charges fonctionnel",
+       "id": "2BACA-design-t2"
+      },
+      {
+       "t": "Analyse d'un produit existant : fonctions, formes et matériaux",
+       "f": "Analyse d'un produit existant : fonctions, formes et matériaux",
+       "id": "2BACA-design-t3"
+      },
+      {
+       "t": "Ergonomie et anthropométrie",
+       "f": "Ergonomie et anthropométrie",
+       "id": "2BACA-design-t4"
+      },
+      {
+       "t": "Matériaux : bois, métaux, plastiques, verre et céramique",
+       "f": "Matériaux : bois, métaux, plastiques, verre et céramique",
+       "id": "2BACA-design-t5"
+      },
+      {
+       "t": "Procédés de fabrication et conséquences sur la forme",
+       "f": "Procédés de fabrication et conséquences sur la forme",
+       "id": "2BACA-design-t6"
+      },
+      {
+       "t": "Recherche d'idées : croquis, variantes et argumentation",
+       "f": "Recherche d'idées : croquis, variantes et argumentation",
+       "id": "2BACA-design-t7"
+      },
+      {
+       "t": "Développement du produit : dessin technique, éclaté et rendu",
+       "f": "Développement du produit : dessin technique, éclaté et rendu",
+       "id": "2BACA-design-t8"
+      },
+      {
+       "t": "Maquette et prototype",
+       "f": "Maquette et prototype",
+       "id": "2BACA-design-t9"
+      },
+      {
+       "t": "Écoconception et cycle de vie du produit",
+       "f": "Écoconception et cycle de vie du produit",
+       "id": "2BACA-design-t10"
+      },
+      {
+       "t": "L'objet artisanal marocain et le design contemporain",
+       "f": "L'objet artisanal marocain et le design contemporain",
+       "id": "2BACA-design-t11"
+      }
+     ]
+    },
+    {
+     "u": "Design d'environnement",
+     "l": [
+      {
+       "t": "Analyse d'un site et d'un programme",
+       "f": "Analyse d'un site et d'un programme",
+       "id": "2BACA-design-t12"
+      },
+      {
+       "t": "Organisation de l'espace : zonage, circulation et accessibilité",
+       "f": "Organisation de l'espace : zonage, circulation et accessibilité",
+       "id": "2BACA-design-t13"
+      },
+      {
+       "t": "Aménagement intérieur : habitat",
+       "f": "Aménagement intérieur : habitat",
+       "id": "2BACA-design-t14"
+      },
+      {
+       "t": "Aménagement d'un espace commercial ou d'un stand d'exposition",
+       "f": "Aménagement d'un espace commercial ou d'un stand d'exposition",
+       "id": "2BACA-design-t15"
+      },
+      {
+       "t": "Mobilier urbain et espace public",
+       "f": "Mobilier urbain et espace public",
+       "id": "2BACA-design-t16"
+      },
+      {
+       "t": "Éclairage, couleurs et ambiances",
+       "f": "Éclairage, couleurs et ambiances",
+       "id": "2BACA-design-t17"
+      },
+      {
+       "t": "Matériaux de construction et de revêtement",
+       "f": "Matériaux de construction et de revêtement",
+       "id": "2BACA-design-t18"
+      },
+      {
+       "t": "Représentation du projet : plans, coupes, perspectives et maquette",
+       "f": "Représentation du projet : plans, coupes, perspectives et maquette",
+       "id": "2BACA-design-t19"
+      },
+      {
+       "t": "Patrimoine architectural marocain et création contemporaine",
+       "f": "Patrimoine architectural marocain et création contemporaine",
+       "id": "2BACA-design-t20"
+      },
+      {
+       "t": "Design d'environnement et développement durable",
+       "f": "Design d'environnement et développement durable",
+       "id": "2BACA-design-t21"
+      }
+     ]
+    },
+    {
+     "u": "Design de communication",
+     "l": [
+      {
+       "t": "Stratégie de communication : cible, message et support",
+       "f": "Stratégie de communication : cible, message et support",
+       "id": "2BACA-design-t22"
+      },
+      {
+       "t": "Le brief créatif et la démarche de conception graphique",
+       "f": "Le brief créatif et la démarche de conception graphique",
+       "id": "2BACA-design-t23"
+      },
+      {
+       "t": "Identité visuelle : logotype et charte graphique",
+       "f": "Identité visuelle : logotype et charte graphique",
+       "id": "2BACA-design-t24"
+      },
+      {
+       "t": "L'affiche : composition et accroche",
+       "f": "L'affiche : composition et accroche",
+       "id": "2BACA-design-t25"
+      },
+      {
+       "t": "La publicité : axe, concept et argumentation",
+       "f": "La publicité : axe, concept et argumentation",
+       "id": "2BACA-design-t26"
+      },
+      {
+       "t": "L'édition : dépliant, brochure et couverture",
+       "f": "L'édition : dépliant, brochure et couverture",
+       "id": "2BACA-design-t27"
+      },
+      {
+       "t": "Le packaging : volume, information et image de marque",
+       "f": "Le packaging : volume, information et image de marque",
+       "id": "2BACA-design-t28"
+      },
+      {
+       "t": "La signalétique d'un lieu",
+       "f": "La signalétique d'un lieu",
+       "id": "2BACA-design-t29"
+      },
+      {
+       "t": "Rhétorique de l'image et analyse critique",
+       "f": "Rhétorique de l'image et analyse critique",
+       "id": "2BACA-design-t30"
+      }
+     ]
+    },
+    {
+     "u": "Infographie et multimédia",
+     "l": [
+      {
+       "t": "Illustration vectorielle appliquée à un projet",
+       "f": "Illustration vectorielle appliquée à un projet",
+       "id": "2BACA-design-t31"
+      },
+      {
+       "t": "Photomontage et retouche avancée",
+       "f": "Photomontage et retouche avancée",
+       "id": "2BACA-design-t32"
+      },
+      {
+       "t": "Mise en page assistée par ordinateur",
+       "f": "Mise en page assistée par ordinateur",
+       "id": "2BACA-design-t33"
+      },
+      {
+       "t": "Préparation d'un fichier pour l'impression : chaîne graphique",
+       "f": "Préparation d'un fichier pour l'impression : chaîne graphique",
+       "id": "2BACA-design-t34"
+      },
+      {
+       "t": "Storyboard et scénarisation multimédia",
+       "f": "Storyboard et scénarisation multimédia",
+       "id": "2BACA-design-t35"
+      },
+      {
+       "t": "Animation et montage vidéo",
+       "f": "Animation et montage vidéo",
+       "id": "2BACA-design-t36"
+      },
+      {
+       "t": "Conception d'une interface : page web et ergonomie de navigation",
+       "f": "Conception d'une interface : page web et ergonomie de navigation",
+       "id": "2BACA-design-t37"
+      },
+      {
+       "t": "Modélisation et rendu 3D",
+       "f": "Modélisation et rendu 3D",
+       "id": "2BACA-design-t38"
+      }
+     ]
+    },
+    {
+     "u": "Culture plastique et histoire de l'art",
+     "l": [
+      {
+       "t": "Analyse plastique d'une œuvre : méthode",
+       "f": "Analyse plastique d'une œuvre : méthode",
+       "id": "2BACA-design-t39"
+      },
+      {
+       "t": "Du Bauhaus au design contemporain",
+       "f": "Du Bauhaus au design contemporain",
+       "id": "2BACA-design-t40"
+      },
+      {
+       "t": "Le Pop Art et la culture de masse",
+       "f": "Le Pop Art et la culture de masse",
+       "id": "2BACA-design-t41"
+      },
+      {
+       "t": "Arts plastiques modernes et contemporains au Maroc",
+       "f": "Arts plastiques modernes et contemporains au Maroc",
+       "id": "2BACA-design-t42"
+      },
+      {
+       "t": "Présentation et argumentation d'un projet : planches et oral",
+       "f": "Présentation et argumentation d'un projet : planches et oral",
+       "id": "2BACA-design-t43"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "1BAC": {
+  "traduction": {
+   "conf": "low",
+   "units": [
+    {
+     "u": "الوحدة 1 : فهم الخطاب العلمي من منظور ترجمي",
+     "l": [
+      {
+       "t": "مدخل إلى الترجمة: مفهومها وأنواعها ومراحلها",
+       "f": "Introduction à la traduction : notion, types et étapes",
+       "id": "1BAC-traduction-t1"
+      },
+      {
+       "t": "خصائص النص العلمي وأنواعه",
+       "f": "Caractéristiques et types du texte scientifique",
+       "id": "1BAC-traduction-t2"
+      },
+      {
+       "t": "المصطلح العلمي وحقله الدلالي",
+       "f": "Le terme scientifique et son champ sémantique",
+       "id": "1BAC-traduction-t3"
+      },
+      {
+       "t": "السوابق واللواحق في المصطلحات العلمية",
+       "f": "Préfixes et suffixes dans les termes scientifiques",
+       "id": "1BAC-traduction-t4"
+      },
+      {
+       "t": "استعمال المعجم المتخصص وبناء مسرد المصطلحات",
+       "f": "Utiliser un dictionnaire spécialisé et construire un glossaire",
+       "id": "1BAC-traduction-t5"
+      }
+     ]
+    },
+    {
+     "u": "الوحدة 2 : إعادة التعبير عن الخطاب العلمي",
+     "l": [
+      {
+       "t": "ترجمة الجملة الاسمية والجملة الفعلية",
+       "f": "Traduire la phrase nominale et la phrase verbale",
+       "id": "1BAC-traduction-t6"
+      },
+      {
+       "t": "ترجمة التعريف العلمي",
+       "f": "Traduire une définition scientifique",
+       "id": "1BAC-traduction-t7"
+      },
+      {
+       "t": "ترجمة أزمنة الأفعال والمبني للمجهول",
+       "f": "Traduire les temps verbaux et la voix passive",
+       "id": "1BAC-traduction-t8"
+      },
+      {
+       "t": "ترجمة الروابط المنطقية",
+       "f": "Traduire les connecteurs logiques",
+       "id": "1BAC-traduction-t9"
+      }
+     ]
+    },
+    {
+     "u": "الوحدة 3 : التحرير وتقويم الترجمة",
+     "l": [
+      {
+       "t": "ترجمة فقرة علمية من الفرنسية إلى العربية",
+       "f": "Traduire un paragraphe scientifique du français vers l'arabe",
+       "id": "1BAC-traduction-t10"
+      },
+      {
+       "t": "ترجمة فقرة علمية من العربية إلى الفرنسية",
+       "f": "Traduire un paragraphe scientifique de l'arabe vers le français",
+       "id": "1BAC-traduction-t11"
+      },
+      {
+       "t": "مراجعة الترجمة وتصحيح أخطائها",
+       "f": "Réviser une traduction et en corriger les erreurs",
+       "id": "1BAC-traduction-t12"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "2BAC": {
+  "traduction": {
+   "conf": "low",
+   "units": [
+    {
+     "u": "الوحدة 1 : المصطلحات والتراكيب العلمية",
+     "l": [
+      {
+       "t": "مصطلحات الرياضيات ورموزها وترجمتها",
+       "f": "Termes et symboles mathématiques et leur traduction",
+       "id": "2BAC-traduction-t1"
+      },
+      {
+       "t": "مصطلحات الفيزياء والكيمياء وترجمتها",
+       "f": "Termes de physique et de chimie et leur traduction",
+       "id": "2BAC-traduction-t2"
+      },
+      {
+       "t": "مصطلحات علوم الحياة والأرض وترجمتها",
+       "f": "Termes de sciences de la vie et de la Terre et leur traduction",
+       "id": "2BAC-traduction-t3"
+      },
+      {
+       "t": "التعريب والاشتقاق والنحت في وضع المصطلح",
+       "f": "Arabisation, dérivation et composition dans la création des termes",
+       "id": "2BAC-traduction-t4"
+      }
+     ]
+    },
+    {
+     "u": "الوحدة 2 : ترجمة أنماط الخطاب العلمي",
+     "l": [
+      {
+       "t": "ترجمة النص الوصفي العلمي",
+       "f": "Traduire un texte scientifique descriptif",
+       "id": "2BAC-traduction-t5"
+      },
+      {
+       "t": "ترجمة خطوات التجربة والتعليمات",
+       "f": "Traduire un protocole expérimental et des consignes",
+       "id": "2BAC-traduction-t6"
+      },
+      {
+       "t": "ترجمة النص التفسيري: السبب والنتيجة",
+       "f": "Traduire un texte explicatif : cause et conséquence",
+       "id": "2BAC-traduction-t7"
+      },
+      {
+       "t": "ترجمة الفرضية والشرط والاستنتاج",
+       "f": "Traduire l'hypothèse, la condition et la déduction",
+       "id": "2BAC-traduction-t8"
+      },
+      {
+       "t": "ترجمة الجداول والمبيانات والتعليق عليها",
+       "f": "Traduire et commenter tableaux et graphiques",
+       "id": "2BAC-traduction-t9"
+      }
+     ]
+    },
+    {
+     "u": "الوحدة 3 : ترجمة النصوص العلمية",
+     "l": [
+      {
+       "t": "ترجمة نص علمي من الفرنسية إلى العربية",
+       "f": "Traduire un texte scientifique du français vers l'arabe",
+       "id": "2BAC-traduction-t10"
+      },
+      {
+       "t": "ترجمة نص علمي من العربية إلى الفرنسية",
+       "f": "Traduire un texte scientifique de l'arabe vers le français",
+       "id": "2BAC-traduction-t11"
+      },
+      {
+       "t": "ترجمة مقال في تبسيط العلوم ومراجعته",
+       "f": "Traduire et réviser un article de vulgarisation scientifique",
+       "id": "2BAC-traduction-t12"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

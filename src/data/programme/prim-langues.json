@@ -1,0 +1,1825 @@
+{
+ "1AP": {
+  "francais": {
+   "conf": "low",
+   "units": [
+    {
+     "u": "Semestre 1 – Unité 1 : C’est la rentrée, mon école",
+     "l": [
+      {
+       "t": "C’est la rentrée / l’école : saluer, remercier, se présenter",
+       "id": "1AP-francais-4"
+      },
+      {
+       "t": "Informer sur son école",
+       "id": "1AP-francais-o1"
+      },
+      {
+       "t": "Nommer les objets de la classe et du cartable",
+       "id": "1AP-francais-q1"
+      },
+      {
+       "t": "Comprendre et exécuter les consignes de la classe",
+       "id": "1AP-francais-q2"
+      },
+      {
+       "t": "Lecture : e",
+       "id": "1AP-francais-o6"
+      },
+      {
+       "t": "Lecture : m",
+       "id": "1AP-francais-o7"
+      },
+      {
+       "t": "Écriture : tracer des lignes, des ronds et des ponts",
+       "id": "1AP-francais-q3"
+      }
+     ]
+    },
+    {
+     "u": "Semestre 1 – Unité 2 : Ma famille",
+     "l": [
+      {
+       "t": "La famille : présenter les membres de sa famille",
+       "id": "1AP-francais-5"
+      },
+      {
+       "t": "Exprimer ses goûts : j’aime, je n’aime pas",
+       "id": "1AP-francais-q4"
+      },
+      {
+       "t": "Compter de 1 à 10 et dire son âge",
+       "id": "1AP-francais-q5"
+      },
+      {
+       "t": "Lecture : les voyelles et les syllabes",
+       "id": "1AP-francais-1"
+      },
+      {
+       "t": "Lecture : n",
+       "id": "1AP-francais-o8"
+      },
+      {
+       "t": "Lecture : a",
+       "id": "1AP-francais-o9"
+      },
+      {
+       "t": "Écriture : écrire les voyelles a, e, i, o, u en cursive",
+       "id": "1AP-francais-q6"
+      }
+     ]
+    },
+    {
+     "u": "Semestre 1 – Unité 3 : Mon quartier, mon village",
+     "l": [
+      {
+       "t": "Le quartier / le village : décrire son village ou sa ville",
+       "id": "1AP-francais-o2"
+      },
+      {
+       "t": "Demander et indiquer un lieu : où est… ?",
+       "id": "1AP-francais-q7"
+      },
+      {
+       "t": "Nommer les couleurs et les formes",
+       "id": "1AP-francais-q8"
+      },
+      {
+       "t": "Lecture : d",
+       "id": "1AP-francais-o10"
+      },
+      {
+       "t": "Lecture : i",
+       "id": "1AP-francais-o11"
+      },
+      {
+       "t": "Écriture : écrire les lettres m, n et d",
+       "id": "1AP-francais-q9"
+      }
+     ]
+    },
+    {
+     "u": "Semestre 2 – Unité 4 : Les jeux",
+     "l": [
+      {
+       "t": "Les jeux : donner des consignes, interdire",
+       "id": "1AP-francais-o3"
+      },
+      {
+       "t": "Nommer ses jouets et inviter un camarade à jouer",
+       "id": "1AP-francais-q10"
+      },
+      {
+       "t": "Lecture : b",
+       "id": "1AP-francais-o12"
+      },
+      {
+       "t": "Lecture : u",
+       "id": "1AP-francais-o13"
+      },
+      {
+       "t": "Lecture : t",
+       "id": "1AP-francais-o14"
+      },
+      {
+       "t": "Écriture : écrire les lettres b, t et p",
+       "id": "1AP-francais-q11"
+      }
+     ]
+    },
+    {
+     "u": "Semestre 2 – Unité 5 : La tenue et l’hygiène",
+     "l": [
+      {
+       "t": "La tenue et l’hygiène : recommander",
+       "id": "1AP-francais-o4"
+      },
+      {
+       "t": "Nommer les parties du corps",
+       "id": "1AP-francais-q12"
+      },
+      {
+       "t": "Nommer les vêtements",
+       "id": "1AP-francais-q13"
+      },
+      {
+       "t": "Lecture : p",
+       "id": "1AP-francais-o15"
+      },
+      {
+       "t": "Lecture : l",
+       "id": "1AP-francais-o16"
+      },
+      {
+       "t": "Lecture : o",
+       "id": "1AP-francais-o17"
+      },
+      {
+       "t": "Lecture : r",
+       "id": "1AP-francais-q14"
+      },
+      {
+       "t": "Écriture : copier des syllabes et des mots",
+       "id": "1AP-francais-q15"
+      }
+     ]
+    },
+    {
+     "u": "Semestre 2 – Unité 6 : L’environnement",
+     "l": [
+      {
+       "t": "L’environnement : informer, s’informer, décrire un lieu",
+       "id": "1AP-francais-o5"
+      },
+      {
+       "t": "Nommer les animaux et les plantes",
+       "id": "1AP-francais-q16"
+      },
+      {
+       "t": "Dire le temps qu’il fait",
+       "id": "1AP-francais-q17"
+      },
+      {
+       "t": "Lecture : s",
+       "id": "1AP-francais-q18"
+      },
+      {
+       "t": "Lecture : les consonnes m, l, r, s, p, t",
+       "id": "1AP-francais-2"
+      },
+      {
+       "t": "Lecture : f et v",
+       "id": "1AP-francais-q19"
+      },
+      {
+       "t": "Lecture : lire des mots simples",
+       "id": "1AP-francais-3"
+      },
+      {
+       "t": "Lecture : lire une phrase courte et la relier à son image",
+       "id": "1AP-francais-q20"
+      },
+      {
+       "t": "Écriture : copier une phrase avec la majuscule et le point",
+       "id": "1AP-francais-q21"
+      }
+     ]
+    }
+   ]
+  },
+  "amazigh": {
+   "conf": "low",
+   "units": [
+    {
+     "u": "Semestre 1 – Unité 1 : Moi et les autres",
+     "l": [
+      {
+       "t": "ⴰⵣⵓⵍ (التحية والتعارف)",
+       "f": "Saluer et faire connaissance",
+       "id": "1AP-amazigh-q1"
+      },
+      {
+       "t": "ⵉⵙⵎ ⵉⵏⵓ (اسمي)",
+       "f": "Dire son nom",
+       "id": "1AP-amazigh-q2"
+      },
+      {
+       "t": "ⴰ ⵉ ⵓ (الحركات)",
+       "f": "Les voyelles a, i, u",
+       "id": "1AP-amazigh-q3"
+      },
+      {
+       "t": "ⵎ ⵏ (الحرفان م، ن)",
+       "f": "Les lettres m et n",
+       "id": "1AP-amazigh-q4"
+      }
+     ]
+    },
+    {
+     "u": "Semestre 1 – Unité 2 : Ma famille",
+     "l": [
+      {
+       "t": "ⵜⴰⵡⵊⴰ (الأسرة)",
+       "f": "La famille : père, mère, frère, sœur",
+       "id": "1AP-amazigh-q5"
+      },
+      {
+       "t": "ⴱ ⵍ (الحرفان ب، ل)",
+       "f": "Les lettres b et l",
+       "id": "1AP-amazigh-q6"
+      },
+      {
+       "t": "ⵜ ⴷ (الحرفان ت، د)",
+       "f": "Les lettres t et d",
+       "id": "1AP-amazigh-q7"
+      }
+     ]
+    },
+    {
+     "u": "Semestre 1 – Unité 3 : Mon école",
+     "l": [
+      {
+       "t": "ⵜⵉⵏⵎⵍ (المدرسة)",
+       "f": "L’école et les objets de la classe",
+       "id": "1AP-amazigh-q8"
+      },
+      {
+       "t": "ⵔ ⵙ (الحرفان ر، س)",
+       "f": "Les lettres r et s",
+       "id": "1AP-amazigh-q9"
+      },
+      {
+       "t": "ⵣ ⴼ (الحرفان ز، ف)",
+       "f": "Les lettres z et f",
+       "id": "1AP-amazigh-q10"
+      }
+     ]
+    },
+    {
+     "u": "Semestre 2 – Unité 4 : Mon corps et ma nourriture",
+     "l": [
+      {
+       "t": "ⵜⴰⴼⴽⴽⴰ (الجسم)",
+       "f": "Les parties du corps",
+       "id": "1AP-amazigh-q11"
+      },
+      {
+       "t": "ⵓⵜⵛⵉ (الأكل)",
+       "f": "La nourriture",
+       "id": "1AP-amazigh-q12"
+      },
+      {
+       "t": "ⴽ ⴳ ⵛ (الحروف ك، گ، ش)",
+       "f": "Les lettres k, g et ch",
+       "id": "1AP-amazigh-q13"
+      }
+     ]
+    },
+    {
+     "u": "Semestre 2 – Unité 5 : Les animaux",
+     "l": [
+      {
+       "t": "ⵉⵎⵓⴷⴰⵔ (الحيوانات)",
+       "f": "Les animaux familiers",
+       "id": "1AP-amazigh-q14"
+      },
+      {
+       "t": "ⵡ ⵢ (الحرفان و، ي)",
+       "f": "Les lettres w et y",
+       "id": "1AP-amazigh-q15"
+      },
+      {
+       "t": "ⵢⴰⵏ، ⵙⵉⵏ، ⴽⵕⴰⴹ (الأعداد من 1 إلى 5)",
+       "f": "Compter de 1 à 5",
+       "id": "1AP-amazigh-q16"
+      }
+     ]
+    },
+    {
+     "u": "Semestre 2 – Unité 6 : Je lis mes premiers mots",
+     "l": [
+      {
+       "t": "ⵜⴰⴳⵓⵔⵉ (قراءة كلمات بسيطة)",
+       "f": "Lire des mots simples",
+       "id": "1AP-amazigh-q17"
+      },
+      {
+       "t": "ⴰⵔⴰ (كتابة الحروف والكلمات)",
+       "f": "Écrire des lettres et des mots en tifinagh",
+       "id": "1AP-amazigh-q18"
+      }
+     ]
+    }
+   ]
+  },
+  "arts": {
+   "conf": "low",
+   "units": [
+    {
+     "u": "الفنون التشكيلية – Arts plastiques",
+     "l": [
+      {
+       "t": "الخطوط والأشكال البسيطة",
+       "f": "Les lignes et les formes simples",
+       "id": "1AP-arts-q1"
+      },
+      {
+       "t": "الألوان الأساسية",
+       "f": "Les couleurs primaires",
+       "id": "1AP-arts-q2"
+      }
+     ]
+    },
+    {
+     "u": "الموسيقى والإنشاد – Musique et chant",
+     "l": [
+      {
+       "t": "الأصوات من حولنا",
+       "f": "Les sons autour de nous",
+       "id": "1AP-arts-q3"
+      },
+      {
+       "t": "الإنشاد الجماعي والنبض بالتصفيق",
+       "f": "Chanter ensemble et frapper la pulsation",
+       "id": "1AP-arts-q4"
+      }
+     ]
+    }
+   ]
+  },
+  "eps": {
+   "conf": "low",
+   "units": [
+    {
+     "u": "الدورة الأولى – Semestre 1",
+     "l": [
+      {
+       "t": "المشي والجري بمختلف الاتجاهات",
+       "f": "Marcher et courir dans toutes les directions",
+       "id": "1AP-eps-q1"
+      },
+      {
+       "t": "القفز والوثب",
+       "f": "Sauter et bondir",
+       "id": "1AP-eps-q2"
+      }
+     ]
+    },
+    {
+     "u": "الدورة الثانية – Semestre 2",
+     "l": [
+      {
+       "t": "التوازن والتدحرج",
+       "f": "L’équilibre et les roulades",
+       "id": "1AP-eps-q3"
+      },
+      {
+       "t": "ألعاب الكرة: الرمي واللقف",
+       "f": "Jeux de balle : lancer et attraper",
+       "id": "1AP-eps-q4"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "2AP": {
+  "francais": {
+   "conf": "medium",
+   "units": [
+    {
+     "u": "Semestre 1 – Unité 1 : Ma vie scolaire",
+     "l": [
+      {
+       "t": "Oral : ma vie scolaire ; les nombres jusqu’à 30",
+       "id": "2AP-francais-o1"
+      },
+      {
+       "t": "Oral : se présenter et présenter un camarade",
+       "id": "2AP-francais-q1"
+      },
+      {
+       "t": "Lecture : les lettres et syllabes déjà vues (m, n, l, r, s, t, p, b, d)",
+       "id": "2AP-francais-q2"
+      },
+      {
+       "t": "Lecture : c [k] et k, q",
+       "id": "2AP-francais-q3"
+      },
+      {
+       "t": "Lecture : é",
+       "id": "2AP-francais-q4"
+      },
+      {
+       "t": "Langue : le nom et le déterminant",
+       "id": "2AP-francais-1"
+      },
+      {
+       "t": "Écriture : écrire les majuscules et copier une phrase",
+       "id": "2AP-francais-q5"
+      },
+      {
+       "t": "Projet : réaliser l’album de son école",
+       "id": "2AP-francais-o2"
+      }
+     ]
+    },
+    {
+     "u": "Semestre 1 – Unité 2 : Ma grande famille",
+     "l": [
+      {
+       "t": "Oral : ma grande famille ; les nombres jusqu’à 60",
+       "id": "2AP-francais-o3"
+      },
+      {
+       "t": "Oral : décrire une personne",
+       "id": "2AP-francais-q6"
+      },
+      {
+       "t": "Lecture : g et j",
+       "id": "2AP-francais-q7"
+      },
+      {
+       "t": "Lecture : les sons ou, on, an, in",
+       "id": "2AP-francais-4"
+      },
+      {
+       "t": "Langue : le masculin et le féminin",
+       "id": "2AP-francais-2"
+      },
+      {
+       "t": "Écriture : compléter une phrase sur sa famille",
+       "id": "2AP-francais-q8"
+      },
+      {
+       "t": "Projet : réaliser l’arbre généalogique de sa famille",
+       "id": "2AP-francais-o4"
+      }
+     ]
+    },
+    {
+     "u": "Semestre 1 – Unité 3 : Mon alimentation et ma santé",
+     "l": [
+      {
+       "t": "Oral : alimentation et santé ; les nombres jusqu’à 70",
+       "id": "2AP-francais-o5"
+      },
+      {
+       "t": "Oral : demander poliment, accepter, refuser",
+       "id": "2AP-francais-q9"
+      },
+      {
+       "t": "Oral : dire où l’on a mal",
+       "id": "2AP-francais-q10"
+      },
+      {
+       "t": "Lecture : ch",
+       "id": "2AP-francais-q11"
+      },
+      {
+       "t": "Lecture : è, ê, ai",
+       "id": "2AP-francais-q12"
+      },
+      {
+       "t": "Lecture : oi",
+       "id": "2AP-francais-q13"
+      },
+      {
+       "t": "Langue : le singulier et le pluriel",
+       "id": "2AP-francais-3"
+      },
+      {
+       "t": "Écriture : écrire une liste de courses",
+       "id": "2AP-francais-q14"
+      },
+      {
+       "t": "Projet : réaliser un dépliant sur la nourriture et la santé",
+       "id": "2AP-francais-o6"
+      }
+     ]
+    },
+    {
+     "u": "Semestre 2 – Unité 4 : Mon village / ma ville",
+     "l": [
+      {
+       "t": "Oral : mon village, ma ville ; les nombres jusqu’à 80",
+       "id": "2AP-francais-o7"
+      },
+      {
+       "t": "Oral : demander et indiquer un chemin",
+       "id": "2AP-francais-q15"
+      },
+      {
+       "t": "Lecture : o, au, eau",
+       "id": "2AP-francais-q16"
+      },
+      {
+       "t": "Lecture : h et z",
+       "id": "2AP-francais-q17"
+      },
+      {
+       "t": "Lecture : x, y et w",
+       "id": "2AP-francais-q18"
+      },
+      {
+       "t": "Langue : dire ce que l’on fait (je, tu, il, elle et le verbe)",
+       "id": "2AP-francais-q19"
+      },
+      {
+       "t": "Écriture : remettre les mots d’une phrase en ordre",
+       "id": "2AP-francais-q20"
+      },
+      {
+       "t": "Projet : réaliser un dossier sur son village ou sa ville",
+       "id": "2AP-francais-o8"
+      }
+     ]
+    },
+    {
+     "u": "Semestre 2 – Unité 5 : Mes amis les animaux",
+     "l": [
+      {
+       "t": "Oral : les animaux ; les nombres jusqu’à 90",
+       "id": "2AP-francais-o9"
+      },
+      {
+       "t": "Oral : décrire un animal",
+       "id": "2AP-francais-q21"
+      },
+      {
+       "t": "Lecture : eu, œu",
+       "id": "2AP-francais-q22"
+      },
+      {
+       "t": "Lecture : gn",
+       "id": "2AP-francais-q23"
+      },
+      {
+       "t": "Lecture : ph",
+       "id": "2AP-francais-q24"
+      },
+      {
+       "t": "Langue : être et avoir pour se présenter et décrire",
+       "id": "2AP-francais-q25"
+      },
+      {
+       "t": "Écriture : écrire une phrase pour décrire un animal",
+       "id": "2AP-francais-q26"
+      },
+      {
+       "t": "Projet : réaliser un documentaire sur les animaux",
+       "id": "2AP-francais-o10"
+      }
+     ]
+    },
+    {
+     "u": "Semestre 2 – Unité 6 : Mes fêtes",
+     "l": [
+      {
+       "t": "Oral : les fêtes ; les nombres jusqu’à 100",
+       "id": "2AP-francais-o11"
+      },
+      {
+       "t": "Oral : inviter, féliciter, remercier",
+       "id": "2AP-francais-q27"
+      },
+      {
+       "t": "Lecture : br, cr, dr, tr, bl, cl, fl, pl",
+       "id": "2AP-francais-q28"
+      },
+      {
+       "t": "Lecture : lire et comprendre une petite histoire",
+       "id": "2AP-francais-5"
+      },
+      {
+       "t": "Langue : poser une question et répondre oui ou non",
+       "id": "2AP-francais-q29"
+      },
+      {
+       "t": "Écriture : écrire une carte de vœux",
+       "id": "2AP-francais-q30"
+      },
+      {
+       "t": "Projet : réaliser un dossier sur les fêtes",
+       "id": "2AP-francais-o12"
+      }
+     ]
+    }
+   ]
+  },
+  "amazigh": {
+   "conf": "low",
+   "units": [
+    {
+     "u": "Semestre 1 – Unité 1 : À l’école",
+     "l": [
+      {
+       "t": "ⴰⵙⵍⵎⴰⴷ ⴷ ⵓⵏⵍⵎⴰⴷ (المعلم والتلميذ)",
+       "f": "Le maître et l’élève : se présenter en classe",
+       "id": "2AP-amazigh-q1"
+      },
+      {
+       "t": "ⵀ ⵃ ⵄ (الحروف هـ، ح، ع)",
+       "f": "Les lettres h, ḥ et ɛ",
+       "id": "2AP-amazigh-q2"
+      },
+      {
+       "t": "ⵅ ⵖ ⵇ (الحروف خ، غ، ق)",
+       "f": "Les lettres kh, gh et q",
+       "id": "2AP-amazigh-q3"
+      }
+     ]
+    },
+    {
+     "u": "Semestre 1 – Unité 2 : À la maison",
+     "l": [
+      {
+       "t": "ⵜⵉⴳⵎⵎⵉ (البيت)",
+       "f": "La maison et ses pièces",
+       "id": "2AP-amazigh-q4"
+      },
+      {
+       "t": "ⵊ ⴻ (الحرف ج والحركة المختلسة)",
+       "f": "La lettre j et la voyelle neutre e",
+       "id": "2AP-amazigh-q5"
+      },
+      {
+       "t": "ⴹ ⵟ (الحرفان ض، ط)",
+       "f": "Les lettres emphatiques ḍ et ṭ",
+       "id": "2AP-amazigh-q6"
+      }
+     ]
+    },
+    {
+     "u": "Semestre 1 – Unité 3 : Les vêtements et les couleurs",
+     "l": [
+      {
+       "t": "ⵉⵎⵍⵙⴰ (الملابس)",
+       "f": "Les vêtements",
+       "id": "2AP-amazigh-q7"
+      },
+      {
+       "t": "ⵉⴽⵯⵍⴰⵏ (الألوان)",
+       "f": "Les couleurs",
+       "id": "2AP-amazigh-q8"
+      },
+      {
+       "t": "ⵕ ⵚ ⵥ (الحروف المفخمة: ر، ص، ز)",
+       "f": "Les lettres emphatiques ṛ, ṣ et ẓ",
+       "id": "2AP-amazigh-q9"
+      }
+     ]
+    },
+    {
+     "u": "Semestre 2 – Unité 4 : Le village",
+     "l": [
+      {
+       "t": "ⵉⵖⵔⵎ (القرية)",
+       "f": "Le village",
+       "id": "2AP-amazigh-q10"
+      },
+      {
+       "t": "ⴳⵯ ⴽⵯ (الحرفان المشفهان)",
+       "f": "Les lettres labialisées gʷ et kʷ",
+       "id": "2AP-amazigh-q11"
+      },
+      {
+       "t": "ⴰⴳⵎⵎⴰⵢ ⵏ ⵜⵉⴼⵉⵏⴰⵖ (أبجدية تيفيناغ)",
+       "f": "L’alphabet tifinagh complet, 33 lettres",
+       "id": "2AP-amazigh-q12"
+      }
+     ]
+    },
+    {
+     "u": "Semestre 2 – Unité 5 : Les jeux et les fêtes",
+     "l": [
+      {
+       "t": "ⵓⵔⴰⵔⵏ (الألعاب)",
+       "f": "Les jeux",
+       "id": "2AP-amazigh-q13"
+      },
+      {
+       "t": "ⵉⴹ ⵏ ⵉⵏⵏⴰⵢⵔ (رأس السنة الأمازيغية)",
+       "f": "La fête de Yennayer",
+       "id": "2AP-amazigh-q14"
+      },
+      {
+       "t": "ⵉⵎⴹⴰⵏ (الأعداد من 1 إلى 10)",
+       "f": "Compter de 1 à 10",
+       "id": "2AP-amazigh-q15"
+      }
+     ]
+    },
+    {
+     "u": "Semestre 2 – Unité 6 : Mots et phrases",
+     "l": [
+      {
+       "t": "ⴰⵎⴰⵍⴰⵢ ⴷ ⵡⵓⵏⵜⵉ (المذكر والمؤنث)",
+       "f": "Découvrir le masculin et le féminin",
+       "id": "2AP-amazigh-q16"
+      },
+      {
+       "t": "ⵜⴰⵡⵉⵏⵙⵜ (قراءة وكتابة جملة بسيطة)",
+       "f": "Lire et écrire une phrase simple",
+       "id": "2AP-amazigh-q17"
+      }
+     ]
+    }
+   ]
+  },
+  "arts": {
+   "conf": "low",
+   "units": [
+    {
+     "u": "الفنون التشكيلية – Arts plastiques",
+     "l": [
+      {
+       "t": "مزج الألوان: الألوان الثانوية",
+       "f": "Mélanger les couleurs : les couleurs secondaires",
+       "id": "2AP-arts-q1"
+      },
+      {
+       "t": "التقطيع والإلصاق",
+       "f": "Le découpage et le collage",
+       "id": "2AP-arts-q2"
+      }
+     ]
+    },
+    {
+     "u": "الموسيقى والإنشاد – Musique et chant",
+     "l": [
+      {
+       "t": "الصوت القوي والصوت الضعيف",
+       "f": "Le son fort et le son doux",
+       "id": "2AP-arts-q3"
+      },
+      {
+       "t": "الصوت الطويل والصوت القصير",
+       "f": "Le son long et le son court",
+       "id": "2AP-arts-q4"
+      }
+     ]
+    }
+   ]
+  },
+  "eps": {
+   "conf": "low",
+   "units": [
+    {
+     "u": "الدورة الأولى – Semestre 1",
+     "l": [
+      {
+       "t": "الجري السريع في خط مستقيم",
+       "f": "Courir vite en ligne droite",
+       "id": "2AP-eps-q1"
+      },
+      {
+       "t": "ألعاب المطاردة واحترام القواعد",
+       "f": "Les jeux de poursuite et le respect des règles",
+       "id": "2AP-eps-q2"
+      }
+     ]
+    },
+    {
+     "u": "الدورة الثانية – Semestre 2",
+     "l": [
+      {
+       "t": "التعبير الجسدي بالإيقاع",
+       "f": "L’expression corporelle en rythme",
+       "id": "2AP-eps-q3"
+      },
+      {
+       "t": "التصويب نحو هدف",
+       "f": "Viser une cible",
+       "id": "2AP-eps-q4"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "3AP": {
+  "francais": {
+   "conf": "medium",
+   "units": [
+    {
+     "u": "Semestre 1 – Unité 1 : Métiers et professions",
+     "l": [
+      {
+       "t": "Oral : se présenter et présenter quelqu’un",
+       "id": "3AP-francais-q1"
+      },
+      {
+       "t": "Oral : décrire un métier",
+       "id": "3AP-francais-q2"
+      },
+      {
+       "t": "Lecture : m, a, i, b, l, o ; h, r, f, v, s",
+       "id": "3AP-francais-q3"
+      },
+      {
+       "t": "Lecture : comprendre un texte sur un métier (qui ? où ? quoi ?)",
+       "id": "3AP-francais-q4"
+      },
+      {
+       "t": "Lexique : les noms de métiers et leurs outils",
+       "id": "3AP-francais-q5"
+      },
+      {
+       "t": "Grammaire : la phrase, la majuscule et le point",
+       "id": "3AP-francais-q6"
+      },
+      {
+       "t": "Conjugaison : avoir et être au présent",
+       "id": "3AP-francais-q7"
+      },
+      {
+       "t": "Orthographe : les accents (é, è, ê)",
+       "id": "3AP-francais-q8"
+      },
+      {
+       "t": "Écriture : compléter et écrire des phrases sur un métier",
+       "id": "3AP-francais-q9"
+      },
+      {
+       "t": "Projet : dossier sur les métiers",
+       "id": "3AP-francais-o1"
+      }
+     ]
+    },
+    {
+     "u": "Semestre 1 – Unité 2 : Le monde des amis",
+     "l": [
+      {
+       "t": "Oral : présenter ses amis et informer sur l’amitié",
+       "id": "3AP-francais-q10"
+      },
+      {
+       "t": "Lecture : n, e, d, u, t, p",
+       "id": "3AP-francais-q11"
+      },
+      {
+       "t": "Lecture : c (ca, co, cu, ce, ci), k, z, g (ga, go, ge, gi), j, x",
+       "id": "3AP-francais-q12"
+      },
+      {
+       "t": "Lexique : les qualités et les sentiments",
+       "id": "3AP-francais-q13"
+      },
+      {
+       "t": "Grammaire : les articles définis et indéfinis",
+       "id": "3AP-francais-q14"
+      },
+      {
+       "t": "Grammaire : le sujet et le verbe",
+       "id": "3AP-francais-2"
+      },
+      {
+       "t": "Conjugaison : les pronoms personnels sujets",
+       "id": "3AP-francais-q15"
+      },
+      {
+       "t": "Orthographe : le féminin des noms (ajout du e)",
+       "id": "3AP-francais-q16"
+      },
+      {
+       "t": "Écriture : écrire une carte d’invitation",
+       "id": "3AP-francais-5"
+      },
+      {
+       "t": "Projet : dossier sur l’amitié",
+       "id": "3AP-francais-o2"
+      }
+     ]
+    },
+    {
+     "u": "Semestre 1 – Unité 3 : La vie associative",
+     "l": [
+      {
+       "t": "Oral : parler d’une association et proposer son aide",
+       "id": "3AP-francais-q17"
+      },
+      {
+       "t": "Lecture : y, é, er, ez, es",
+       "id": "3AP-francais-q18"
+      },
+      {
+       "t": "Lecture : ou, è, ê, ai",
+       "id": "3AP-francais-q19"
+      },
+      {
+       "t": "Lexique : les mots de l’école et de la coopérative",
+       "id": "3AP-francais-q20"
+      },
+      {
+       "t": "Grammaire : les adjectifs qualificatifs",
+       "id": "3AP-francais-3"
+      },
+      {
+       "t": "Conjugaison : le présent des verbes du 1er groupe",
+       "id": "3AP-francais-1"
+      },
+      {
+       "t": "Orthographe : le pluriel des noms (ajout du s)",
+       "id": "3AP-francais-q21"
+      },
+      {
+       "t": "Écriture : écrire une affiche pour annoncer une activité",
+       "id": "3AP-francais-q22"
+      },
+      {
+       "t": "Projet : journal sur la coopérative scolaire",
+       "id": "3AP-francais-o3"
+      }
+     ]
+    },
+    {
+     "u": "Semestre 2 – Unité 4 : L’eau et la vie",
+     "l": [
+      {
+       "t": "Oral : informer sur l’importance de l’eau et recommander",
+       "id": "3AP-francais-q23"
+      },
+      {
+       "t": "Lecture : o, au, eau",
+       "id": "3AP-francais-q24"
+      },
+      {
+       "t": "Lecture : oi, q, qu",
+       "id": "3AP-francais-q25"
+      },
+      {
+       "t": "Lecture : comprendre un texte documentaire sur l’eau",
+       "id": "3AP-francais-q26"
+      },
+      {
+       "t": "Lexique : les contraires",
+       "id": "3AP-francais-q27"
+      },
+      {
+       "t": "Grammaire : la ponctuation",
+       "id": "3AP-francais-4"
+      },
+      {
+       "t": "Grammaire : la phrase négative (ne… pas)",
+       "id": "3AP-francais-q28"
+      },
+      {
+       "t": "Conjugaison : donner un ordre ou un conseil (impératif des verbes en -er)",
+       "id": "3AP-francais-q29"
+      },
+      {
+       "t": "Écriture : écrire des consignes pour économiser l’eau",
+       "id": "3AP-francais-q30"
+      },
+      {
+       "t": "Projet : affiche sur l’importance de l’eau",
+       "id": "3AP-francais-o4"
+      }
+     ]
+    },
+    {
+     "u": "Semestre 2 – Unité 5 : Voyages et excursions",
+     "l": [
+      {
+       "t": "Oral : raconter un voyage et décrire une excursion",
+       "id": "3AP-francais-q31"
+      },
+      {
+       "t": "Lecture : an, am, en, em, on, om",
+       "id": "3AP-francais-q32"
+      },
+      {
+       "t": "Lecture : in, im, ain, ein, un, um",
+       "id": "3AP-francais-q33"
+      },
+      {
+       "t": "Lexique : les moyens de transport et les lieux",
+       "id": "3AP-francais-q34"
+      },
+      {
+       "t": "Grammaire : la phrase interrogative (est-ce que, où, quand, comment)",
+       "id": "3AP-francais-q35"
+      },
+      {
+       "t": "Conjugaison : hier, aujourd’hui, demain (passé, présent, futur)",
+       "id": "3AP-francais-q36"
+      },
+      {
+       "t": "Conjugaison : aller, faire et venir au présent",
+       "id": "3AP-francais-q37"
+      },
+      {
+       "t": "Orthographe : m devant m, b, p",
+       "id": "3AP-francais-q38"
+      },
+      {
+       "t": "Écriture : écrire une carte postale",
+       "id": "3AP-francais-q39"
+      },
+      {
+       "t": "Projet : dossier sur les voyages et excursions",
+       "id": "3AP-francais-o5"
+      }
+     ]
+    },
+    {
+     "u": "Semestre 2 – Unité 6 : Se protéger des dangers",
+     "l": [
+      {
+       "t": "Oral : conseiller et interdire pour éviter un danger",
+       "id": "3AP-francais-q40"
+      },
+      {
+       "t": "Lecture : ette, elle, esse ; gn",
+       "id": "3AP-francais-q41"
+      },
+      {
+       "t": "Lecture : ail, aille, euil, euille, ill, ille, ier, ieu, ien",
+       "id": "3AP-francais-q42"
+      },
+      {
+       "t": "Lecture : br, cr, dr, tr, bl, cl, fl, pl",
+       "id": "3AP-francais-q43"
+      },
+      {
+       "t": "Lecture : comprendre un récit (personnages, lieu, événements)",
+       "id": "3AP-francais-q44"
+      },
+      {
+       "t": "Lexique : les dangers de la maison et de la rue",
+       "id": "3AP-francais-q45"
+      },
+      {
+       "t": "Grammaire : il faut / il ne faut pas + infinitif",
+       "id": "3AP-francais-q46"
+      },
+      {
+       "t": "Orthographe : a / à, et / est",
+       "id": "3AP-francais-q47"
+      },
+      {
+       "t": "Écriture : écrire les règles de sécurité",
+       "id": "3AP-francais-q48"
+      },
+      {
+       "t": "Projet : dépliant sur la protection contre les dangers",
+       "id": "3AP-francais-o6"
+      }
+     ]
+    }
+   ]
+  },
+  "amazigh": {
+   "conf": "low",
+   "units": [
+    {
+     "u": "Semestre 1 – Unité 1 : Moi et mes amis",
+     "l": [
+      {
+       "t": "ⵉⵎⴷⴷⵓⴽⴰⵍ (الأصدقاء)",
+       "f": "Parler de ses amis",
+       "id": "3AP-amazigh-q1"
+      },
+      {
+       "t": "ⵏⴽⴽ، ⴽⵢⵢ، ⴽⵎⵎ (الضمائر المنفصلة)",
+       "f": "Les pronoms personnels indépendants",
+       "id": "3AP-amazigh-q2"
+      },
+      {
+       "t": "ⴰⵎⴰⵍⴰⵢ ⴷ ⵡⵓⵏⵜⵉ (تحويل الاسم من المذكر إلى المؤنث)",
+       "f": "Former le féminin du nom : t…t",
+       "id": "3AP-amazigh-q3"
+      }
+     ]
+    },
+    {
+     "u": "Semestre 1 – Unité 2 : La famille et la maison",
+     "l": [
+      {
+       "t": "ⵜⴰⵡⵊⴰ ⵉⵏⵓ (أسرتي: الأقارب)",
+       "f": "Présenter sa grande famille",
+       "id": "3AP-amazigh-q4"
+      },
+      {
+       "t": "ⵉⵏⵓ، ⵏⵏⴽ، ⵏⵏⵙ (ضمائر الملكية)",
+       "f": "Dire la possession : mon, ton, son",
+       "id": "3AP-amazigh-q5"
+      },
+      {
+       "t": "ⴰⵙⵓⴼ ⴷ ⵓⵙⴳⵓⵜ (المفرد والجمع)",
+       "f": "Le singulier et le pluriel du nom",
+       "id": "3AP-amazigh-q6"
+      }
+     ]
+    },
+    {
+     "u": "Semestre 1 – Unité 3 : Le corps et la santé",
+     "l": [
+      {
+       "t": "ⵜⴰⴷⵓⵙⵉ (الصحة والنظافة)",
+       "f": "La santé et l’hygiène",
+       "id": "3AP-amazigh-q7"
+      },
+      {
+       "t": "ⴰⵏⴰⴹ (صيغة الأمر)",
+       "f": "L’impératif : donner une consigne",
+       "id": "3AP-amazigh-q8"
+      }
+     ]
+    },
+    {
+     "u": "Semestre 2 – Unité 4 : La nourriture et le marché",
+     "l": [
+      {
+       "t": "ⵙⵙⵓⵇ (السوق)",
+       "f": "Au marché : demander et acheter",
+       "id": "3AP-amazigh-q9"
+      },
+      {
+       "t": "ⴰⴷ، ⴰⵏⵏ (أسماء الإشارة)",
+       "f": "Montrer : ce…-ci, ce…-là",
+       "id": "3AP-amazigh-q10"
+      }
+     ]
+    },
+    {
+     "u": "Semestre 2 – Unité 5 : La nature et les animaux",
+     "l": [
+      {
+       "t": "ⵜⴰⴼⵙⵓⵜ، ⴰⵏⴱⴷⵓ، ⴰⵎⵡⴰⵏ، ⵜⴰⴳⵔⵙⵜ (فصول السنة)",
+       "f": "Les quatre saisons",
+       "id": "3AP-amazigh-q11"
+      },
+      {
+       "t": "ⵓⵙⵙⴰⵏ ⵏ ⵉⵎⴰⵍⴰⵙⵙ (أيام الأسبوع)",
+       "f": "Les jours de la semaine",
+       "id": "3AP-amazigh-q12"
+      },
+      {
+       "t": "ⵉⵙ … ؟ (السؤال بنعم أو لا)",
+       "f": "Poser une question avec is",
+       "id": "3AP-amazigh-q13"
+      }
+     ]
+    },
+    {
+     "u": "Semestre 2 – Unité 6 : Les fêtes et les histoires",
+     "l": [
+      {
+       "t": "ⵜⴰⵎⵖⵔⴰ (العرس)",
+       "f": "Le mariage et les fêtes de famille",
+       "id": "3AP-amazigh-q14"
+      },
+      {
+       "t": "ⵜⴰⵏⵇⵇⵉⵙⵜ (قراءة حكاية قصيرة)",
+       "f": "Lire et comprendre un petit conte",
+       "id": "3AP-amazigh-q15"
+      },
+      {
+       "t": "ⴰⵔⴰ ⵜⴰⵡⵉⵏⵙⵜ (كتابة جمل لوصف صورة)",
+       "f": "Écrire des phrases pour décrire une image",
+       "id": "3AP-amazigh-q16"
+      }
+     ]
+    }
+   ]
+  },
+  "arts": {
+   "conf": "low",
+   "units": [
+    {
+     "u": "الفنون التشكيلية – Arts plastiques",
+     "l": [
+      {
+       "t": "الألوان الحارة والألوان الباردة",
+       "f": "Les couleurs chaudes et les couleurs froides",
+       "id": "3AP-arts-q1"
+      },
+      {
+       "t": "التشكيل بالعجين والطين",
+       "f": "Le modelage avec la pâte et l’argile",
+       "id": "3AP-arts-q2"
+      }
+     ]
+    },
+    {
+     "u": "الموسيقى والإنشاد – Musique et chant",
+     "l": [
+      {
+       "t": "الصوت الحاد والصوت الغليظ",
+       "f": "Le son aigu et le son grave",
+       "id": "3AP-arts-q3"
+      },
+      {
+       "t": "المدرج الموسيقي ومفتاح صول",
+       "f": "La portée et la clé de sol",
+       "id": "3AP-arts-q4"
+      }
+     ]
+    }
+   ]
+  },
+  "eps": {
+   "conf": "low",
+   "units": [
+    {
+     "u": "الدورة الأولى – Semestre 1",
+     "l": [
+      {
+       "t": "ألعاب التتابع",
+       "f": "Les jeux de relais",
+       "id": "3AP-eps-q1"
+      },
+      {
+       "t": "القفز الطويل: الاقتراب والارتقاء",
+       "f": "Le saut en longueur : élan et appel",
+       "id": "3AP-eps-q2"
+      }
+     ]
+    },
+    {
+     "u": "الدورة الثانية – Semestre 2",
+     "l": [
+      {
+       "t": "الدحرجة الأمامية",
+       "f": "La roulade avant",
+       "id": "3AP-eps-q3"
+      },
+      {
+       "t": "التمرير والاستقبال في ألعاب جماعية",
+       "f": "La passe et la réception en jeu collectif",
+       "id": "3AP-eps-q4"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "4AP": {
+  "amazigh": {
+   "conf": "low",
+   "units": [
+    {
+     "u": "Semestre 1 – Unité 1 : L’école et les amis",
+     "l": [
+      {
+       "t": "ⵜⵓⴷⵔⵜ ⴳ ⵜⵉⵏⵎⵍ (الحياة المدرسية)",
+       "f": "La vie à l’école",
+       "id": "4AP-amazigh-q1"
+      },
+      {
+       "t": "ⴰⵎⵢⴰⴳ (الفعل وعلامات الضمائر)",
+       "f": "Le verbe et les marques de personne",
+       "id": "4AP-amazigh-q2"
+      }
+     ]
+    },
+    {
+     "u": "Semestre 1 – Unité 2 : Les métiers",
+     "l": [
+      {
+       "t": "ⵜⵉⵡⵓⵔⵉⵡⵉⵏ (المهن)",
+       "f": "Les métiers",
+       "id": "4AP-amazigh-q3"
+      },
+      {
+       "t": "ⵉⵣⵔⵉ (الفعل الماضي التام)",
+       "f": "L’accompli : raconter ce qui s’est passé",
+       "id": "4AP-amazigh-q4"
+      },
+      {
+       "t": "ⵜⴰⵡⵉⵏⵙⵜ ⵏ ⵓⵎⵢⴰⴳ (الجملة الفعلية)",
+       "f": "La phrase verbale",
+       "id": "4AP-amazigh-q5"
+      }
+     ]
+    },
+    {
+     "u": "Semestre 1 – Unité 3 : Le village et la ville",
+     "l": [
+      {
+       "t": "ⵉⵖⵔⵎ ⴷ ⵜⵎⴷⵉⵏⵜ (القرية والمدينة)",
+       "f": "Comparer le village et la ville",
+       "id": "4AP-amazigh-q6"
+      },
+      {
+       "t": "ⴳ، ⵙ، ⵙⴳ، ⵅⴼ (حروف الجر)",
+       "f": "Les prépositions",
+       "id": "4AP-amazigh-q7"
+      },
+      {
+       "t": "ⵎⴰⵏⵉ، ⵎⴰⵅ (أدوات الاستفهام)",
+       "f": "Les mots interrogatifs",
+       "id": "4AP-amazigh-q8"
+      }
+     ]
+    },
+    {
+     "u": "Semestre 2 – Unité 4 : La nature",
+     "l": [
+      {
+       "t": "ⵜⴰⴳⴰⵏⵜ (الغابة)",
+       "f": "La forêt et les arbres",
+       "id": "4AP-amazigh-q9"
+      },
+      {
+       "t": "ⵓⵔ (نفي الفعل)",
+       "f": "La négation avec ur",
+       "id": "4AP-amazigh-q10"
+      }
+     ]
+    },
+    {
+     "u": "Semestre 2 – Unité 5 : Les fêtes et les traditions",
+     "l": [
+      {
+       "t": "ⵜⴰⴼⴰⵙⴽⴰ (عيد الأضحى)",
+       "f": "La fête du sacrifice",
+       "id": "4AP-amazigh-q11"
+      },
+      {
+       "t": "ⵔⴰⴷ (التعبير عن المستقبل)",
+       "f": "Exprimer le futur",
+       "id": "4AP-amazigh-q12"
+      },
+      {
+       "t": "ⴰⴷⴷⴰⴷ ⵉⵍⵍⵍⵉ ⴷ ⵡⴰⴷⴷⴰⴷ ⴰⵎⴰⵔⵓⵣ (حالة الإرسال وحالة الإلحاق)",
+       "f": "L’état libre et l’état d’annexion du nom",
+       "id": "4AP-amazigh-q13"
+      }
+     ]
+    },
+    {
+     "u": "Semestre 2 – Unité 6 : Les voyages",
+     "l": [
+      {
+       "t": "ⴰⵎⵎⵓⴷⴷⵓ (السفر)",
+       "f": "Le voyage",
+       "id": "4AP-amazigh-q14"
+      },
+      {
+       "t": "ⵜⴰⴱⵔⴰⵜ (كتابة رسالة قصيرة)",
+       "f": "Écrire une courte lettre",
+       "id": "4AP-amazigh-q15"
+      }
+     ]
+    }
+   ]
+  },
+  "arts": {
+   "conf": "medium",
+   "units": [
+    {
+     "u": "الفنون التشكيلية – Arts plastiques",
+     "l": [
+      {
+       "t": "الزخرفة: الزربية والزليج",
+       "f": "La décoration : le tapis et le zellige",
+       "id": "4AP-arts-q1"
+      },
+      {
+       "t": "الضوء والظل",
+       "f": "L’ombre et la lumière",
+       "id": "4AP-arts-q2"
+      }
+     ]
+    },
+    {
+     "u": "الموسيقى والإنشاد – Musique et chant",
+     "l": [
+      {
+       "t": "علامات فا وصول ولا",
+       "f": "Les notes fa, sol et la",
+       "id": "4AP-arts-q3"
+      },
+      {
+       "t": "الآلات الوترية",
+       "f": "Les instruments à cordes",
+       "id": "4AP-arts-q4"
+      }
+     ]
+    }
+   ]
+  },
+  "eps": {
+   "conf": "low",
+   "units": [
+    {
+     "u": "الدورة الأولى – Semestre 1",
+     "l": [
+      {
+       "t": "الجري السريع: الانطلاق والوصول",
+       "f": "La course de vitesse : départ et arrivée",
+       "id": "4AP-eps-q1"
+      },
+      {
+       "t": "رمي الكرة الصغيرة",
+       "f": "Le lancer de balle",
+       "id": "4AP-eps-q2"
+      }
+     ]
+    },
+    {
+     "u": "الدورة الثانية – Semestre 2",
+     "l": [
+      {
+       "t": "الجمباز: الدحرجة الأمامية والخلفية",
+       "f": "La gymnastique : roulades avant et arrière",
+       "id": "4AP-eps-q3"
+      },
+      {
+       "t": "كرة اليد المصغرة: التمرير والتنطيط",
+       "f": "Le mini-handball : passe et dribble",
+       "id": "4AP-eps-q4"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "5AP": {
+  "amazigh": {
+   "conf": "low",
+   "units": [
+    {
+     "u": "Semestre 1 – Unité 1 : Mon pays",
+     "l": [
+      {
+       "t": "ⵜⴰⵎⵓⵔⵜ ⵏⵏⵖ (بلادنا)",
+       "f": "Notre pays, ses régions et ses langues",
+       "id": "5AP-amazigh-q1"
+      },
+      {
+       "t": "ⵉⵣⵔⵉ ⴷ ⵓⵔⵎⵉⵔ ⵓⵙⵙⵉⴷ (الماضي والمضارع المستمر)",
+       "f": "L’accompli et l’inaccompli",
+       "id": "5AP-amazigh-q2"
+      }
+     ]
+    },
+    {
+     "u": "Semestre 1 – Unité 2 : L’eau et l’environnement",
+     "l": [
+      {
+       "t": "ⴰⵎⴰⵏ (الماء)",
+       "f": "L’eau, source de vie",
+       "id": "5AP-amazigh-q3"
+      },
+      {
+       "t": "ⵜⴰⵡⵏⵏⴰⴹⵜ (البيئة)",
+       "f": "Protéger l’environnement",
+       "id": "5AP-amazigh-q4"
+      },
+      {
+       "t": "ⵉⵙⵎ ⵏ ⵜⵖⴰⵔⴰ (الصفة)",
+       "f": "L’adjectif : genre et nombre",
+       "id": "5AP-amazigh-q5"
+      }
+     ]
+    },
+    {
+     "u": "Semestre 1 – Unité 3 : Les métiers et l’artisanat",
+     "l": [
+      {
+       "t": "ⴰⵥⵟⵟⴰ (النسيج والصناعة التقليدية)",
+       "f": "Le tissage et l’artisanat",
+       "id": "5AP-amazigh-q6"
+      },
+      {
+       "t": "ⵜⴰⵡⵉⵏⵙⵜ ⵜⴰⵔⴰⵎⵢⴰⴳⵜ (الجملة غير الفعلية)",
+       "f": "La phrase non verbale",
+       "id": "5AP-amazigh-q7"
+      },
+      {
+       "t": "ⵉⵣⵔⵉ ⵉⴱⴰⵡ (الماضي المنفي)",
+       "f": "L’accompli négatif",
+       "id": "5AP-amazigh-q8"
+      }
+     ]
+    },
+    {
+     "u": "Semestre 2 – Unité 4 : La santé et le sport",
+     "l": [
+      {
+       "t": "ⵜⴰⴷⵓⵙⵉ ⴷ ⵡⵓⵔⴰⵔ (الصحة والرياضة)",
+       "f": "La santé et le sport",
+       "id": "5AP-amazigh-q9"
+      },
+      {
+       "t": "ⵜ، ⵜⵜ، ⴰⵙ (الضمائر المتصلة بالفعل)",
+       "f": "Les pronoms compléments du verbe",
+       "id": "5AP-amazigh-q10"
+      }
+     ]
+    },
+    {
+     "u": "Semestre 2 – Unité 5 : Les fêtes et les arts",
+     "l": [
+      {
+       "t": "ⴰⵃⵡⴰⵛ ⴷ ⵓⵃⵉⴷⵓⵙ (أحواش وأحيدوس)",
+       "f": "Ahwach et ahidous",
+       "id": "5AP-amazigh-q11"
+      },
+      {
+       "t": "ⵜⴰⵎⴷⵢⴰⵣⵜ (القصيدة)",
+       "f": "Lire et réciter un poème",
+       "id": "5AP-amazigh-q12"
+      },
+      {
+       "t": "ⴷ، ⵎⴰⵛⴰ، ⴰⵛⴽⵓ (أدوات الربط)",
+       "f": "Relier les idées : et, mais, parce que",
+       "id": "5AP-amazigh-q13"
+      }
+     ]
+    },
+    {
+     "u": "Semestre 2 – Unité 6 : Raconter et écrire",
+     "l": [
+      {
+       "t": "ⴰⵙⵙⴰ، ⵉⴹⴳⴰⵎ، ⴰⵙⴽⴽⴰ (ظروف الزمان)",
+       "f": "Les adverbes de temps",
+       "id": "5AP-amazigh-q14"
+      },
+      {
+       "t": "ⴰⵔⴰ ⵜⴰⵏⵇⵇⵉⵙⵜ (كتابة حكاية)",
+       "f": "Écrire un petit récit",
+       "id": "5AP-amazigh-q15"
+      }
+     ]
+    }
+   ]
+  },
+  "arts": {
+   "conf": "medium",
+   "units": [
+    {
+     "u": "الفنون التشكيلية – Arts plastiques",
+     "l": [
+      {
+       "t": "الكتابة الفنية: الخط المغربي وتيفيناغ",
+       "f": "L’écriture artistique : calligraphie marocaine et tifinagh",
+       "id": "5AP-arts-q1"
+      },
+      {
+       "t": "خط الأفق والمستويات في الفضاء",
+       "f": "La ligne d’horizon et les plans dans l’espace",
+       "id": "5AP-arts-q2"
+      }
+     ]
+    },
+    {
+     "u": "الموسيقى والإنشاد – Musique et chant",
+     "l": [
+      {
+       "t": "سلم دو الكبير",
+       "f": "La gamme de do majeur",
+       "id": "5AP-arts-q3"
+      },
+      {
+       "t": "البيضاء والسوداء وذات السن",
+       "f": "La blanche, la noire et la croche",
+       "id": "5AP-arts-q4"
+      }
+     ]
+    }
+   ]
+  },
+  "eps": {
+   "conf": "low",
+   "units": [
+    {
+     "u": "الدورة الأولى – Semestre 1",
+     "l": [
+      {
+       "t": "جري التحمل",
+       "f": "La course d’endurance",
+       "id": "5AP-eps-q1"
+      },
+      {
+       "t": "القفز العلوي",
+       "f": "Le saut en hauteur",
+       "id": "5AP-eps-q2"
+      }
+     ]
+    },
+    {
+     "u": "الدورة الثانية – Semestre 2",
+     "l": [
+      {
+       "t": "كرة السلة المصغرة: التنطيط والتسديد",
+       "f": "Le mini-basket : dribble et tir",
+       "id": "5AP-eps-q3"
+      },
+      {
+       "t": "الجمباز: الوقوف على اليدين وربط الحركات",
+       "f": "La gymnastique : appui tendu renversé et enchaînement",
+       "id": "5AP-eps-q4"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "6AP": {
+  "amazigh": {
+   "conf": "low",
+   "units": [
+    {
+     "u": "Semestre 1 – Unité 1 : Histoire et patrimoine",
+     "l": [
+      {
+       "t": "ⵎⴰⵙⵉⵏⵉⵙⴰ ⴷ ⵢⵓⴱⴰ ⵡⵉⵙ ⵙⵉⵏ (ماسينيسا ويوبا الثاني)",
+       "f": "Massinissa et Juba II",
+       "id": "6AP-amazigh-q1"
+      },
+      {
+       "t": "ⴰⵙⵖⵜⵉ ⵏ ⵓⵎⵢⴰⴳ (تصريف الفعل: مراجعة الصيغ وتثبيتها)",
+       "f": "Conjuguer le verbe aux différents aspects",
+       "id": "6AP-amazigh-q2"
+      }
+     ]
+    },
+    {
+     "u": "Semestre 1 – Unité 2 : Les métiers d’hier et d’aujourd’hui",
+     "l": [
+      {
+       "t": "ⵜⵉⵡⵓⵔⵉⵡⵉⵏ ⵏ ⴰⵙⵙⴰ (مهن اليوم)",
+       "f": "Les métiers d’aujourd’hui",
+       "id": "6AP-amazigh-q3"
+      },
+      {
+       "t": "ⴰⵎ- / ⴰⵏ- (اشتقاق اسم الفاعل)",
+       "f": "Former le nom d’agent",
+       "id": "6AP-amazigh-q4"
+      },
+      {
+       "t": "ⵙⵙ- (صيغة التعدية)",
+       "f": "Le verbe dérivé en ss- : faire faire",
+       "id": "6AP-amazigh-q5"
+      }
+     ]
+    },
+    {
+     "u": "Semestre 1 – Unité 3 : Les arts de mon pays",
+     "l": [
+      {
+       "t": "ⵜⴰⵥⵓⵕⵉ (الفن: الموسيقى والرقص والزربية)",
+       "f": "Les arts : musique, danse, tapis",
+       "id": "6AP-amazigh-q6"
+      },
+      {
+       "t": "ⵜⵜⵓ- (صيغة المبني للمجهول)",
+       "f": "La forme passive en ttu-",
+       "id": "6AP-amazigh-q7"
+      },
+      {
+       "t": "ⵏⵏⴰ (الجملة الموصولة)",
+       "f": "La proposition relative et le participe",
+       "id": "6AP-amazigh-q8"
+      }
+     ]
+    },
+    {
+     "u": "Semestre 2 – Unité 4 : L’humour et la sagesse",
+     "l": [
+      {
+       "t": "ⵉⵏⵣⴰⵏ (الأمثال)",
+       "f": "Les proverbes",
+       "id": "6AP-amazigh-q9"
+      },
+      {
+       "t": "ⵜⴰⴹⵚⴰ (نصوص فكاهية)",
+       "f": "Lire des textes drôles",
+       "id": "6AP-amazigh-q10"
+      },
+      {
+       "t": "ⵎⴽ (الجملة الشرطية)",
+       "f": "Exprimer la condition",
+       "id": "6AP-amazigh-q11"
+      }
+     ]
+    },
+    {
+     "u": "Semestre 2 – Unité 5 : La nature et le monde d’aujourd’hui",
+     "l": [
+      {
+       "t": "ⵜⴰⴳⴰⵎⴰ (الطبيعة)",
+       "f": "La nature et sa protection",
+       "id": "6AP-amazigh-q12"
+      },
+      {
+       "t": "ⴷ / ⵏⵏ (أداتا الاتجاه)",
+       "f": "Les particules de direction d et nn",
+       "id": "6AP-amazigh-q13"
+      }
+     ]
+    },
+    {
+     "u": "Semestre 2 – Unité 6 : Lire et produire des textes",
+     "l": [
+      {
+       "t": "ⴰⴹⵕⵉⵚ (بنية النص السردي والوصفي)",
+       "f": "Les parties d’un texte narratif ou descriptif",
+       "id": "6AP-amazigh-q14"
+      },
+      {
+       "t": "ⴰⵔⴰ ⴰⴹⵕⵉⵚ (كتابة نص شخصي)",
+       "f": "Écrire un texte personnel",
+       "id": "6AP-amazigh-q15"
+      }
+     ]
+    }
+   ]
+  },
+  "arts": {
+   "conf": "low",
+   "units": [
+    {
+     "u": "الفنون التشكيلية – Arts plastiques",
+     "l": [
+      {
+       "t": "المنظور والعمق",
+       "f": "La perspective et la profondeur",
+       "id": "6AP-arts-q1"
+      },
+      {
+       "t": "الملصق: الصورة والكتابة",
+       "f": "L’affiche : image et texte",
+       "id": "6AP-arts-q2"
+      }
+     ]
+    },
+    {
+     "u": "الموسيقى والإنشاد – Musique et chant",
+     "l": [
+      {
+       "t": "الموسيقى المغربية: الأندلسية وأحواش وكناوة والملحون",
+       "f": "Les musiques marocaines : andalouse, ahwach, gnaoua, melhoun",
+       "id": "6AP-arts-q3"
+      },
+      {
+       "t": "الأوزان الموسيقية: الثنائي والثلاثي والرباعي",
+       "f": "Les mesures à deux, trois et quatre temps",
+       "id": "6AP-arts-q4"
+      }
+     ]
+    }
+   ]
+  },
+  "eps": {
+   "conf": "low",
+   "units": [
+    {
+     "u": "الدورة الأولى – Semestre 1",
+     "l": [
+      {
+       "t": "جري التتابع: تسليم الشاهد",
+       "f": "La course de relais : passer le témoin",
+       "id": "6AP-eps-q1"
+      },
+      {
+       "t": "القفز الطويل: مراحل القفزة",
+       "f": "Le saut en longueur : les phases du saut",
+       "id": "6AP-eps-q2"
+      }
+     ]
+    },
+    {
+     "u": "الدورة الثانية – Semestre 2",
+     "l": [
+      {
+       "t": "كرة اليد: الهجوم والدفاع",
+       "f": "Le handball : attaque et défense",
+       "id": "6AP-eps-q3"
+      },
+      {
+       "t": "كرة الطائرة المصغرة: التمرير والإرسال",
+       "f": "Le mini-volley : passe et service",
+       "id": "6AP-eps-q4"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

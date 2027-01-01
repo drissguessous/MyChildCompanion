@@ -37,7 +37,8 @@ import type { Exam } from './types';
 export const GENERATED_EXAMS: Exam[] = [${exams.map(([, e]) => `...${e}`).join(', ')}];
 `);
 const pdir = join(root, 'src/data/programme');
-const progs = readdirSync(pdir).filter((f) => f.endsWith('.json') && f !== 'ready.json').sort();
+const progs = readdirSync(pdir).filter((f) => f.endsWith('.json') && f !== 'ready.json')
+  .filter((f) => { try { JSON.parse(readFileSync(join(pdir, f), 'utf8')); return true; } catch { console.warn(`programme illisible ignoré : ${f}`); return false; } }).sort();
 writeFileSync(join(pdir, 'index.ts'), `/** Programmes ajoutés ou révisés (généré par scripts/wire-generated.mjs). Ils remplacent ceux d'official.json. */
 ${progs.map((f, i) => `import P${i} from './${f}';`).join('\n')}
 

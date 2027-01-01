@@ -63,7 +63,8 @@ function full(levelId: string, sub: SubjectId, pioneer?: boolean): FullTopic[] {
 }
 
 export function topicsFor(levelId: string, sub: SubjectId, opts: ProgrammeOptions = {}): Topic[] {
-  return full(levelId, sub, opts.pioneer).map((t) => {
+  // Une leçon n'apparaît qu'une fois son cours prêt
+  return full(levelId, sub, opts.pioneer).filter((t) => t.id).map((t) => {
     const chapterId = opts.lang === 'ar' && t.idAr ? t.idAr : t.id;
     const ch = chapterId ? getChapter(chapterId) : undefined;
     const arabic = ch ? ch.lang === 'ar' : !FR_SUBJECTS.has(sub);

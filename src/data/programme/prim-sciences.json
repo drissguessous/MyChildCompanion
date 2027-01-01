@@ -1,0 +1,2781 @@
+{
+ "1AP@P": {
+  "math": {
+   "conf": "low",
+   "units": [
+    {
+     "u": "المرحلة 1 (الأسدوس الأول)",
+     "l": [
+      {
+       "t": "تصنيف الأشياء",
+       "f": "Classer des objets",
+       "id": "1AP-math-o1"
+      },
+      {
+       "t": "التواصل حدا بحد",
+       "f": "Correspondance terme à terme",
+       "id": "1AP-math-o2"
+      },
+      {
+       "t": "الأعداد من 1 إلى 5",
+       "f": "Les nombres de 1 à 5",
+       "id": "1AP-math-o3"
+      },
+      {
+       "t": "مقارنة وترتيب الأعداد من 1 إلى 5",
+       "f": "Comparer et ranger les nombres de 1 à 5",
+       "id": "1AP-math-o4"
+      },
+      {
+       "t": "التموضع في المكان",
+       "f": "Se repérer dans l’espace",
+       "id": "1AP-math-6"
+      },
+      {
+       "t": "الأعداد من 6 إلى 10",
+       "f": "Les nombres de 6 à 10",
+       "id": "1AP-math-o6"
+      },
+      {
+       "t": "مقارنة وترتيب الأعداد من 1 إلى 10",
+       "f": "Comparer et ranger les nombres de 1 à 10",
+       "id": "1AP-math-o7"
+      }
+     ]
+    },
+    {
+     "u": "المرحلة 2 (الأسدوس الأول)",
+     "l": [
+      {
+       "t": "تفكيك وتركيب الأعداد إلى 10 (الجزء والكل)",
+       "f": "Décomposer et composer les nombres jusqu’à 10 (partie et tout)",
+       "id": "1AP-math-p1"
+      },
+      {
+       "t": "حساب مجموع عددين",
+       "f": "Calculer la somme de deux nombres",
+       "id": "1AP-math-o8"
+      },
+      {
+       "t": "مسائل الجمع: البحث عن الكل",
+       "f": "Problèmes d’addition : chercher le tout",
+       "id": "1AP-math-p2"
+      },
+      {
+       "t": "العددان 0 و11",
+       "f": "Les nombres 0 et 11",
+       "id": "1AP-math-o11"
+      },
+      {
+       "t": "الأعداد من 11 إلى 21",
+       "f": "Les nombres de 11 à 21",
+       "id": "1AP-math-1"
+      },
+      {
+       "t": "مقارنة وترتيب الأعداد من 0 إلى 21",
+       "f": "Comparer et ranger les nombres de 0 à 21",
+       "id": "1AP-math-o13"
+      },
+      {
+       "t": "المجسمات والأشكال الهندسية",
+       "f": "Solides et figures géométriques",
+       "id": "1AP-math-5"
+      }
+     ]
+    },
+    {
+     "u": "المرحلة 3 (الأسدوس الثاني)",
+     "l": [
+      {
+       "t": "العشرات والوحدات",
+       "f": "Les dizaines et les unités",
+       "id": "1AP-math-p3"
+      },
+      {
+       "t": "الجمع في نطاق الأعداد من 0 إلى 21",
+       "f": "Addition de 0 à 21",
+       "id": "1AP-math-o14"
+      },
+      {
+       "t": "تقريب مفهوم الطرح",
+       "f": "Approche de la soustraction",
+       "id": "1AP-math-o22"
+      },
+      {
+       "t": "مسائل الطرح: البحث عن الجزء",
+       "f": "Problèmes de soustraction : chercher la partie",
+       "id": "1AP-math-p4"
+      },
+      {
+       "t": "الأعداد من 21 إلى 51",
+       "f": "Les nombres de 21 à 51",
+       "id": "1AP-math-o15"
+      },
+      {
+       "t": "رسم الأشكال الهندسية باعتماد التربيعات",
+       "f": "Tracer des figures sur quadrillage",
+       "id": "1AP-math-o9"
+      },
+      {
+       "t": "تقدير ومقارنة الأطوال",
+       "f": "Estimer et comparer des longueurs",
+       "id": "1AP-math-o10"
+      }
+     ]
+    },
+    {
+     "u": "المرحلة 4 (الأسدوس الثاني)",
+     "l": [
+      {
+       "t": "تعرف الأعداد من 51 إلى 100",
+       "f": "Les nombres de 51 à 100",
+       "id": "1AP-math-2"
+      },
+      {
+       "t": "مقارنة الأعداد من 0 إلى 100",
+       "f": "Comparer les nombres de 0 à 100",
+       "id": "1AP-math-o16"
+      },
+      {
+       "t": "جمع الأعداد من 0 إلى 99 دون احتفاظ",
+       "f": "Addition sans retenue de 0 à 99",
+       "id": "1AP-math-3"
+      },
+      {
+       "t": "جمع الأعداد من 0 إلى 99 بالاحتفاظ",
+       "f": "Addition avec retenue de 0 à 99",
+       "id": "1AP-math-o20"
+      },
+      {
+       "t": "استعمال المسطرة",
+       "f": "Utiliser la règle",
+       "id": "1AP-math-o17"
+      },
+      {
+       "t": "تقدير ومقارنة الكتل",
+       "f": "Estimer et comparer des masses",
+       "id": "1AP-math-o18"
+      }
+     ]
+    },
+    {
+     "u": "المرحلة 5 (الأسدوس الثاني)",
+     "l": [
+      {
+       "t": "حساب فرق عددين دون احتفاظ",
+       "f": "Soustraction sans retenue",
+       "id": "1AP-math-4"
+      },
+      {
+       "t": "التقنية الاعتيادية للطرح بدون احتفاظ",
+       "f": "Technique opératoire de la soustraction sans retenue",
+       "id": "1AP-math-o23"
+      },
+      {
+       "t": "اليوم والأسبوع والشهر والسنة",
+       "f": "Jour, semaine, mois, année",
+       "id": "1AP-math-o21"
+      },
+      {
+       "t": "القطع النقدية والأوراق المالية بالدرهم",
+       "f": "La monnaie : pièces et billets en dirhams",
+       "id": "1AP-math-7"
+      },
+      {
+       "t": "تنظيم بيانات وعرضها في جدول",
+       "f": "Organiser des données dans un tableau",
+       "id": "1AP-math-o24"
+      }
+     ]
+    }
+   ]
+  },
+  "eveil": {
+   "conf": "low",
+   "units": [
+    {
+     "u": "المرحلة 1 (الأسدوس الأول)",
+     "l": [
+      {
+       "t": "بماذا أتعرف ملمس الأشياء؟",
+       "f": "Le toucher",
+       "id": "1AP-eveil-o5"
+      },
+      {
+       "t": "بماذا أتعرف على الأصوات؟",
+       "f": "L’ouïe",
+       "id": "1AP-eveil-o6"
+      },
+      {
+       "t": "بماذا أميز الألوان والأشكال؟",
+       "f": "La vue",
+       "id": "1AP-eveil-o7"
+      },
+      {
+       "t": "بماذا أتعرف ذوق الأشياء؟",
+       "f": "Le goût",
+       "id": "1AP-eveil-o8"
+      },
+      {
+       "t": "بماذا أتعرف رائحة الأشياء؟",
+       "f": "L’odorat",
+       "id": "1AP-eveil-o9"
+      },
+      {
+       "t": "كيف أحافظ على حواسي؟",
+       "f": "Protéger mes sens",
+       "id": "1AP-eveil-o10"
+      },
+      {
+       "t": "ما هي الأعضاء التي تمكنني من الحركة؟",
+       "f": "Les organes du mouvement",
+       "id": "1AP-eveil-o19"
+      },
+      {
+       "t": "كيف أتنفس؟",
+       "f": "Comment je respire",
+       "id": "1AP-eveil-o22"
+      },
+      {
+       "t": "لماذا أتغذى؟",
+       "f": "Pourquoi je me nourris",
+       "id": "1AP-eveil-o24"
+      },
+      {
+       "t": "لماذا أنظف أسناني بعد الأكل؟",
+       "f": "Se brosser les dents",
+       "id": "1AP-eveil-o36"
+      },
+      {
+       "t": "كيف أحافظ على صحتي قبل الأكل؟",
+       "f": "L’hygiène avant le repas",
+       "id": "1AP-eveil-o38"
+      }
+     ]
+    },
+    {
+     "u": "المرحلة 2 (الأسدوس الأول)",
+     "l": [
+      {
+       "t": "كيف أميز بين الحيوانات؟",
+       "f": "Distinguer les animaux",
+       "id": "1AP-eveil-o15"
+      },
+      {
+       "t": "ما هي أوساط عيش الحيوانات؟",
+       "f": "Les milieux de vie des animaux",
+       "id": "1AP-eveil-o13"
+      },
+      {
+       "t": "على ماذا تتغذى الحيوانات؟",
+       "f": "Le régime alimentaire des animaux",
+       "id": "1AP-eveil-o12"
+      },
+      {
+       "t": "كيف يحصل الحيوان المفترس على غذائه؟",
+       "f": "Comment le prédateur obtient sa nourriture",
+       "id": "1AP-eveil-o14"
+      },
+      {
+       "t": "كيف تصل الحيوانات إلى مكان غذائها؟",
+       "f": "Comment les animaux atteignent leur nourriture",
+       "id": "1AP-eveil-o17"
+      }
+     ]
+    },
+    {
+     "u": "المرحلة 3 (الأسدوس الثاني)",
+     "l": [
+      {
+       "t": "كيف أميز بين الجسم الساكن والجسم المتحرك؟",
+       "f": "Objet immobile et objet en mouvement",
+       "id": "1AP-eveil-o31"
+      },
+      {
+       "t": "كيف أميز قوة الدفع عن قوة الجذب؟",
+       "f": "Pousser et tirer",
+       "id": "1AP-eveil-o28"
+      },
+      {
+       "t": "لماذا تسقط الأجسام على الأرض؟",
+       "f": "La chute des objets",
+       "id": "1AP-eveil-o29"
+      },
+      {
+       "t": "كيف أستغل قوة الرياح؟",
+       "f": "Utiliser la force du vent",
+       "id": "1AP-eveil-o30"
+      },
+      {
+       "t": "كيف أستغل قوة الماء؟",
+       "f": "Utiliser la force de l’eau",
+       "id": "1AP-eveil-o32"
+      },
+      {
+       "t": "ما هي مخاطر الأجسام المتحركة على الإنسان؟",
+       "f": "Dangers des objets en mouvement",
+       "id": "1AP-eveil-o33"
+      }
+     ]
+    },
+    {
+     "u": "المرحلة 4 (الأسدوس الثاني)",
+     "l": [
+      {
+       "t": "أين أجد الماء في الطبيعة؟",
+       "f": "Où trouve-t-on l’eau dans la nature ?",
+       "id": "1AP-eveil-o1"
+      },
+      {
+       "t": "كيف أميز الماء النقي من الماء العكر؟",
+       "f": "Eau pure et eau trouble",
+       "id": "1AP-eveil-o2"
+      },
+      {
+       "t": "لماذا يعتبر الماء ضروريا للحياة؟",
+       "f": "L’eau, indispensable à la vie",
+       "id": "1AP-eveil-o4"
+      },
+      {
+       "t": "كيف أحافظ على الماء عند استعماله؟",
+       "f": "Économiser l’eau",
+       "id": "1AP-eveil-o3"
+      }
+     ]
+    },
+    {
+     "u": "المرحلة 5 (الأسدوس الثاني)",
+     "l": [
+      {
+       "t": "كيف أتعرف فصول السنة؟",
+       "f": "Les saisons",
+       "id": "1AP-eveil-p1"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "2AP@P": {
+  "math": {
+   "conf": "medium",
+   "units": [
+    {
+     "u": "المرحلة 1 (الأسدوس الأول)",
+     "l": [
+      {
+       "t": "متتاليات الأشكال الهندسية: أكتشف القاعدة وأتمم",
+       "f": "Suites de figures : trouver la règle et compléter",
+       "id": "2AP-math-p1"
+      },
+      {
+       "t": "الأعداد من 0 إلى 99",
+       "f": "Les nombres de 0 à 99",
+       "id": "2AP-math-o1"
+      },
+      {
+       "t": "الأعداد من 0 إلى 999: قراءة وكتابة وتمثيلا",
+       "f": "Les nombres de 0 à 999 : lire, écrire, représenter",
+       "id": "2AP-math-2"
+      },
+      {
+       "t": "قيمة الرقم حسب موضعه وتفكيك الأعداد إلى 999",
+       "f": "Valeur de position et décomposition des nombres jusqu’à 999",
+       "id": "2AP-math-p2"
+      },
+      {
+       "t": "مقارنة الأعداد من 0 إلى 999 وترتيبها",
+       "f": "Comparer et ranger les nombres jusqu’à 999",
+       "id": "2AP-math-o4"
+      },
+      {
+       "t": "تموضع الأعداد من 0 إلى 999 على المستقيم العددي",
+       "f": "Placer les nombres de 0 à 999 sur la droite numérique",
+       "id": "2AP-math-p3"
+      },
+      {
+       "t": "متتاليات الأعداد: 10 بـ10 و100 بـ100",
+       "f": "Suites de nombres : de 10 en 10, de 100 en 100",
+       "id": "2AP-math-p4"
+      },
+      {
+       "t": "التقنية الاعتيادية للجمع بدون احتفاظ وبالاحتفاظ",
+       "f": "Addition posée sans et avec retenue",
+       "id": "2AP-math-3"
+      },
+      {
+       "t": "التقنية الاعتيادية للطرح بدون احتفاظ",
+       "f": "Soustraction posée sans retenue (sans échange)",
+       "id": "2AP-math-o5"
+      },
+      {
+       "t": "التقنية الاعتيادية للطرح بالاحتفاظ",
+       "f": "Soustraction posée avec retenue (avec échange)",
+       "id": "2AP-math-o7"
+      },
+      {
+       "t": "مسائل البحث عن الجزء أو الكل",
+       "f": "Problèmes : chercher la partie ou le tout",
+       "id": "2AP-math-p5"
+      }
+     ]
+    },
+    {
+     "u": "المرحلة 2 (الأسدوس الأول)",
+     "l": [
+      {
+       "t": "تعرف الضرب: من الجمع المتكرر إلى الكتابة الضربية",
+       "f": "Le sens de la multiplication",
+       "id": "2AP-math-4"
+      },
+      {
+       "t": "جدولا الضرب في 2 و3",
+       "f": "Tables de multiplication de 2 et 3",
+       "id": "2AP-math-p6"
+      },
+      {
+       "t": "جداول الضرب في 1 و4 و5 و10",
+       "f": "Tables de multiplication de 1, 4, 5 et 10",
+       "id": "2AP-math-p7"
+      },
+      {
+       "t": "الكسور: أجزاء متساوية من الكل",
+       "f": "Les fractions : parts égales d’un tout",
+       "id": "2AP-math-p8"
+      },
+      {
+       "t": "استعمال المسطرة لرسم القطع والمستقيمات",
+       "f": "Utiliser la règle : tracer segments et droites",
+       "id": "2AP-math-7"
+      },
+      {
+       "t": "الزاوية القائمة: تعرفها ورسمها",
+       "f": "L’angle droit : le reconnaître et le tracer",
+       "id": "2AP-math-p9"
+      }
+     ]
+    },
+    {
+     "u": "المرحلة 3 (الأسدوس الثاني)",
+     "l": [
+      {
+       "t": "المضلعات: الرؤوس والأضلاع",
+       "f": "Les polygones : sommets et côtés",
+       "id": "2AP-math-p10"
+      },
+      {
+       "t": "المثلثات والرباعيات",
+       "f": "Triangles et quadrilatères",
+       "id": "2AP-math-p11"
+      },
+      {
+       "t": "جدولا الضرب في 6 و7",
+       "f": "Tables de multiplication de 6 et 7",
+       "id": "2AP-math-o13"
+      },
+      {
+       "t": "جدولا الضرب في 8 و9",
+       "f": "Tables de multiplication de 8 et 9",
+       "id": "2AP-math-o14"
+      },
+      {
+       "t": "خاصيات المربع والمستطيل",
+       "f": "Propriétés du carré et du rectangle",
+       "id": "2AP-math-p12"
+      },
+      {
+       "t": "رسم المثلث القائم الزاوية والمستطيل والمربع",
+       "f": "Tracer triangle rectangle, rectangle et carré",
+       "id": "2AP-math-o3"
+      },
+      {
+       "t": "قراءة الساعة",
+       "f": "Lire l’heure",
+       "id": "2AP-math-6"
+      },
+      {
+       "t": "حساب المدة الزمنية",
+       "f": "Calculer une durée",
+       "id": "2AP-math-p13"
+      },
+      {
+       "t": "مسائل التحويل: الزيادة والنقصان",
+       "f": "Problèmes de transformation : ajouter, retirer",
+       "id": "2AP-math-p14"
+      }
+     ]
+    },
+    {
+     "u": "المرحلة 4 (الأسدوس الثاني)",
+     "l": [
+      {
+       "t": "الضرب في 10 وفي مضاعفات 10",
+       "f": "Multiplier par 10 et par des multiples de 10",
+       "id": "2AP-math-p15"
+      },
+      {
+       "t": "إنجاز عملية الضرب على سطر واحد",
+       "f": "La multiplication en ligne",
+       "id": "2AP-math-p16"
+      },
+      {
+       "t": "التوزيع بالتساوي",
+       "f": "Le partage équitable",
+       "id": "2AP-math-p17"
+      },
+      {
+       "t": "التجميع بالتساوي",
+       "f": "Le groupement en parts égales",
+       "id": "2AP-math-p18"
+      },
+      {
+       "t": "مسائل المقارنة",
+       "f": "Problèmes de comparaison",
+       "id": "2AP-math-p19"
+      },
+      {
+       "t": "قياس الأطوال: m وdm وcm",
+       "f": "Mesurer des longueurs : m, dm, cm",
+       "id": "2AP-math-5"
+      },
+      {
+       "t": "المجسمات",
+       "f": "Les solides",
+       "id": "2AP-math-o16"
+      },
+      {
+       "t": "ضعف عدد ونصف عدد",
+       "f": "Le double et la moitié d’un nombre",
+       "id": "2AP-math-p20"
+      }
+     ]
+    },
+    {
+     "u": "المرحلة 5 (الأسدوس الثاني)",
+     "l": [
+      {
+       "t": "مسائل الضرب",
+       "f": "Problèmes de multiplication",
+       "id": "2AP-math-p21"
+      },
+      {
+       "t": "تنظيم ومعالجة البيانات: الجداول والمبيانات",
+       "f": "Organiser et traiter des données : tableaux et diagrammes",
+       "id": "2AP-math-p22"
+      }
+     ]
+    }
+   ]
+  },
+  "eveil": {
+   "conf": "medium",
+   "units": [
+    {
+     "u": "المرحلة 1 (الأسدوس الأول)",
+     "l": [
+      {
+       "t": "هل تكفي حاسة واحدة للتواصل مع محيطي؟",
+       "f": "Un seul sens suffit-il ?",
+       "id": "2AP-eveil-o11"
+      },
+      {
+       "t": "ما هي مفاصل جسمي وما وظائفها؟",
+       "f": "Les articulations et leurs fonctions",
+       "id": "2AP-eveil-o21"
+      },
+      {
+       "t": "ما أنواع أسناني وما وظائفها؟",
+       "f": "Les types de dents et leurs fonctions",
+       "id": "2AP-eveil-o24"
+      },
+      {
+       "t": "كيف أصنف الحيوانات حسب وسط عيشها؟",
+       "f": "Classer les animaux selon leur milieu",
+       "id": "2AP-eveil-o16"
+      },
+      {
+       "t": "كيف تنمو النباتات؟",
+       "f": "Comment poussent les plantes ?",
+       "id": "2AP-eveil-1"
+      },
+      {
+       "t": "ما هي الأنظمة الغذائية للحيوانات؟",
+       "f": "Les régimes alimentaires des animaux",
+       "id": "2AP-eveil-o13"
+      },
+      {
+       "t": "ما هي الأجزاء النباتية التي تؤكل؟",
+       "f": "Les parties comestibles des plantes",
+       "id": "2AP-eveil-o4"
+      }
+     ]
+    },
+    {
+     "u": "المرحلة 2 (الأسدوس الأول)",
+     "l": [
+      {
+       "t": "كيف تتنفس الحيوانات التي تعيش على اليابسة؟",
+       "f": "La respiration des animaux terrestres",
+       "id": "2AP-eveil-o15"
+      },
+      {
+       "t": "كيف تتنفس الأسماك؟",
+       "f": "La respiration des poissons",
+       "id": "2AP-eveil-p1"
+      },
+      {
+       "t": "كيف تتنفس البرمائيات؟",
+       "f": "La respiration des amphibiens",
+       "id": "2AP-eveil-p2"
+      },
+      {
+       "t": "ما هي الأعضاء التي تساعد الحيوانات على التنقل في الهواء؟",
+       "f": "Se déplacer dans l’air",
+       "id": "2AP-eveil-o17"
+      },
+      {
+       "t": "ما هي الأعضاء التي تساعد الحيوانات على التنقل في الماء؟",
+       "f": "Se déplacer dans l’eau",
+       "id": "2AP-eveil-o20"
+      },
+      {
+       "t": "ما هي السلسلة الغذائية وكيف أرتب عناصرها؟",
+       "f": "La chaîne alimentaire",
+       "id": "2AP-eveil-p3"
+      }
+     ]
+    },
+    {
+     "u": "المرحلة 3 (الأسدوس الثاني)",
+     "l": [
+      {
+       "t": "كيف أصنف المواد الصلبة حسب صلابتها؟",
+       "f": "Classer les solides selon leur dureté",
+       "id": "2AP-eveil-o36"
+      },
+      {
+       "t": "كيف أتعرف الحالة السائلة؟",
+       "f": "L’état liquide",
+       "id": "2AP-eveil-o33"
+      },
+      {
+       "t": "كيف أتعرف الحالة الغازية؟",
+       "f": "L’état gazeux",
+       "id": "2AP-eveil-o35"
+      },
+      {
+       "t": "كيف أتعرف مفعول القوة؟",
+       "f": "Les effets d’une force",
+       "id": "2AP-eveil-o43"
+      },
+      {
+       "t": "كيف تتحرك الأجسام؟",
+       "f": "La mise en mouvement des objets",
+       "id": "2AP-eveil-o41"
+      },
+      {
+       "t": "كيف ينتج الصوت وما هي خاصياته؟",
+       "f": "La production du son et ses caractéristiques",
+       "id": "2AP-eveil-o29"
+      }
+     ]
+    },
+    {
+     "u": "المرحلة 4 (الأسدوس الثاني)",
+     "l": [
+      {
+       "t": "مم يتكون المصباح الكهربائي؟",
+       "f": "Les composants de la lampe",
+       "id": "2AP-eveil-o37"
+      },
+      {
+       "t": "ما هي عناصر الدارة الكهربائية البسيطة؟",
+       "f": "Les éléments du circuit électrique simple",
+       "id": "2AP-eveil-o38"
+      },
+      {
+       "t": "كيف أركب دارة كهربائية بسيطة؟",
+       "f": "Monter un circuit électrique simple",
+       "id": "2AP-eveil-o40"
+      },
+      {
+       "t": "ما هي الأجسام الموصلة والأجسام العازلة؟",
+       "f": "Conducteurs et isolants",
+       "id": "2AP-eveil-o39"
+      },
+      {
+       "t": "ما هو شكل الأرض؟",
+       "f": "La forme de la Terre",
+       "id": "2AP-eveil-p4"
+      },
+      {
+       "t": "من أين يأتي الماء؟",
+       "f": "D’où vient l’eau ?",
+       "id": "2AP-eveil-p5"
+      },
+      {
+       "t": "كيف تؤثر الرياح على سطح الأرض؟",
+       "f": "L’action du vent sur la surface de la Terre",
+       "id": "2AP-eveil-p6"
+      },
+      {
+       "t": "كيف يؤثر الماء على سطح الأرض؟",
+       "f": "L’action de l’eau sur la surface de la Terre",
+       "id": "2AP-eveil-p7"
+      }
+     ]
+    },
+    {
+     "u": "المرحلة 5 (الأسدوس الثاني)",
+     "l": [
+      {
+       "t": "من أين يأتي ضوء النهار؟",
+       "f": "D’où vient la lumière du jour ?",
+       "id": "2AP-eveil-p8"
+      },
+      {
+       "t": "من أين تأتي حرارة الجو؟",
+       "f": "D’où vient la chaleur de l’air ?",
+       "id": "2AP-eveil-p9"
+      },
+      {
+       "t": "كيف يتعاقب الليل والنهار؟",
+       "f": "Le jour et la nuit",
+       "id": "2AP-eveil-p10"
+      },
+      {
+       "t": "كيف تتعاقب الفصول الأربعة؟",
+       "f": "Les quatre saisons",
+       "id": "2AP-eveil-2"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "3AP@P": {
+  "math": {
+   "conf": "medium",
+   "units": [
+    {
+     "u": "المرحلة 1 (الأسدوس الأول)",
+     "l": [
+      {
+       "t": "الأعداد من 0 إلى 999 على المستقيم العددي",
+       "f": "Les nombres de 0 à 999 sur la droite numérique",
+       "id": "3AP-math-o1"
+      },
+      {
+       "t": "الأعداد الكبيرة: قراءة وكتابة وقيمة الرقم حسب موضعه",
+       "f": "Les grands nombres : lecture, écriture, valeur de position",
+       "id": "3AP-math-2"
+      },
+      {
+       "t": "مقارنة وترتيب الأعداد الكبيرة",
+       "f": "Comparer et ranger les grands nombres",
+       "id": "3AP-math-p1"
+      },
+      {
+       "t": "الجمع والطرح في نطاق الأعداد من 0 إلى 999",
+       "f": "Addition et soustraction jusqu’à 999",
+       "id": "3AP-math-o2"
+      },
+      {
+       "t": "مسائل الجمع والطرح",
+       "f": "Problèmes d’addition et de soustraction",
+       "id": "3AP-math-p2"
+      },
+      {
+       "t": "رسم القطع والمستقيمات بالمسطرة",
+       "f": "Tracer segments et droites à la règle",
+       "id": "3AP-math-p3"
+      },
+      {
+       "t": "الزوايا: القائمة والحادة والمنفرجة",
+       "f": "Les angles : droit, aigu, obtus",
+       "id": "3AP-math-4"
+      }
+     ]
+    },
+    {
+     "u": "المرحلة 2 (الأسدوس الأول)",
+     "l": [
+      {
+       "t": "الأعداد الكسرية: قراءة وكتابة وتمثيل",
+       "f": "Les fractions : lire, écrire, représenter",
+       "id": "3AP-math-o10"
+      },
+      {
+       "t": "مقارنة الأعداد الكسرية: نفس البسط أو نفس المقام",
+       "f": "Comparer des fractions : même numérateur ou même dénominateur",
+       "id": "3AP-math-o11"
+      },
+      {
+       "t": "قياس الأطوال بـ mm وcm",
+       "f": "Mesurer des longueurs en mm et cm",
+       "id": "3AP-math-p4"
+      },
+      {
+       "t": "المستقيمات المتوازية والمستقيمات المتعامدة",
+       "f": "Droites parallèles et droites perpendiculaires",
+       "id": "3AP-math-o3"
+      },
+      {
+       "t": "جداول الضرب",
+       "f": "Les tables de multiplication",
+       "id": "3AP-math-1"
+      },
+      {
+       "t": "ضرب عدد من رقم أو رقمين في عدد من رقم واحد",
+       "f": "Multiplier un nombre à un ou deux chiffres par un chiffre",
+       "id": "3AP-math-o8"
+      },
+      {
+       "t": "خاصيات المربع والمستطيل وإنشاؤهما",
+       "f": "Carré et rectangle : propriétés et construction",
+       "id": "3AP-math-p5"
+      }
+     ]
+    },
+    {
+     "u": "المرحلة 3 (الأسدوس الثاني)",
+     "l": [
+      {
+       "t": "وحدات قياس الطول: km وm وcm",
+       "f": "Unités de longueur : km, m, cm",
+       "id": "3AP-math-o6"
+      },
+      {
+       "t": "محيط الأشكال الهندسية الاعتيادية",
+       "f": "Périmètre des figures usuelles",
+       "id": "3AP-math-5"
+      },
+      {
+       "t": "مفهوم القسمة: التوزيع والتجميع",
+       "f": "Le sens de la division : partage et groupement",
+       "id": "3AP-math-3"
+      },
+      {
+       "t": "القسمة على 2 و3 و4 و5",
+       "f": "Diviser par 2, 3, 4 et 5",
+       "id": "3AP-math-p6"
+      },
+      {
+       "t": "القسمة على 6 و7 و8 و9",
+       "f": "Diviser par 6, 7, 8 et 9",
+       "id": "3AP-math-p7"
+      },
+      {
+       "t": "المثلثات: تصنيف",
+       "f": "Les triangles : les classer",
+       "id": "3AP-math-o16"
+      }
+     ]
+    },
+    {
+     "u": "المرحلة 4 (الأسدوس الثاني)",
+     "l": [
+      {
+       "t": "إنشاء المثلث القائم الزاوية",
+       "f": "Construire un triangle rectangle",
+       "id": "3AP-math-p8"
+      },
+      {
+       "t": "الدائرة: عناصرها ورسمها بالبركار",
+       "f": "Le cercle : éléments et tracé au compas",
+       "id": "3AP-math-o18"
+      },
+      {
+       "t": "المجسمات: تعرف وتصنيف",
+       "f": "Les solides : reconnaître et classer",
+       "id": "3AP-math-o17"
+      },
+      {
+       "t": "قياس الكتل: g وkg",
+       "f": "Mesurer des masses : g et kg",
+       "id": "3AP-math-6"
+      },
+      {
+       "t": "التماثل المحوري",
+       "f": "La symétrie axiale",
+       "id": "3AP-math-o13"
+      },
+      {
+       "t": "قراءة الساعة: الساعات والدقائق",
+       "f": "Lire l’heure : heures et minutes",
+       "id": "3AP-math-o19"
+      },
+      {
+       "t": "مسائل القسمة",
+       "f": "Problèmes de division",
+       "id": "3AP-math-p9"
+      }
+     ]
+    },
+    {
+     "u": "المرحلة 5 (الأسدوس الثاني)",
+     "l": [
+      {
+       "t": "قراءة وتأويل المخطط بالصور",
+       "f": "Lire et interpréter un pictogramme",
+       "id": "3AP-math-p10"
+      },
+      {
+       "t": "قراءة وتأويل المخطط بالأعمدة",
+       "f": "Lire et interpréter un diagramme en barres",
+       "id": "3AP-math-p11"
+      },
+      {
+       "t": "تحويل جدول إلى مبيان",
+       "f": "Passer d’un tableau à un graphique",
+       "id": "3AP-math-o14"
+      }
+     ]
+    }
+   ]
+  },
+  "eveil": {
+   "conf": "medium",
+   "units": [
+    {
+     "u": "المرحلة 1 (الأسدوس الأول)",
+     "l": [
+      {
+       "t": "خصائص الكائنات الحية وتمييزها عن غير الحية",
+       "f": "Êtres vivants et objets non vivants",
+       "id": "3AP-eveil-p1"
+      },
+      {
+       "t": "تصنيف الكائنات الحية",
+       "f": "Classer les êtres vivants",
+       "id": "3AP-eveil-p2"
+      },
+      {
+       "t": "الحركات التنفسية وحجم القفص الصدري",
+       "f": "Les mouvements respiratoires et la cage thoracique",
+       "id": "3AP-eveil-o4"
+      },
+      {
+       "t": "مسار الهواء في الجهاز التنفسي",
+       "f": "Le trajet de l’air dans l’appareil respiratoire",
+       "id": "3AP-eveil-p3"
+      },
+      {
+       "t": "حاجات الجسم من الطاقة والمغذيات",
+       "f": "Les besoins du corps en énergie et en nutriments",
+       "id": "3AP-eveil-p4"
+      },
+      {
+       "t": "التغذية السليمة والمتوازنة",
+       "f": "Une alimentation saine et équilibrée",
+       "id": "3AP-eveil-o2"
+      },
+      {
+       "t": "تأثير التلوث على الصحة",
+       "f": "L’effet de la pollution sur la santé",
+       "id": "3AP-eveil-p5"
+      },
+      {
+       "t": "أضرار التدخين والمواد الضارة على الجهاز التنفسي",
+       "f": "Les dangers du tabac et des substances nocives",
+       "id": "3AP-eveil-p6"
+      }
+     ]
+    },
+    {
+     "u": "المرحلة 2 (الأسدوس الأول)",
+     "l": [
+      {
+       "t": "الحيوانات الولودة والحيوانات البيوضة",
+       "f": "Animaux vivipares et animaux ovipares",
+       "id": "3AP-eveil-o3"
+      },
+      {
+       "t": "التمييز بين الذكر والأنثى عند الحيوانات",
+       "f": "Distinguer mâle et femelle chez les animaux",
+       "id": "3AP-eveil-p7"
+      },
+      {
+       "t": "دورة حياة حيوان",
+       "f": "Le cycle de vie d’un animal",
+       "id": "3AP-eveil-p8"
+      },
+      {
+       "t": "أوساط عيش الحيوانات",
+       "f": "Les milieux de vie des animaux",
+       "id": "3AP-eveil-p9"
+      },
+      {
+       "t": "تكيف الحيوانات مع أوساط عيشها",
+       "f": "L’adaptation des animaux à leur milieu",
+       "id": "3AP-eveil-p10"
+      },
+      {
+       "t": "دورة حياة النباتات",
+       "f": "Le cycle de vie des plantes",
+       "id": "3AP-eveil-p11"
+      },
+      {
+       "t": "حاجات النباتات",
+       "f": "Les besoins des plantes",
+       "id": "3AP-eveil-p12"
+      }
+     ]
+    },
+    {
+     "u": "المرحلة 3 (الأسدوس الثاني)",
+     "l": [
+      {
+       "t": "خاصيات الهواء",
+       "f": "Les propriétés de l’air",
+       "id": "3AP-eveil-p13"
+      },
+      {
+       "t": "خاصيات الفلزات",
+       "f": "Les propriétés des métaux",
+       "id": "3AP-eveil-p14"
+      },
+      {
+       "t": "أنواع الحركات",
+       "f": "Les types de mouvements",
+       "id": "3AP-eveil-p15"
+      },
+      {
+       "t": "مفعول القوى على الأجسام",
+       "f": "L’effet des forces sur les objets",
+       "id": "3AP-eveil-p16"
+      },
+      {
+       "t": "فصل مكونات خليط",
+       "f": "Séparer les constituants d’un mélange",
+       "id": "3AP-eveil-p17"
+      },
+      {
+       "t": "مصادر الطاقة",
+       "f": "Les sources d’énergie",
+       "id": "3AP-eveil-p18"
+      },
+      {
+       "t": "قياس درجة الحرارة بالمحرار",
+       "f": "Mesurer la température avec un thermomètre",
+       "id": "3AP-eveil-o7"
+      },
+      {
+       "t": "انتقال الحرارة بين جسم ساخن وجسم بارد",
+       "f": "Le transfert de chaleur entre un corps chaud et un corps froid",
+       "id": "3AP-eveil-p19"
+      }
+     ]
+    },
+    {
+     "u": "المرحلة 4 (الأسدوس الثاني)",
+     "l": [
+      {
+       "t": "الدارة الكهربائية البسيطة",
+       "f": "Le circuit électrique simple",
+       "id": "3AP-eveil-o1"
+      },
+      {
+       "t": "مكونات المصباح الكهربائي",
+       "f": "Les composants de la lampe",
+       "id": "3AP-eveil-p20"
+      },
+      {
+       "t": "مصادر الضوء",
+       "f": "Les sources de lumière",
+       "id": "3AP-eveil-2"
+      },
+      {
+       "t": "تكون الظل وتغيراته",
+       "f": "La formation de l’ombre et ses variations",
+       "id": "3AP-eveil-p21"
+      },
+      {
+       "t": "مصادر الصوت",
+       "f": "Les sources du son",
+       "id": "3AP-eveil-p22"
+      },
+      {
+       "t": "خاصيات المغناطيس",
+       "f": "Les propriétés des aimants",
+       "id": "3AP-eveil-p23"
+      },
+      {
+       "t": "تأثير الرياح والماء على سطح الأرض",
+       "f": "L’action du vent et de l’eau sur la surface de la Terre",
+       "id": "3AP-eveil-p24"
+      },
+      {
+       "t": "الزلازل ومقاومة المباني",
+       "f": "Les séismes et la résistance des bâtiments",
+       "id": "3AP-eveil-p25"
+      }
+     ]
+    },
+    {
+     "u": "المرحلة 5 (الأسدوس الثاني)",
+     "l": [
+      {
+       "t": "الطقس وعناصره",
+       "f": "Le temps qu’il fait et ses éléments",
+       "id": "3AP-eveil-p26"
+      },
+      {
+       "t": "قياس عناصر الطقس",
+       "f": "Mesurer les éléments du temps",
+       "id": "3AP-eveil-p27"
+      },
+      {
+       "t": "مكونات النظام الشمسي",
+       "f": "Les composants du système solaire",
+       "id": "3AP-eveil-p28"
+      },
+      {
+       "t": "حركة الأرض حول الشمس",
+       "f": "Le mouvement de la Terre autour du Soleil",
+       "id": "3AP-eveil-p29"
+      },
+      {
+       "t": "دور الأنهار والمجاري المائية",
+       "f": "Le rôle des rivières et des cours d’eau",
+       "id": "3AP-eveil-p30"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "4AP@P": {
+  "math": {
+   "conf": "medium",
+   "units": [
+    {
+     "u": "المرحلة 1 (الأسدوس الأول)",
+     "l": [
+      {
+       "t": "الأعداد من 0 إلى 999 999: قراءة وكتابة وتفكيكا وتركيبا",
+       "f": "Les nombres jusqu’à 999 999 : lire, écrire, décomposer",
+       "id": "4AP-math-2"
+      },
+      {
+       "t": "تقريب عدد إلى المئة",
+       "f": "Arrondir un nombre à la centaine",
+       "id": "4AP-math-p1"
+      },
+      {
+       "t": "الجمع والطرح في نطاق الأعداد من 0 إلى 9999",
+       "f": "Addition et soustraction jusqu’à 9 999",
+       "id": "4AP-math-o1"
+      },
+      {
+       "t": "مسائل البحث عن الكل أو الجزء",
+       "f": "Problèmes : chercher le tout ou la partie",
+       "id": "4AP-math-p2"
+      },
+      {
+       "t": "ضرب عدد من ثلاثة أرقام في عدد من رقم واحد",
+       "f": "Multiplier un nombre à trois chiffres par un chiffre",
+       "id": "4AP-math-p3"
+      },
+      {
+       "t": "ضرب عدد من رقمين في عدد من رقمين",
+       "f": "Multiplier un nombre à deux chiffres par un nombre à deux chiffres",
+       "id": "4AP-math-3"
+      },
+      {
+       "t": "قراءة المخطط بالأعمدة",
+       "f": "Lire un diagramme en barres",
+       "id": "4AP-math-o3"
+      },
+      {
+       "t": "الأعداد الكسرية: قراءة وكتابة وتفكيك",
+       "f": "Les fractions : lire, écrire, décomposer",
+       "id": "4AP-math-1"
+      },
+      {
+       "t": "الكسور المتكافئة",
+       "f": "Les fractions équivalentes",
+       "id": "4AP-math-p4"
+      }
+     ]
+    },
+    {
+     "u": "المرحلة 2 (الأسدوس الأول)",
+     "l": [
+      {
+       "t": "التوازي والتعامد",
+       "f": "Parallélisme et perpendicularité",
+       "id": "4AP-math-6"
+      },
+      {
+       "t": "المضلعات الاعتيادية وخاصياتها",
+       "f": "Les polygones usuels et leurs propriétés",
+       "id": "4AP-math-o2"
+      },
+      {
+       "t": "المضاعفات والقواسم",
+       "f": "Multiples et diviseurs",
+       "id": "4AP-math-o6"
+      },
+      {
+       "t": "المضاعفات المشتركة والقواسم المشتركة لعددين",
+       "f": "Multiples et diviseurs communs de deux nombres",
+       "id": "4AP-math-p5"
+      },
+      {
+       "t": "التناسبية",
+       "f": "La proportionnalité",
+       "id": "4AP-math-o10"
+      },
+      {
+       "t": "محيط المربع والمستطيل",
+       "f": "Périmètre du carré et du rectangle",
+       "id": "4AP-math-p6"
+      },
+      {
+       "t": "مساحة المربع والمستطيل ومقارنة المساحات",
+       "f": "Aire du carré et du rectangle, comparer des aires",
+       "id": "4AP-math-5"
+      },
+      {
+       "t": "الأعداد العشرية: قراءة وكتابة",
+       "f": "Les nombres décimaux : lire et écrire",
+       "id": "4AP-math-p7"
+      },
+      {
+       "t": "الأعداد العشرية: تفكيك وتمثيل على المستقيم العددي",
+       "f": "Les nombres décimaux : décomposer et placer sur la droite",
+       "id": "4AP-math-p8"
+      }
+     ]
+    },
+    {
+     "u": "المرحلة 3 (الأسدوس الثاني)",
+     "l": [
+      {
+       "t": "مقارنة وترتيب الأعداد العشرية",
+       "f": "Comparer et ranger des décimaux",
+       "id": "4AP-math-o13"
+      },
+      {
+       "t": "القسمة: التقنية الاعتيادية",
+       "f": "La division : technique opératoire",
+       "id": "4AP-math-4"
+      },
+      {
+       "t": "مسائل القسمة: قيمة الحصة وعدد الحصص",
+       "f": "Problèmes de division : valeur d’une part, nombre de parts",
+       "id": "4AP-math-p9"
+      },
+      {
+       "t": "قياس السعة",
+       "f": "Mesurer des capacités",
+       "id": "4AP-math-o21"
+      },
+      {
+       "t": "تحويل وحدات القياس",
+       "f": "Convertir des unités de mesure",
+       "id": "4AP-math-p10"
+      },
+      {
+       "t": "قراءة الساعة وتحويل المدد",
+       "f": "Lire l’heure et convertir des durées",
+       "id": "4AP-math-o24"
+      },
+      {
+       "t": "حساب المدد الزمنية",
+       "f": "Calculer des durées",
+       "id": "4AP-math-p11"
+      }
+     ]
+    },
+    {
+     "u": "المرحلة 4 (الأسدوس الثاني)",
+     "l": [
+      {
+       "t": "قياس الزوايا",
+       "f": "Mesurer des angles",
+       "id": "4AP-math-p12"
+      },
+      {
+       "t": "التماثل المحوري",
+       "f": "La symétrie axiale",
+       "id": "4AP-math-p13"
+      },
+      {
+       "t": "دوران الأشكال",
+       "f": "La rotation de figures",
+       "id": "4AP-math-o7"
+      },
+      {
+       "t": "مسائل التناسبية",
+       "f": "Problèmes de proportionnalité",
+       "id": "4AP-math-p14"
+      },
+      {
+       "t": "المجسمات: الأوجه والأحرف والرؤوس",
+       "f": "Les solides : faces, arêtes, sommets",
+       "id": "4AP-math-o17"
+      }
+     ]
+    },
+    {
+     "u": "المرحلة 5 (الأسدوس الثاني)",
+     "l": [
+      {
+       "t": "جمع الأعداد العشرية",
+       "f": "Addition des décimaux",
+       "id": "4AP-math-o20"
+      },
+      {
+       "t": "طرح الأعداد العشرية",
+       "f": "Soustraction des décimaux",
+       "id": "4AP-math-o22"
+      },
+      {
+       "t": "مسائل من خطوتين أو أكثر",
+       "f": "Problèmes en deux étapes ou plus",
+       "id": "4AP-math-p15"
+      },
+      {
+       "t": "المخطط بالخط المنكسر",
+       "f": "Le diagramme en ligne brisée",
+       "id": "4AP-math-p16"
+      },
+      {
+       "t": "المخطط الدائري",
+       "f": "Le diagramme circulaire",
+       "id": "4AP-math-p17"
+      }
+     ]
+    }
+   ]
+  },
+  "eveil": {
+   "conf": "medium",
+   "units": [
+    {
+     "u": "المرحلة 1 (الأسدوس الأول)",
+     "l": [
+      {
+       "t": "إلى أي صنف ينتمي هذا الحيوان؟",
+       "f": "À quelle classe appartient cet animal ?",
+       "id": "4AP-eveil-p1"
+      },
+      {
+       "t": "ما وظائف الأجزاء الرئيسية للنبتة الزهرية؟",
+       "f": "Les fonctions des parties d’une plante à fleurs",
+       "id": "4AP-eveil-p2"
+      },
+      {
+       "t": "ماذا تحتاج النباتات لصنع غذائها؟",
+       "f": "De quoi les plantes ont-elles besoin pour fabriquer leur nourriture ?",
+       "id": "4AP-eveil-p3"
+      },
+      {
+       "t": "كيف تصبح البذرة نبتة؟",
+       "f": "Comment une graine devient-elle une plante ?",
+       "id": "4AP-eveil-p4"
+      },
+      {
+       "t": "هل تتشابه مراحل حياة الحيوانات؟",
+       "f": "Les étapes de la vie des animaux",
+       "id": "4AP-eveil-p5"
+      },
+      {
+       "t": "ما الصفات الوراثية التي تنقلها النباتات؟",
+       "f": "Les caractères héréditaires des plantes",
+       "id": "4AP-eveil-o13"
+      },
+      {
+       "t": "ماذا يرث الأبناء عن الآباء؟",
+       "f": "Ce que les enfants héritent de leurs parents",
+       "id": "4AP-eveil-o11"
+      }
+     ]
+    },
+    {
+     "u": "المرحلة 2 (الأسدوس الأول)",
+     "l": [
+      {
+       "t": "كيف تتكيف الكائنات الحية مع أوساط عيشها؟",
+       "f": "L’adaptation des êtres vivants à leur milieu",
+       "id": "4AP-eveil-o12"
+      },
+      {
+       "t": "ما هي مكونات الوسط الطبيعي؟",
+       "f": "Les composantes du milieu naturel",
+       "id": "4AP-eveil-p6"
+      },
+      {
+       "t": "من يتغذى على من؟",
+       "f": "Qui mange qui ? Les chaînes alimentaires",
+       "id": "4AP-eveil-p7"
+      },
+      {
+       "t": "كيف نحافظ على توازن الأنظمة البيئية؟",
+       "f": "Préserver l’équilibre des écosystèmes",
+       "id": "4AP-eveil-p8"
+      },
+      {
+       "t": "كيف تؤثر أنشطتنا على البيئة؟",
+       "f": "L’effet de nos actions sur l’environnement",
+       "id": "4AP-eveil-o6"
+      },
+      {
+       "t": "كيف تستجيب الكائنات الحية لتأثيرات الوسط؟",
+       "f": "Les réactions des êtres vivants aux influences du milieu",
+       "id": "4AP-eveil-p9"
+      },
+      {
+       "t": "كيف تنتقل الميكروبات؟",
+       "f": "La transmission des microbes",
+       "id": "4AP-eveil-p10"
+      },
+      {
+       "t": "كيف أتبع عادات صحية لجسمي؟",
+       "f": "Une routine de santé pour mon corps",
+       "id": "4AP-eveil-p11"
+      }
+     ]
+    },
+    {
+     "u": "المرحلة 3 (الأسدوس الثاني)",
+     "l": [
+      {
+       "t": "كيف تتغير حالات المادة؟",
+       "f": "Les changements d’état de la matière",
+       "id": "4AP-eveil-o9"
+      },
+      {
+       "t": "ما هي الدارة الكهربائية وما فائدة الكهرباء؟",
+       "f": "Le circuit électrique et l’utilité de l’électricité",
+       "id": "4AP-eveil-2"
+      },
+      {
+       "t": "ما دور العمود في الدارة الكهربائية؟",
+       "f": "Le rôle de la pile dans le circuit",
+       "id": "4AP-eveil-p12"
+      },
+      {
+       "t": "كيف يجذب المغناطيس الأجسام؟",
+       "f": "Comment un aimant attire-t-il les objets ?",
+       "id": "4AP-eveil-p13"
+      },
+      {
+       "t": "كيف أصنع مغناطيسا؟",
+       "f": "Fabriquer un aimant",
+       "id": "4AP-eveil-p14"
+      },
+      {
+       "t": "كيف نرى الأجسام؟",
+       "f": "Comment voit-on les objets ?",
+       "id": "4AP-eveil-o15"
+      },
+      {
+       "t": "كيف ينتج الصوت؟",
+       "f": "Comment le son se produit-il ?",
+       "id": "4AP-eveil-p15"
+      }
+     ]
+    },
+    {
+     "u": "المرحلة 4 (الأسدوس الثاني)",
+     "l": [
+      {
+       "t": "كيف تتغير تضاريس الأرض مع مرور الزمن؟",
+       "f": "L’évolution du relief terrestre au fil du temps",
+       "id": "4AP-eveil-p16"
+      },
+      {
+       "t": "كيف تكشف المستحاثات تاريخ الأرض؟",
+       "f": "Les fossiles et l’histoire de la Terre",
+       "id": "4AP-eveil-p17"
+      },
+      {
+       "t": "كيف تتوزع اليابسة والبحار على كوكب الأرض؟",
+       "f": "La répartition des terres et des mers",
+       "id": "4AP-eveil-p18"
+      },
+      {
+       "t": "كيف نستعمل موارد الأرض بمسؤولية؟",
+       "f": "Utiliser les ressources de la Terre de façon responsable",
+       "id": "4AP-eveil-o17"
+      },
+      {
+       "t": "كيف يتغير الطقس؟",
+       "f": "Les changements du temps (météo)",
+       "id": "4AP-eveil-p19"
+      },
+      {
+       "t": "كيف يختلف المناخ حسب الأماكن والفصول؟",
+       "f": "Le climat selon les lieux et les saisons",
+       "id": "4AP-eveil-o19"
+      },
+      {
+       "t": "ما أثر الاحترار على كوكبنا؟",
+       "f": "Les effets du réchauffement de la planète",
+       "id": "4AP-eveil-p20"
+      },
+      {
+       "t": "ما هو القمر وكيف يتغير شكله؟",
+       "f": "La Lune et ses phases",
+       "id": "4AP-eveil-o18"
+      },
+      {
+       "t": "لماذا يتعاقب الليل والنهار؟",
+       "f": "Pourquoi la nuit succède-t-elle au jour ?",
+       "id": "4AP-eveil-o20"
+      }
+     ]
+    },
+    {
+     "u": "المرحلة 5 (الأسدوس الثاني)",
+     "l": [
+      {
+       "t": "كيف تساعدنا الآلات البسيطة على إنجاز الأعمال؟",
+       "f": "Les machines simples",
+       "id": "4AP-eveil-o2"
+      },
+      {
+       "t": "ما هي القوة وكيف تؤثر على الأجسام؟",
+       "f": "La force et ses effets sur les objets",
+       "id": "4AP-eveil-p21"
+      },
+      {
+       "t": "الطاقة وانتقال الحرارة",
+       "f": "Énergie et transfert de chaleur",
+       "id": "4AP-eveil-o1"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "5AP@P": {
+  "math": {
+   "conf": "medium",
+   "units": [
+    {
+     "u": "المرحلة 1 (الأسدوس الأول)",
+     "l": [
+      {
+       "t": "الأعداد إلى 999 999 999: قراءة وكتابة وتفكيكا",
+       "f": "Les nombres jusqu’à 999 999 999 : lire, écrire, décomposer",
+       "id": "5AP-math-o1"
+      },
+      {
+       "t": "الجمع والطرح مع الأقواس",
+       "f": "Addition et soustraction avec parenthèses",
+       "id": "5AP-math-p1"
+      },
+      {
+       "t": "ضرب الأعداد الصحيحة الطبيعية",
+       "f": "Multiplication des nombres entiers",
+       "id": "5AP-math-p2"
+      },
+      {
+       "t": "المضاعف المشترك الأصغر والقاسم المشترك الأكبر",
+       "f": "PPCM et PGCD",
+       "id": "5AP-math-p3"
+      },
+      {
+       "t": "مقارنة الأعداد الكسرية",
+       "f": "Comparer des fractions",
+       "id": "5AP-math-p4"
+      },
+      {
+       "t": "جمع وطرح عددين كسريين",
+       "f": "Additionner et soustraire deux fractions",
+       "id": "5AP-math-p5"
+      },
+      {
+       "t": "الكتابة المختلطة للأعداد الكسرية",
+       "f": "L’écriture mixte des fractions",
+       "id": "5AP-math-p6"
+      },
+      {
+       "t": "الكسور العشرية وتحويلها إلى أعداد عشرية",
+       "f": "Fractions décimales et nombres décimaux",
+       "id": "5AP-math-3"
+      },
+      {
+       "t": "مقارنة وترتيب الأعداد العشرية",
+       "f": "Comparer et ranger des décimaux",
+       "id": "5AP-math-1"
+      },
+      {
+       "t": "جمع الأعداد العشرية",
+       "f": "Addition des nombres décimaux",
+       "id": "5AP-math-2"
+      }
+     ]
+    },
+    {
+     "u": "المرحلة 2 (الأسدوس الأول)",
+     "l": [
+      {
+       "t": "القسمة الإقليدية للأعداد الصحيحة الطبيعية",
+       "f": "La division euclidienne des entiers",
+       "id": "5AP-math-o8"
+      },
+      {
+       "t": "الرباعيات وخاصياتها",
+       "f": "Les quadrilatères et leurs propriétés",
+       "id": "5AP-math-o16"
+      },
+      {
+       "t": "التناسبية: جدول التناسبية ومعامل التناسب",
+       "f": "Proportionnalité : tableau et coefficient",
+       "id": "5AP-math-p7"
+      },
+      {
+       "t": "مساحة متوازي الأضلاع والمثلث",
+       "f": "Aire du parallélogramme et du triangle",
+       "id": "5AP-math-o14"
+      },
+      {
+       "t": "مساحة المعين",
+       "f": "Aire du losange",
+       "id": "5AP-math-p8"
+      },
+      {
+       "t": "مساحة شبه المنحرف",
+       "f": "Aire du trapèze",
+       "id": "5AP-math-o11"
+      },
+      {
+       "t": "المبيان الخطي",
+       "f": "Le graphique linéaire",
+       "id": "5AP-math-p9"
+      },
+      {
+       "t": "المدراج",
+       "f": "L’histogramme",
+       "id": "5AP-math-p10"
+      }
+     ]
+    },
+    {
+     "u": "المرحلة 3 (الأسدوس الثاني)",
+     "l": [
+      {
+       "t": "قسمة عدد صحيح على عدد صحيح: الخارج العشري",
+       "f": "Diviser un entier par un entier : quotient décimal",
+       "id": "5AP-math-p11"
+      },
+      {
+       "t": "قسمة عدد عشري على عدد صحيح",
+       "f": "Diviser un décimal par un entier",
+       "id": "5AP-math-o10"
+      },
+      {
+       "t": "ضرب عدد عشري في عدد عشري",
+       "f": "Multiplier deux nombres décimaux",
+       "id": "5AP-math-o9"
+      },
+      {
+       "t": "المعدل الحسابي",
+       "f": "La moyenne arithmétique",
+       "id": "5AP-math-p12"
+      },
+      {
+       "t": "مسائل من خطوتين",
+       "f": "Problèmes en deux étapes",
+       "id": "5AP-math-p13"
+      },
+      {
+       "t": "السرعة المتوسطة",
+       "f": "La vitesse moyenne",
+       "id": "5AP-math-o27"
+      },
+      {
+       "t": "النسبة المئوية",
+       "f": "Les pourcentages",
+       "id": "5AP-math-o22"
+      }
+     ]
+    },
+    {
+     "u": "المرحلة 4 (الأسدوس الثاني)",
+     "l": [
+      {
+       "t": "المخطط الدائري",
+       "f": "Le diagramme circulaire",
+       "id": "5AP-math-p14"
+      },
+      {
+       "t": "الموشور القائم والأسطوانة القائمة",
+       "f": "Prisme droit et cylindre droit",
+       "id": "5AP-math-o24"
+      },
+      {
+       "t": "المساحة الكلية للموشور القائم",
+       "f": "Aire totale du prisme droit",
+       "id": "5AP-math-o28"
+      },
+      {
+       "t": "المضلعات المنتظمة",
+       "f": "Les polygones réguliers",
+       "id": "5AP-math-p15"
+      },
+      {
+       "t": "محيط الدائرة",
+       "f": "La circonférence du cercle",
+       "id": "5AP-math-4"
+      },
+      {
+       "t": "مساحة القرص",
+       "f": "L’aire du disque",
+       "id": "5AP-math-o19"
+      },
+      {
+       "t": "قياس الزمن: التحويل والعمليات",
+       "f": "Mesure du temps : conversions et opérations",
+       "id": "5AP-math-6"
+      },
+      {
+       "t": "قياس الزوايا ورسمها وتقدير قياسها",
+       "f": "Mesurer, tracer et estimer des angles",
+       "id": "5AP-math-o17"
+      }
+     ]
+    },
+    {
+     "u": "المرحلة 5 (الأسدوس الثاني)",
+     "l": [
+      {
+       "t": "مسائل البحث عن قيمة جزء",
+       "f": "Problèmes : chercher la valeur d’une partie",
+       "id": "5AP-math-p16"
+      },
+      {
+       "t": "تنظيم ومعالجة البيانات",
+       "f": "Organiser et traiter des données",
+       "id": "5AP-math-o25"
+      }
+     ]
+    }
+   ]
+  },
+  "eveil": {
+   "conf": "medium",
+   "units": [
+    {
+     "u": "المرحلة 1 (الأسدوس الأول)",
+     "l": [
+      {
+       "t": "كيف يتم هضم الأغذية في جسم الإنسان؟",
+       "f": "La digestion des aliments",
+       "id": "5AP-eveil-o1"
+      },
+      {
+       "t": "كيف تتم التبادلات الغازية في جسم الإنسان؟",
+       "f": "Les échanges gazeux respiratoires",
+       "id": "5AP-eveil-1"
+      },
+      {
+       "t": "كيف يتخلص الجسم من الفضلات السائلة؟",
+       "f": "L’élimination des déchets liquides",
+       "id": "5AP-eveil-o2"
+      },
+      {
+       "t": "كيف يؤثر تلوث البيئة على الجهازين التنفسي والدوراني؟",
+       "f": "Pollution, appareils respiratoire et circulatoire",
+       "id": "5AP-eveil-p1"
+      },
+      {
+       "t": "كيف يعمل الجهاز الدوراني لنقل الدم؟",
+       "f": "La circulation du sang",
+       "id": "5AP-eveil-2"
+      },
+      {
+       "t": "ما أعراض تعفن المسالك البولية؟",
+       "f": "Les symptômes d’une infection urinaire",
+       "id": "5AP-eveil-p2"
+      },
+      {
+       "t": "كيف تختلف الحاجات الغذائية حسب العمر؟",
+       "f": "Les besoins alimentaires selon l’âge",
+       "id": "5AP-eveil-p3"
+      },
+      {
+       "t": "كيف تؤثر العادات اليومية على صحة القلب؟",
+       "f": "Habitudes de vie et santé du cœur",
+       "id": "5AP-eveil-p4"
+      }
+     ]
+    },
+    {
+     "u": "المرحلة 2 (الأسدوس الأول)",
+     "l": [
+      {
+       "t": "ما الكائنات الحية التي تعيش في التربة وما دورها؟",
+       "f": "Les êtres vivants du sol et leur rôle",
+       "id": "5AP-eveil-o4"
+      },
+      {
+       "t": "ما هي أنواع التربة؟",
+       "f": "Les types de sols",
+       "id": "5AP-eveil-o3"
+      },
+      {
+       "t": "ما هي عوامل تدهور التربة؟",
+       "f": "Les facteurs de dégradation du sol",
+       "id": "5AP-eveil-o6"
+      },
+      {
+       "t": "كيف تساهم التربة في الإنتاج النباتي والحيواني؟",
+       "f": "Le sol et la production végétale et animale",
+       "id": "5AP-eveil-o5"
+      },
+      {
+       "t": "كيف نحافظ على التربة؟",
+       "f": "Préserver le sol",
+       "id": "5AP-eveil-p5"
+      },
+      {
+       "t": "كيف يتوالد الحيوان البيوض وأين ينمو؟",
+       "f": "La reproduction des animaux ovipares",
+       "id": "5AP-eveil-o11"
+      },
+      {
+       "t": "كيف يتوالد الحيوان الولود وأين ينمو؟",
+       "f": "La reproduction des animaux vivipares",
+       "id": "5AP-eveil-o12"
+      },
+      {
+       "t": "التكاثر الجنسي عند النباتات",
+       "f": "La reproduction sexuée des plantes",
+       "id": "5AP-eveil-p6"
+      },
+      {
+       "t": "التكاثر اللاجنسي عند النباتات",
+       "f": "La reproduction asexuée des plantes",
+       "id": "5AP-eveil-o13"
+      }
+     ]
+    },
+    {
+     "u": "المرحلة 3 (الأسدوس الثاني)",
+     "l": [
+      {
+       "t": "هل تتغير كتلة المادة بتغير حالتها الفيزيائية؟",
+       "f": "La masse change-t-elle avec l’état physique ?",
+       "id": "5AP-eveil-o7"
+      },
+      {
+       "t": "الفرق بين الكتلة والوزن",
+       "f": "Masse et poids",
+       "id": "5AP-eveil-p7"
+      },
+      {
+       "t": "الذوبان وسرعة ذوبان المادة",
+       "f": "La solubilité et la vitesse de dissolution",
+       "id": "5AP-eveil-o9"
+      },
+      {
+       "t": "العوامل المؤثرة في الذوبان في الماء",
+       "f": "Les facteurs de la dissolution dans l’eau",
+       "id": "5AP-eveil-p8"
+      },
+      {
+       "t": "أنواع الخلائط ومميزاتها",
+       "f": "Les types de mélanges",
+       "id": "5AP-eveil-p9"
+      },
+      {
+       "t": "كيف نفصل مكونات الخلائط المتجانسة وغير المتجانسة؟",
+       "f": "Séparer les constituants des mélanges",
+       "id": "5AP-eveil-o10"
+      },
+      {
+       "t": "كيف نميز بين قطبي المغناطيس؟",
+       "f": "Distinguer les pôles d’un aimant",
+       "id": "5AP-eveil-o14"
+      },
+      {
+       "t": "كيف نصنع مغناطيسا كهربائيا؟",
+       "f": "Fabriquer un électroaimant",
+       "id": "5AP-eveil-o15"
+      },
+      {
+       "t": "كيف يتم إنتاج التيار الكهربائي؟",
+       "f": "La production du courant électrique",
+       "id": "5AP-eveil-p10"
+      }
+     ]
+    },
+    {
+     "u": "المرحلة 4 (الأسدوس الثاني)",
+     "l": [
+      {
+       "t": "كيف تتحول الطاقة من شكل إلى آخر؟",
+       "f": "Les transformations de l’énergie",
+       "id": "5AP-eveil-o16"
+      },
+      {
+       "t": "ما مصادر الطاقة وأشكالها في حياتنا اليومية؟",
+       "f": "Sources et formes d’énergie au quotidien",
+       "id": "5AP-eveil-p11"
+      },
+      {
+       "t": "الطاقات المتجددة والطاقات غير المتجددة",
+       "f": "Énergies renouvelables et non renouvelables",
+       "id": "5AP-eveil-p12"
+      },
+      {
+       "t": "كيف نفسر حركة الأجسام وسكونها؟",
+       "f": "Le mouvement et le repos des corps",
+       "id": "5AP-eveil-p13"
+      },
+      {
+       "t": "العوامل المؤثرة في تذبذبات النواس البسيط",
+       "f": "Les oscillations du pendule simple",
+       "id": "5AP-eveil-o17"
+      },
+      {
+       "t": "مصادر المياه العذبة واستعمالاتها",
+       "f": "Les sources d’eau douce et leurs usages",
+       "id": "5AP-eveil-o18"
+      },
+      {
+       "t": "آثار ندرة المياه وتلوثها وسبل المحافظة عليها",
+       "f": "Rareté et pollution de l’eau : effets et protection",
+       "id": "5AP-eveil-p14"
+      },
+      {
+       "t": "الغازات المكونة للغلاف الجوي ومصادر تلوثه",
+       "f": "Les gaz de l’atmosphère et sa pollution",
+       "id": "5AP-eveil-3"
+      }
+     ]
+    },
+    {
+     "u": "المرحلة 5 (الأسدوس الثاني)",
+     "l": [
+      {
+       "t": "آثار التغيرات المناخية على البيئة والكائنات الحية",
+       "f": "Les effets des changements climatiques",
+       "id": "5AP-eveil-p15"
+      },
+      {
+       "t": "كيف نحمي بيئتنا من آثار التغيرات المناخية؟",
+       "f": "Se protéger des effets des changements climatiques",
+       "id": "5AP-eveil-p16"
+      },
+      {
+       "t": "لماذا تعتبر الشمس المصدر الأول للطاقة على الأرض؟",
+       "f": "Le Soleil, première source d’énergie de la Terre",
+       "id": "5AP-eveil-o19"
+      },
+      {
+       "t": "ماذا نعرف عن الشمس والأرض؟",
+       "f": "Le Soleil et la Terre",
+       "id": "5AP-eveil-p17"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "6AP@P": {
+  "math": {
+   "conf": "medium",
+   "units": [
+    {
+     "u": "المرحلة 1 (الأسدوس الأول)",
+     "l": [
+      {
+       "t": "أولويات العمليات",
+       "f": "La priorité des opérations",
+       "id": "6AP-math-p1"
+      },
+      {
+       "t": "تفكيك الأعداد الصحيحة الطبيعية باستعمال قوى 10",
+       "f": "Décomposer les entiers avec les puissances de 10",
+       "id": "6AP-math-p2"
+      },
+      {
+       "t": "الأعداد الأولية والتفكيك إلى عوامل أولية",
+       "f": "Nombres premiers et décomposition en facteurs premiers",
+       "id": "6AP-math-p3"
+      },
+      {
+       "t": "المضاعف المشترك الأصغر والقاسم المشترك الأكبر",
+       "f": "PPCM et PGCD",
+       "id": "6AP-math-p4"
+      },
+      {
+       "t": "الأعداد الكسرية المختلطة",
+       "f": "Les nombres mixtes",
+       "id": "6AP-math-p5"
+      },
+      {
+       "t": "ضرب الأعداد الكسرية",
+       "f": "Multiplier des fractions",
+       "id": "6AP-math-p6"
+      },
+      {
+       "t": "قسمة الأعداد الكسرية",
+       "f": "Diviser des fractions",
+       "id": "6AP-math-p7"
+      }
+     ]
+    },
+    {
+     "u": "المرحلة 2 (الأسدوس الأول)",
+     "l": [
+      {
+       "t": "الضرب والقسمة على 10 و100 و1000 و0,1 و0,01 و0,001",
+       "f": "Multiplier et diviser par 10, 100, 1 000, 0,1, 0,01, 0,001",
+       "id": "6AP-math-p8"
+      },
+      {
+       "t": "جمع وطرح الأعداد العشرية",
+       "f": "Addition et soustraction des décimaux",
+       "id": "6AP-math-o3"
+      },
+      {
+       "t": "ضرب الأعداد العشرية",
+       "f": "Multiplication des décimaux",
+       "id": "6AP-math-2"
+      },
+      {
+       "t": "قسمة الأعداد العشرية",
+       "f": "Division des décimaux",
+       "id": "6AP-math-p9"
+      },
+      {
+       "t": "الزوايا والعلاقات بينها: المتتامة والمتكاملة",
+       "f": "Angles complémentaires et supplémentaires",
+       "id": "6AP-math-p10"
+      },
+      {
+       "t": "تنظيم ومعالجة البيانات: الجداول والمبيانات",
+       "f": "Données : tableaux et diagrammes",
+       "id": "6AP-math-o9"
+      }
+     ]
+    },
+    {
+     "u": "المرحلة 3 (الأسدوس الثاني)",
+     "l": [
+      {
+       "t": "مساحة المثلث",
+       "f": "Aire du triangle",
+       "id": "6AP-math-p11"
+      },
+      {
+       "t": "محيط الدائرة ومساحة القرص",
+       "f": "Circonférence et aire du disque",
+       "id": "6AP-math-4"
+      },
+      {
+       "t": "مساحة الأشكال المركبة",
+       "f": "Aire de figures composées",
+       "id": "6AP-math-p12"
+      },
+      {
+       "t": "حجم المكعب ومتوازي المستطيلات",
+       "f": "Volume du cube et du pavé droit",
+       "id": "6AP-math-o18"
+      },
+      {
+       "t": "حجم الموشور القائم والأسطوانة القائمة",
+       "f": "Volume du prisme droit et du cylindre",
+       "id": "6AP-math-o16"
+      },
+      {
+       "t": "التعابير الرياضياتية",
+       "f": "Les expressions mathématiques",
+       "id": "6AP-math-p13"
+      },
+      {
+       "t": "النسبة والنسب المتكافئة",
+       "f": "Rapports et rapports équivalents",
+       "id": "6AP-math-p14"
+      },
+      {
+       "t": "الرجوع إلى الوحدة",
+       "f": "Le retour à l’unité",
+       "id": "6AP-math-p15"
+      },
+      {
+       "t": "مخطط فين",
+       "f": "Le diagramme de Venn",
+       "id": "6AP-math-p16"
+      }
+     ]
+    },
+    {
+     "u": "المرحلة 4 (الأسدوس الثاني)",
+     "l": [
+      {
+       "t": "التناسبية: الجدول والمبيان",
+       "f": "Proportionnalité : tableau et graphique",
+       "id": "6AP-math-p17"
+      },
+      {
+       "t": "الرابع المتناسب والقاعدة الثلاثية",
+       "f": "Quatrième proportionnelle et règle de trois",
+       "id": "6AP-math-p18"
+      },
+      {
+       "t": "النسبة المئوية",
+       "f": "Les pourcentages",
+       "id": "6AP-math-1"
+      },
+      {
+       "t": "السرعة المتوسطة",
+       "f": "La vitesse moyenne",
+       "id": "6AP-math-5"
+      },
+      {
+       "t": "سلم التصاميم والخرائط",
+       "f": "L’échelle des plans et des cartes",
+       "id": "6AP-math-3"
+      },
+      {
+       "t": "تكبير وتصغير الأشكال",
+       "f": "Agrandir et réduire des figures",
+       "id": "6AP-math-o15"
+      },
+      {
+       "t": "المبيان الخطي والمخطط الدائري",
+       "f": "Graphique linéaire et diagramme circulaire",
+       "id": "6AP-math-o23"
+      }
+     ]
+    },
+    {
+     "u": "المرحلة 5 (الأسدوس الثاني)",
+     "l": [
+      {
+       "t": "إنشاءات هندسية",
+       "f": "Constructions géométriques",
+       "id": "6AP-math-o11"
+      },
+      {
+       "t": "الأعداد الستينية: الجمع والطرح وحساب المدة",
+       "f": "Nombres sexagésimaux : addition, soustraction et durées",
+       "id": "6AP-math-o14"
+      },
+      {
+       "t": "المعدل الحسابي",
+       "f": "La moyenne arithmétique",
+       "id": "6AP-math-p19"
+      }
+     ]
+    }
+   ]
+  },
+  "eveil": {
+   "conf": "medium",
+   "units": [
+    {
+     "u": "المرحلة 1 (الأسدوس الأول)",
+     "l": [
+      {
+       "t": "ما المقصود بالحساسية الشعورية؟",
+       "f": "La sensibilité consciente",
+       "id": "6AP-eveil-o17"
+      },
+      {
+       "t": "ما هي مكونات الجهاز العصبي؟",
+       "f": "Les composants du système nerveux",
+       "id": "6AP-eveil-p1"
+      },
+      {
+       "t": "ما هي الحركات الانعكاسية؟",
+       "f": "Les mouvements réflexes",
+       "id": "6AP-eveil-p2"
+      },
+      {
+       "t": "ما المقصود بالتحركية الإرادية؟",
+       "f": "La motricité volontaire",
+       "id": "6AP-eveil-o18"
+      },
+      {
+       "t": "كيف أحافظ على جهازي العصبي؟",
+       "f": "Préserver mon système nerveux",
+       "id": "6AP-eveil-o19"
+      },
+      {
+       "t": "كيف أقي نفسي من سوء التغذية؟",
+       "f": "Se protéger de la malnutrition",
+       "id": "6AP-eveil-o20"
+      },
+      {
+       "t": "التغيرات الفيزيائية وآثارها",
+       "f": "Les changements physiques et leurs effets",
+       "id": "6AP-eveil-o7"
+      },
+      {
+       "t": "التغيرات الكيميائية وآثارها",
+       "f": "Les changements chimiques et leurs effets",
+       "id": "6AP-eveil-p3"
+      }
+     ]
+    },
+    {
+     "u": "المرحلة 2 (الأسدوس الأول)",
+     "l": [
+      {
+       "t": "مم يتكون الهواء؟",
+       "f": "La composition de l’air",
+       "id": "6AP-eveil-o5"
+      },
+      {
+       "t": "ما هي الخاصيات الفيزيائية للهواء؟",
+       "f": "Les propriétés physiques de l’air",
+       "id": "6AP-eveil-p4"
+      },
+      {
+       "t": "كيف يحدث الاحتراق؟",
+       "f": "Comment se produit la combustion ?",
+       "id": "6AP-eveil-o6"
+      },
+      {
+       "t": "كيف نتجنب أخطار الاحتراق والاختناق؟",
+       "f": "Éviter les dangers de la combustion et de l’asphyxie",
+       "id": "6AP-eveil-p5"
+      },
+      {
+       "t": "مم يتكون الوسط الطبيعي؟",
+       "f": "De quoi se compose le milieu naturel ?",
+       "id": "6AP-eveil-o8"
+      },
+      {
+       "t": "ما أنواع العلاقات بين الكائنات الحية؟",
+       "f": "Les relations entre les êtres vivants",
+       "id": "6AP-eveil-o9"
+      },
+      {
+       "t": "هل يمكن أن يختل التوازن البيئي؟",
+       "f": "La rupture de l’équilibre écologique",
+       "id": "6AP-eveil-o10"
+      },
+      {
+       "t": "كيف نحافظ على التوازن البيئي؟",
+       "f": "Préserver l’équilibre écologique",
+       "id": "6AP-eveil-p6"
+      }
+     ]
+    },
+    {
+     "u": "المرحلة 3 (الأسدوس الثاني)",
+     "l": [
+      {
+       "t": "ما هي الأعضاء التناسلية الذكرية والأنثوية؟",
+       "f": "Les organes reproducteurs masculins et féminins",
+       "id": "6AP-eveil-o22"
+      },
+      {
+       "t": "ما هي علامات البلوغ عند الإنسان؟",
+       "f": "Les signes de la puberté",
+       "id": "6AP-eveil-p7"
+      },
+      {
+       "t": "ما هي الدورة الشهرية؟",
+       "f": "Le cycle menstruel",
+       "id": "6AP-eveil-p8"
+      },
+      {
+       "t": "كيف أحافظ على نظافة الجهاز التناسلي ووقايته؟",
+       "f": "Hygiène et protection de l’appareil reproducteur",
+       "id": "6AP-eveil-p9"
+      },
+      {
+       "t": "كيف يتم الإخصاب عند الإنسان؟",
+       "f": "La fécondation chez l’être humain",
+       "id": "6AP-eveil-o21"
+      },
+      {
+       "t": "كيف ينمو الجنين خلال الحمل؟",
+       "f": "Le développement du fœtus pendant la grossesse",
+       "id": "6AP-eveil-p10"
+      },
+      {
+       "t": "كيف يرتبط الجنين بأمه؟",
+       "f": "Les liens entre la mère et le fœtus",
+       "id": "6AP-eveil-p11"
+      },
+      {
+       "t": "ما مراحل الولادة وسبل وقاية الأم والجنين؟",
+       "f": "L’accouchement et la protection de la mère et du bébé",
+       "id": "6AP-eveil-o23"
+      }
+     ]
+    },
+    {
+     "u": "المرحلة 4 (الأسدوس الثاني)",
+     "l": [
+      {
+       "t": "كيف تنتج الطاقة الكهربائية؟",
+       "f": "La production de l’énergie électrique",
+       "id": "6AP-eveil-o1"
+      },
+      {
+       "t": "كيف نستعمل الطاقة الكهربائية ونرشد استهلاكها؟",
+       "f": "Utiliser et économiser l’énergie électrique",
+       "id": "6AP-eveil-o2"
+      },
+      {
+       "t": "كيف تسهل الرافعة رفع الأجسام؟",
+       "f": "Comment un levier facilite le soulèvement des objets",
+       "id": "6AP-eveil-o3"
+      },
+      {
+       "t": "ما أنواع الرافعات وأهميتها؟",
+       "f": "Les types de leviers et leur importance",
+       "id": "6AP-eveil-o4"
+      },
+      {
+       "t": "الاحترار المناخي",
+       "f": "Le réchauffement climatique",
+       "id": "6AP-eveil-o16"
+      }
+     ]
+    },
+    {
+     "u": "المرحلة 5 (الأسدوس الثاني)",
+     "l": [
+      {
+       "t": "ما أهمية البحار والمحيطات؟",
+       "f": "L’importance des mers et des océans",
+       "id": "6AP-eveil-p12"
+      },
+      {
+       "t": "ما الخصائص الطبيعية للبحار والمحيطات؟",
+       "f": "Les caractéristiques naturelles des mers et des océans",
+       "id": "6AP-eveil-p13"
+      },
+      {
+       "t": "ما الذي يهدد التنوع البيولوجي البحري؟",
+       "f": "Les menaces sur la biodiversité marine",
+       "id": "6AP-eveil-o11"
+      },
+      {
+       "t": "ما هي الصخور والمعادن؟",
+       "f": "Les roches et les minéraux",
+       "id": "6AP-eveil-o13"
+      },
+      {
+       "t": "ما خصائص الصخور والمعادن؟",
+       "f": "Les caractéristiques des roches et des minéraux",
+       "id": "6AP-eveil-p14"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "3AP": {
+  "eveil": {
+   "conf": "low",
+   "units": [
+    {
+     "u": "الوحدة 1 / صحة الإنسان: التنفس والتغذية (الأسدوس الأول)",
+     "l": [
+      {
+       "t": "كيف أتنفس؟ الشهيق والزفير",
+       "f": "La respiration : inspiration et expiration",
+       "id": "3AP-eveil-o4"
+      },
+      {
+       "t": "مسار الهواء في الجهاز التنفسي",
+       "f": "Le trajet de l’air dans l’appareil respiratoire",
+       "id": "3AP-eveil-p3"
+      },
+      {
+       "t": "كيف أحافظ على جهازي التنفسي؟",
+       "f": "Protéger mon appareil respiratoire",
+       "id": "3AP-eveil-p6"
+      },
+      {
+       "t": "المجموعات الغذائية والوجبة المتوازنة",
+       "f": "Les groupes d’aliments et le repas équilibré",
+       "id": "3AP-eveil-o2"
+      },
+      {
+       "t": "حاجات الجسم من الأغذية",
+       "f": "Les besoins du corps en aliments",
+       "id": "3AP-eveil-p4"
+      },
+      {
+       "t": "حفظ الأغذية ونظافتها",
+       "f": "Conserver les aliments et respecter l’hygiène",
+       "id": "3AP-eveil-p31"
+      }
+     ]
+    },
+    {
+     "u": "الوحدة 2 / صحة الإنسان: الحركة (الأسدوس الأول)",
+     "l": [
+      {
+       "t": "كيف يتحرك جسمي؟",
+       "f": "Comment mon corps bouge",
+       "id": "3AP-eveil-o5"
+      },
+      {
+       "t": "الهيكل العظمي والعضلات",
+       "f": "Le squelette et les muscles",
+       "id": "3AP-eveil-3"
+      },
+      {
+       "t": "كيف أحافظ على سلامة عظامي وعضلاتي؟",
+       "f": "Protéger mes os et mes muscles",
+       "id": "3AP-eveil-p32"
+      }
+     ]
+    },
+    {
+     "u": "الوحدة 3 / مظاهر الحياة عند الحيوانات والنباتات (الأسدوس الأول)",
+     "l": [
+      {
+       "t": "خصائص الكائنات الحية",
+       "f": "Les caractéristiques des êtres vivants",
+       "id": "3AP-eveil-p1"
+      },
+      {
+       "t": "التكاثر: الحيوانات البيوضة والحيوانات الولودة",
+       "f": "La reproduction : ovipares et vivipares",
+       "id": "3AP-eveil-o3"
+      },
+      {
+       "t": "مراحل نمو حيوان",
+       "f": "Les étapes de la croissance d’un animal",
+       "id": "3AP-eveil-p8"
+      },
+      {
+       "t": "أوساط عيش الحيوانات",
+       "f": "Les milieux de vie des animaux",
+       "id": "3AP-eveil-p9"
+      },
+      {
+       "t": "السلسلة الغذائية",
+       "f": "La chaîne alimentaire",
+       "id": "3AP-eveil-p33"
+      },
+      {
+       "t": "إنبات البذور",
+       "f": "La germination des graines",
+       "id": "3AP-eveil-p34"
+      },
+      {
+       "t": "دورة حياة نبتة زهرية",
+       "f": "Le cycle de vie d’une plante à fleurs",
+       "id": "3AP-eveil-p11"
+      },
+      {
+       "t": "حاجات النباتات",
+       "f": "Les besoins des plantes",
+       "id": "3AP-eveil-p12"
+      }
+     ]
+    },
+    {
+     "u": "الوحدة 4 / خاصيات المادة والحرارة (الأسدوس الثاني)",
+     "l": [
+      {
+       "t": "خاصيات الأجسام والمواد",
+       "f": "Les propriétés des objets et des matériaux",
+       "id": "3AP-eveil-o6"
+      },
+      {
+       "t": "الأجسام التي تطفو والأجسام التي تغوص",
+       "f": "Les objets qui flottent et ceux qui coulent",
+       "id": "3AP-eveil-p35"
+      },
+      {
+       "t": "الحالات الثلاث للماء وتغيراتها",
+       "f": "Les trois états de l’eau et leurs changements",
+       "id": "3AP-eveil-1"
+      },
+      {
+       "t": "خاصيات الهواء",
+       "f": "Les propriétés de l’air",
+       "id": "3AP-eveil-p13"
+      },
+      {
+       "t": "الخلائط وفصل مكوناتها",
+       "f": "Les mélanges et la séparation de leurs constituants",
+       "id": "3AP-eveil-p17"
+      },
+      {
+       "t": "درجة الحرارة وقياسها بالمحرار",
+       "f": "La température et le thermomètre",
+       "id": "3AP-eveil-o7"
+      },
+      {
+       "t": "انتقال الحرارة",
+       "f": "Le transfert de chaleur",
+       "id": "3AP-eveil-p19"
+      }
+     ]
+    },
+    {
+     "u": "الوحدة 5 / الطاقة: الكهرباء والضوء (الأسدوس الثاني)",
+     "l": [
+      {
+       "t": "الدارة الكهربائية البسيطة",
+       "f": "Le circuit électrique simple",
+       "id": "3AP-eveil-o1"
+      },
+      {
+       "t": "الأجسام الموصلة والأجسام العازلة للكهرباء",
+       "f": "Conducteurs et isolants électriques",
+       "id": "3AP-eveil-p36"
+      },
+      {
+       "t": "الوقاية من أخطار الكهرباء",
+       "f": "Se protéger des dangers de l’électricité",
+       "id": "3AP-eveil-p37"
+      },
+      {
+       "t": "مصادر الضوء",
+       "f": "Les sources de lumière",
+       "id": "3AP-eveil-2"
+      },
+      {
+       "t": "انتشار الضوء: الأجسام الشفافة والمعتمة",
+       "f": "La propagation de la lumière : objets transparents et opaques",
+       "id": "3AP-eveil-p38"
+      },
+      {
+       "t": "كيف يتكون الظل؟",
+       "f": "La formation de l’ombre",
+       "id": "3AP-eveil-p21"
+      }
+     ]
+    },
+    {
+     "u": "الوحدة 6 / القوى والأرض في الفضاء (الأسدوس الثاني)",
+     "l": [
+      {
+       "t": "مفعول القوى على الأجسام",
+       "f": "L’effet des forces sur les objets",
+       "id": "3AP-eveil-p16"
+      },
+      {
+       "t": "المغناطيس والأجسام التي يجذبها",
+       "f": "L’aimant et les objets qu’il attire",
+       "id": "3AP-eveil-p23"
+      },
+      {
+       "t": "تعاقب الليل والنهار",
+       "f": "La succession du jour et de la nuit",
+       "id": "3AP-eveil-p39"
+      },
+      {
+       "t": "الطقس وقياس عناصره",
+       "f": "Le temps qu’il fait et ses mesures",
+       "id": "3AP-eveil-p27"
+      }
+     ]
+    }
+   ]
+  },
+  "math": {
+   "conf": "low",
+   "units": [
+    {
+     "u": "Unité 1 (semestre 1)",
+     "l": [
+      {
+       "t": "الأعداد من 0 إلى 999: قراءة وكتابة ومقارنة وترتيب",
+       "f": "Les nombres de 0 à 999",
+       "id": "3AP-math-o1"
+      },
+      {
+       "t": "الجمع والطرح في نطاق الأعداد من 0 إلى 999",
+       "f": "Addition et soustraction jusqu’à 999",
+       "id": "3AP-math-o2"
+      },
+      {
+       "t": "جداول الضرب",
+       "f": "Les tables de multiplication",
+       "id": "3AP-math-1"
+      },
+      {
+       "t": "الأشكال الهندسية: التوازي والتعامد",
+       "f": "Parallélisme et perpendicularité",
+       "id": "3AP-math-o3"
+      }
+     ]
+    },
+    {
+     "u": "Unité 2 (semestre 1)",
+     "l": [
+      {
+       "t": "الأعداد من 0 إلى 9999: قراءة وكتابة وتفكيك",
+       "f": "Les nombres de 0 à 9 999 : lire, écrire, décomposer",
+       "id": "3AP-math-2"
+      },
+      {
+       "t": "مقارنة وترتيب الأعداد من 0 إلى 9999",
+       "f": "Comparer et ranger les nombres de 0 à 9 999",
+       "id": "3AP-math-p1"
+      },
+      {
+       "t": "التقنية الاعتيادية للجمع (0 إلى 9999)",
+       "f": "Technique de l’addition jusqu’à 9 999",
+       "id": "3AP-math-o4"
+      },
+      {
+       "t": "التقنية الاعتيادية للطرح (0 إلى 9999)",
+       "f": "Technique de la soustraction jusqu’à 9 999",
+       "id": "3AP-math-o5"
+      },
+      {
+       "t": "مسائل الجمع والطرح",
+       "f": "Problèmes d’addition et de soustraction",
+       "id": "3AP-math-p2"
+      },
+      {
+       "t": "الزوايا",
+       "f": "Les angles",
+       "id": "3AP-math-4"
+      }
+     ]
+    },
+    {
+     "u": "Unité 3 (semestre 1)",
+     "l": [
+      {
+       "t": "قياس الأطوال: أجزاء ومضاعفات المتر",
+       "f": "Longueurs : multiples et sous-multiples du mètre",
+       "id": "3AP-math-o6"
+      },
+      {
+       "t": "القسمة: تقديم",
+       "f": "La division : introduction",
+       "id": "3AP-math-3"
+      },
+      {
+       "t": "القسمة: حساب الخارج المضبوط",
+       "f": "Division : quotient exact",
+       "id": "3AP-math-o7"
+      },
+      {
+       "t": "الضرب في عدد من رقم واحد",
+       "f": "Multiplier par un nombre à un chiffre",
+       "id": "3AP-math-o8"
+      },
+      {
+       "t": "الضرب في عدد من رقمين",
+       "f": "Multiplier par un nombre à deux chiffres",
+       "id": "3AP-math-o9"
+      }
+     ]
+    },
+    {
+     "u": "Unité 4 (semestre 2)",
+     "l": [
+      {
+       "t": "الأعداد الكسرية: تقديم، قراءة وكتابة",
+       "f": "Les fractions : introduction",
+       "id": "3AP-math-o10"
+      },
+      {
+       "t": "الأعداد الكسرية: مقارنة وترتيب",
+       "f": "Comparer et ranger des fractions",
+       "id": "3AP-math-o11"
+      },
+      {
+       "t": "جمع الأعداد الكسرية",
+       "f": "Additionner des fractions",
+       "id": "3AP-math-o12"
+      },
+      {
+       "t": "قياس الكتل: أجزاء الكيلوغرام",
+       "f": "Masses : le kilogramme et ses sous-multiples",
+       "id": "3AP-math-6"
+      },
+      {
+       "t": "المربع والمستطيل: خاصيات وإنشاء",
+       "f": "Carré et rectangle : propriétés et construction",
+       "id": "3AP-math-p5"
+      }
+     ]
+    },
+    {
+     "u": "Unité 5 (semestre 2)",
+     "l": [
+      {
+       "t": "التماثل المحوري",
+       "f": "La symétrie axiale",
+       "id": "3AP-math-o13"
+      },
+      {
+       "t": "تنظيم وعرض البيانات",
+       "f": "Organiser et présenter des données",
+       "id": "3AP-math-o14"
+      },
+      {
+       "t": "طرح الأعداد الكسرية",
+       "f": "Soustraire des fractions",
+       "id": "3AP-math-o15"
+      },
+      {
+       "t": "المثلثات: تصنيف وإنشاء",
+       "f": "Les triangles : classer et construire",
+       "id": "3AP-math-o16"
+      },
+      {
+       "t": "المجسمات وخاصياتها",
+       "f": "Les solides",
+       "id": "3AP-math-o17"
+      },
+      {
+       "t": "القرص والكرة والدائرة",
+       "f": "Cercle, disque et sphère",
+       "id": "3AP-math-o18"
+      },
+      {
+       "t": "محيط المربع والمستطيل والمثلث",
+       "f": "Périmètre du carré, du rectangle et du triangle",
+       "id": "3AP-math-5"
+      },
+      {
+       "t": "قياس الزمن",
+       "f": "Mesurer le temps",
+       "id": "3AP-math-o19"
+      }
+     ]
+    },
+    {
+     "u": "Unité 6 (semestre 2)",
+     "l": [
+      {
+       "t": "القسمة على عدد من رقم واحد",
+       "f": "Diviser par un nombre à un chiffre",
+       "id": "3AP-math-o20"
+      },
+      {
+       "t": "مسائل القسمة",
+       "f": "Problèmes de division",
+       "id": "3AP-math-p9"
+      },
+      {
+       "t": "قياس السعة",
+       "f": "Mesurer des capacités",
+       "id": "3AP-math-o21"
+      },
+      {
+       "t": "نحو التناسبية: العلاقات العددية",
+       "f": "Vers la proportionnalité : relations numériques",
+       "id": "3AP-math-o22"
+      },
+      {
+       "t": "تقديم التناسبية: جدول أعداد متناسبة",
+       "f": "Tableau de proportionnalité",
+       "id": "3AP-math-o23"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

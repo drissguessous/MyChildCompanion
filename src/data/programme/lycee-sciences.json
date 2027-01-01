@@ -1,0 +1,2258 @@
+{
+ "1BAC": {
+  "pc": {
+   "conf": "medium",
+   "units": [
+    {
+     "u": "Semestre 1 / Physique – Travail mécanique et énergie",
+     "l": [
+      {
+       "t": "دوران جسم صلب غير قابل للتشويه حول محور ثابت: الأفصول الزاوي والسرعة الزاوية",
+       "f": "Rotation d'un solide autour d'un axe fixe : abscisse angulaire et vitesse angulaire",
+       "id": "1BAC-pc-o1"
+      },
+      {
+       "t": "حركة الدوران المنتظم: المعادلة الزمنية والدور والتردد",
+       "f": "Rotation uniforme : équation horaire, période et fréquence",
+       "id": "1BAC-pc-g1"
+      },
+      {
+       "t": "شغل قوة ثابتة ومجموعة قوى أثناء إزاحة",
+       "f": "Travail d'une force constante et d'un ensemble de forces en translation",
+       "id": "1BAC-pc-o2"
+      },
+      {
+       "t": "شغل وزن جسم",
+       "f": "Travail du poids d'un corps",
+       "id": "1BAC-pc-g2"
+      },
+      {
+       "t": "شغل قوة عزمها ثابت وشغل مزدوجة بالنسبة لمحور ثابت",
+       "f": "Travail d'une force de moment constant et d'un couple en rotation",
+       "id": "1BAC-pc-g3"
+      },
+      {
+       "t": "قدرة قوة: القدرة المتوسطة والقدرة اللحظية",
+       "f": "Puissance d'une force : puissance moyenne et puissance instantanée",
+       "id": "1BAC-pc-g4"
+      },
+      {
+       "t": "الطاقة الحركية لجسم صلب في إزاحة ومبرهنة الطاقة الحركية",
+       "f": "Énergie cinétique d'un solide en translation et théorème de l'énergie cinétique",
+       "id": "1BAC-pc-1"
+      },
+      {
+       "t": "عزم القصور والطاقة الحركية لجسم صلب في دوران حول محور ثابت",
+       "f": "Moment d'inertie et énergie cinétique d'un solide en rotation",
+       "id": "1BAC-pc-g5"
+      },
+      {
+       "t": "طاقة الوضع الثقالية وعلاقتها بشغل الوزن",
+       "f": "Énergie potentielle de pesanteur et travail du poids",
+       "id": "1BAC-pc-2"
+      },
+      {
+       "t": "الطاقة الميكانيكية وانحفاظها",
+       "f": "Énergie mécanique d'un solide et sa conservation",
+       "id": "1BAC-pc-g6"
+      },
+      {
+       "t": "عدم انحفاظ الطاقة الميكانيكية: تأثير الاحتكاكات",
+       "f": "Non-conservation de l'énergie mécanique : effet des frottements",
+       "id": "1BAC-pc-g7"
+      }
+     ]
+    },
+    {
+     "u": "Semestre 1 / Chimie – Mesure en chimie",
+     "l": [
+      {
+       "t": "أهمية القياس في الكيمياء",
+       "f": "Importance de la mesure en chimie",
+       "id": "1BAC-pc-o3"
+      },
+      {
+       "t": "كمية مادة الأجسام الصلبة والسائلة: الكتلة والحجم والكثافة",
+       "f": "Quantité de matière des solides et des liquides : masse, volume et densité",
+       "id": "1BAC-pc-o4"
+      },
+      {
+       "t": "كمية مادة الغازات: معادلة الحالة للغازات الكاملة والحجم المولي",
+       "f": "Quantité de matière des gaz : équation d'état du gaz parfait et volume molaire",
+       "id": "1BAC-pc-g8"
+      },
+      {
+       "t": "المحاليل الإلكتروليتية: الجزيئة القطبية وذوبان مركب في الماء",
+       "f": "Solutions électrolytiques : molécule polaire et dissolution dans l'eau",
+       "id": "1BAC-pc-o5"
+      },
+      {
+       "t": "التركيز المولي للمذاب والتراكيز المولية الفعلية للأيونات",
+       "f": "Concentration molaire en soluté apporté et concentrations effectives des ions",
+       "id": "1BAC-pc-g9"
+      },
+      {
+       "t": "تتبع تحول كيميائي: التقدم والجدول الوصفي",
+       "f": "Suivi d'une transformation chimique : avancement et tableau d'avancement",
+       "id": "1BAC-pc-o6"
+      },
+      {
+       "t": "المتفاعل المحد وحصيلة المادة",
+       "f": "Réactif limitant et bilan de matière",
+       "id": "1BAC-pc-g10"
+      },
+      {
+       "t": "تتبع تحول كيميائي بقياس ضغط أو حجم غاز",
+       "f": "Suivi d'une transformation par mesure de la pression ou du volume d'un gaz",
+       "id": "1BAC-pc-g11"
+      },
+      {
+       "t": "مواصلة محلول إلكتروليتي وقياسها",
+       "f": "Conductance d'une solution électrolytique et sa mesure",
+       "id": "1BAC-pc-o7"
+      },
+      {
+       "t": "الموصلية والموصلية المولية الأيونية",
+       "f": "Conductivité et conductivités molaires ioniques",
+       "id": "1BAC-pc-g12"
+      },
+      {
+       "t": "تحديد كمية المادة بقياس المواصلة: منحنى التدريج",
+       "f": "Détermination d'une quantité de matière par conductimétrie : courbe d'étalonnage",
+       "id": "1BAC-pc-g13"
+      },
+      {
+       "t": "التفاعلات الحمضية القاعدية: الحمض والقاعدة والمزدوجة قاعدة/حمض",
+       "f": "Réactions acido-basiques : acide, base et couple acide/base",
+       "id": "1BAC-pc-o8"
+      },
+      {
+       "t": "كتابة معادلة تفاعل حمض-قاعدة والأمفوليت",
+       "f": "Équation d'une réaction acido-basique et ampholytes",
+       "id": "1BAC-pc-g14"
+      },
+      {
+       "t": "تفاعلات الأكسدة والاختزال: المؤكسد والمختزل والمزدوجة مختزل/مؤكسد",
+       "f": "Réactions d'oxydo-réduction : oxydant, réducteur et couple ox/red",
+       "id": "1BAC-pc-3"
+      },
+      {
+       "t": "موازنة أنصاف المعادلات ومعادلة تفاعل أكسدة-اختزال",
+       "f": "Équilibrer les demi-équations et l'équation d'une réaction d'oxydo-réduction",
+       "id": "1BAC-pc-g15"
+      },
+      {
+       "t": "المعايرة المباشرة: المبدأ والتكافؤ",
+       "f": "Dosages directs : principe et équivalence",
+       "id": "1BAC-pc-o9"
+      },
+      {
+       "t": "المعايرة بقياس المواصلة",
+       "f": "Dosage conductimétrique",
+       "id": "1BAC-pc-g16"
+      },
+      {
+       "t": "المعايرة اللونية: تفاعل أكسدة-اختزال",
+       "f": "Dosage colorimétrique par une réaction d'oxydo-réduction",
+       "id": "1BAC-pc-g17"
+      }
+     ]
+    },
+    {
+     "u": "Semestre 2 / Physique – Électricité",
+     "l": [
+      {
+       "t": "انتقال الطاقة على مستوى مستقبل: الطاقة والقدرة الكهربائيتان",
+       "f": "Transfert d'énergie au niveau d'un récepteur : énergie et puissance électriques",
+       "id": "1BAC-pc-o10"
+      },
+      {
+       "t": "مفعول جول وقانونه",
+       "f": "Effet Joule et loi de Joule",
+       "id": "1BAC-pc-g18"
+      },
+      {
+       "t": "انتقال الطاقة على مستوى مولد",
+       "f": "Transfert d'énergie au niveau d'un générateur",
+       "id": "1BAC-pc-g19"
+      },
+      {
+       "t": "التصرف العام لدارة كهربائية: توزيع الطاقة وقانون بويي",
+       "f": "Comportement global d'un circuit : bilan énergétique et loi de Pouillet",
+       "id": "1BAC-pc-o11"
+      },
+      {
+       "t": "مردود المولد والمستقبل والمردود الكلي للدارة",
+       "f": "Rendement d'un générateur, d'un récepteur et rendement global du circuit",
+       "id": "1BAC-pc-g20"
+      },
+      {
+       "t": "العوامل المؤثرة على الطاقة الممنوحة من طرف المولد",
+       "f": "Facteurs influant sur l'énergie fournie par le générateur",
+       "id": "1BAC-pc-g21"
+      },
+      {
+       "t": "المجال المغنطيسي: الإبراز ومتجهة المجال",
+       "f": "Le champ magnétique : mise en évidence et vecteur champ",
+       "id": "1BAC-pc-o12"
+      },
+      {
+       "t": "خطوط المجال والطيف المغنطيسي والمجال المغنطيسي الأرضي",
+       "f": "Lignes de champ, spectre magnétique et champ magnétique terrestre",
+       "id": "1BAC-pc-g22"
+      },
+      {
+       "t": "المجال المغنطيسي المحدث من طرف تيار مستقيمي",
+       "f": "Champ magnétique créé par un courant rectiligne",
+       "id": "1BAC-pc-o13"
+      },
+      {
+       "t": "المجال المغنطيسي المحدث من طرف وشيعة مسطحة وملف لولبي",
+       "f": "Champ magnétique créé par une bobine plate et par un solénoïde",
+       "id": "1BAC-pc-g23"
+      },
+      {
+       "t": "القوى الكهرمغنطيسية: قانون لابلاص",
+       "f": "Les forces électromagnétiques : loi de Laplace",
+       "id": "1BAC-pc-o14"
+      },
+      {
+       "t": "تطبيقات قانون لابلاص: مكبر الصوت والمحرك الكهربائي",
+       "f": "Applications de la loi de Laplace : haut-parleur et moteur à courant continu",
+       "id": "1BAC-pc-g24"
+      },
+      {
+       "t": "المزاوجة الكهرميكانيكية",
+       "f": "Couplage électromécanique",
+       "id": "1BAC-pc-g25"
+      }
+     ]
+    },
+    {
+     "u": "Semestre 2 / Chimie – Chimie organique",
+     "l": [
+      {
+       "t": "توسع الكيمياء العضوية",
+       "f": "Expansion de la chimie organique",
+       "id": "1BAC-pc-o15"
+      },
+      {
+       "t": "الجزيئات العضوية والهياكل الكربونية: الصيغ والتمثيلات",
+       "f": "Molécules organiques et squelettes carbonés : formules et représentations",
+       "id": "1BAC-pc-o16"
+      },
+      {
+       "t": "الألكانات: التسمية والتماكب",
+       "f": "Les alcanes : nomenclature et isomérie",
+       "id": "1BAC-pc-g26"
+      },
+      {
+       "t": "الألكينات: التسمية والتماكب Z/E",
+       "f": "Les alcènes : nomenclature et isomérie Z/E",
+       "id": "1BAC-pc-g27"
+      },
+      {
+       "t": "تأثير الهيكل الكربوني على الخاصيات الفيزيائية والتقطير المجزأ",
+       "f": "Influence du squelette carboné sur les propriétés physiques et distillation fractionnée",
+       "id": "1BAC-pc-g28"
+      },
+      {
+       "t": "تغيير الهيكل الكربوني: التكسير وإعادة التشكيل",
+       "f": "Modification du squelette carboné : craquage et reformage",
+       "id": "1BAC-pc-o17"
+      },
+      {
+       "t": "تفاعلات الإضافة على الألكينات والبلمرة",
+       "f": "Additions sur les alcènes et polymérisation",
+       "id": "1BAC-pc-g29"
+      },
+      {
+       "t": "المجموعات المميزة في الكيمياء العضوية: الأمينات والمركبات الهالوجينية والكحولات",
+       "f": "Groupes caractéristiques : amines, composés halogénés et alcools",
+       "id": "1BAC-pc-o18"
+      },
+      {
+       "t": "الألدهيدات والسيتونات والأحماض الكربوكسيلية: التسمية والتعرف",
+       "f": "Aldéhydes, cétones et acides carboxyliques : nomenclature et identification",
+       "id": "1BAC-pc-g30"
+      },
+      {
+       "t": "الكحولات: الأصناف والتسمية",
+       "f": "Les alcools : classes et nomenclature",
+       "id": "1BAC-pc-o19"
+      },
+      {
+       "t": "الأكسدة المعتدلة للكحولات",
+       "f": "Oxydation ménagée des alcools",
+       "id": "1BAC-pc-g31"
+      },
+      {
+       "t": "إزالة الماء والاستبدال والمرور من مجموعة مميزة إلى أخرى",
+       "f": "Déshydratation, substitution et passage d'un groupe caractéristique à un autre",
+       "id": "1BAC-pc-g32"
+      }
+     ]
+    },
+    {
+     "u": "Semestre 2 / Physique – Optique",
+     "l": [
+      {
+       "t": "شروط قابلية رؤية شيء",
+       "f": "Conditions de visibilité d'un objet",
+       "id": "1BAC-pc-o20"
+      },
+      {
+       "t": "الصورة المحصل عليها بواسطة مرآة مستوية",
+       "f": "Image formée par un miroir plan",
+       "id": "1BAC-pc-o21"
+      },
+      {
+       "t": "العدسة الرقيقة المجمعة: المميزات والإنشاء الهندسي للصور",
+       "f": "Lentille mince convergente : caractéristiques et construction des images",
+       "id": "1BAC-pc-o22"
+      },
+      {
+       "t": "علاقتا التوافق والتكبير",
+       "f": "Relations de conjugaison et de grandissement",
+       "id": "1BAC-pc-g33"
+      },
+      {
+       "t": "المكبرة",
+       "f": "Quelques appareils optiques : la loupe",
+       "id": "1BAC-pc-o23"
+      },
+      {
+       "t": "المجهر",
+       "f": "Quelques appareils optiques : le microscope",
+       "id": "1BAC-pc-g34"
+      }
+     ]
+    }
+   ]
+  },
+  "svt": {
+   "conf": "medium",
+   "units": [
+    {
+     "u": "Semestre 1 / Unité 1 : Les phénomènes géologiques externes",
+     "l": [
+      {
+       "t": "الدراسة الحبيبية للرواسب: الغربلة ومنحنيات التوزيع",
+       "f": "Étude granulométrique des sédiments : tamisage et courbes de fréquence",
+       "id": "1BAC-svt-o2"
+      },
+      {
+       "t": "الدراسة المورفوسكوبية لحبات المرو",
+       "f": "Étude morphoscopique des grains de quartz",
+       "id": "1BAC-svt-g1"
+      },
+      {
+       "t": "الأشكال الرسوبية: شواهد ديناميكية الترسيب",
+       "f": "Les figures sédimentaires, témoins de la dynamique de dépôt",
+       "id": "1BAC-svt-g2"
+      },
+      {
+       "t": "عوامل نقل وترسب الرواسب: منحنى هيولستروم",
+       "f": "Transport et dépôt des sédiments : diagramme de Hjulström",
+       "id": "1BAC-svt-g3"
+      },
+      {
+       "t": "أوساط الترسيب القارية والبينية والبحرية",
+       "f": "Les milieux de sédimentation continentaux, intermédiaires et marins",
+       "id": "1BAC-svt-g4"
+      },
+      {
+       "t": "إنجاز الخريطة الجغرافية القديمة لمنطقة",
+       "f": "Réalisation de la carte paléogéographique d'une région",
+       "id": "1BAC-svt-o1"
+      },
+      {
+       "t": "مبادئ الاستراتيغرافيا والتأريخ النسبي",
+       "f": "Les principes stratigraphiques et la datation relative",
+       "id": "1BAC-svt-g5"
+      },
+      {
+       "t": "المستحاثات الاستراتيغرافية ومستحاثات السحنة",
+       "f": "Fossiles stratigraphiques et fossiles de faciès",
+       "id": "1BAC-svt-g6"
+      },
+      {
+       "t": "السلم الاستراتيغرافي: الدورة الرسوبية والانقطاعات",
+       "f": "L'échelle stratigraphique : cycle sédimentaire et discontinuités",
+       "id": "1BAC-svt-g7"
+      },
+      {
+       "t": "الخريطة الجيولوجية: القراءة والاستغلال",
+       "f": "La carte géologique : lecture et exploitation",
+       "id": "1BAC-svt-g8"
+      },
+      {
+       "t": "المقطع الجيولوجي",
+       "f": "La coupe géologique",
+       "id": "1BAC-svt-g9"
+      },
+      {
+       "t": "استرداد التاريخ الجيولوجي لمنطقة رسوبية",
+       "f": "Reconstitution de l'histoire géologique d'une région sédimentaire",
+       "id": "1BAC-svt-o3"
+      }
+     ]
+    },
+    {
+     "u": "Semestre 1 / Unité 2 : Production de la matière organique et flux d'énergie",
+     "l": [
+      {
+       "t": "امتصاص الماء من طرف النباتات: الأسموز والضغط الأسموزي",
+       "f": "Absorption de l'eau chez les plantes : osmose et pression osmotique",
+       "id": "1BAC-svt-o4"
+      },
+      {
+       "t": "تبادل الأملاح المعدنية: الانتشار والنقل النشيط",
+       "f": "Échanges des sels minéraux : diffusion et transport actif",
+       "id": "1BAC-svt-g10"
+      },
+      {
+       "t": "البنيات الخلوية المتدخلة: الغشاء السيتوبلازمي والجدار الهيكلي",
+       "f": "Les structures cellulaires impliquées : membrane plasmique et paroi",
+       "id": "1BAC-svt-g11"
+      },
+      {
+       "t": "زغب الامتصاص وانتقال الماء والأملاح إلى الأوعية",
+       "f": "Les poils absorbants et le trajet de l'eau et des sels vers les vaisseaux",
+       "id": "1BAC-svt-g12"
+      },
+      {
+       "t": "التبادلات الغازية اليخضورية والعوامل المؤثرة فيها",
+       "f": "Les échanges gazeux chlorophylliens et les facteurs qui les influencent",
+       "id": "1BAC-svt-1"
+      },
+      {
+       "t": "الثغور ودخول ثنائي أوكسيد الكربون",
+       "f": "Les stomates et l'absorption du dioxyde de carbone",
+       "id": "1BAC-svt-g13"
+      },
+      {
+       "t": "الكشف عن المواد العضوية المنتجة من طرف النباتات اليخضورية",
+       "f": "Mise en évidence des matières organiques produites par les plantes chlorophylliennes",
+       "id": "1BAC-svt-g14"
+      },
+      {
+       "t": "الصبغات اليخضورية: الاستخلاص والفصل وأطياف الامتصاص",
+       "f": "Les pigments chlorophylliens : extraction, séparation et spectres d'absorption",
+       "id": "1BAC-svt-g15"
+      },
+      {
+       "t": "البلاستيدة الخضراء: البنية وفوق البنية",
+       "f": "Le chloroplaste : structure et ultrastructure",
+       "id": "1BAC-svt-g16"
+      },
+      {
+       "t": "المرحلة المضاءة: تحويل الطاقة الضوئية إلى طاقة كيميائية",
+       "f": "La phase photochimique : conversion de l'énergie lumineuse en énergie chimique",
+       "id": "1BAC-svt-o5"
+      },
+      {
+       "t": "المرحلة المظلمة: تثبيت ثنائي أوكسيد الكربون وتركيب المادة العضوية",
+       "f": "La phase chimique : fixation du CO2 et synthèse de la matière organique (cycle de Calvin)",
+       "id": "1BAC-svt-g17"
+      },
+      {
+       "t": "تنوع مصادر المادة والطاقة: ذاتية التغذية وغير ذاتية التغذية",
+       "f": "Diversité des sources de matière et d'énergie : autotrophie et hétérotrophie",
+       "id": "1BAC-svt-g18"
+      }
+     ]
+    },
+    {
+     "u": "Semestre 2 / Unité 3 : Les communications hormonale et nerveuse",
+     "l": [
+      {
+       "t": "تحلون الدم ثابتة بيولوجية",
+       "f": "La glycémie, une constante biologique",
+       "id": "1BAC-svt-g19"
+      },
+      {
+       "t": "الهرمونات البنكرياسية: الأنسولين والغليكاغون",
+       "f": "La communication hormonale : les hormones pancréatiques, insuline et glucagon",
+       "id": "1BAC-svt-o6"
+      },
+      {
+       "t": "دور الكبد والأعضاء الهدف في تنظيم تحلون الدم",
+       "f": "Rôle du foie et des organes cibles dans la régulation de la glycémie",
+       "id": "1BAC-svt-g20"
+      },
+      {
+       "t": "آلية تأثير الهرمون على الخلية الهدف ومفهوم التواصل الهرموني",
+       "f": "Mode d'action d'une hormone sur la cellule cible et notion de communication hormonale",
+       "id": "1BAC-svt-g21"
+      },
+      {
+       "t": "خاصيات العصب: الاهتياجية والتوصيلية",
+       "f": "La communication nerveuse : excitabilité et conductibilité du nerf",
+       "id": "1BAC-svt-o7"
+      },
+      {
+       "t": "جهد الراحة وجهد العمل: الظواهر الأيونية",
+       "f": "Potentiel de repos et potentiel d'action : phénomènes ioniques",
+       "id": "1BAC-svt-g22"
+      },
+      {
+       "t": "العصبة والليف العصبي: البنية وتوصيل السيالة العصبية",
+       "f": "Le neurone et la fibre nerveuse : structure et conduction du message nerveux",
+       "id": "1BAC-svt-g23"
+      },
+      {
+       "t": "السينابس والتبليغ السينابسي",
+       "f": "La synapse et la transmission synaptique",
+       "id": "1BAC-svt-g24"
+      }
+     ]
+    },
+    {
+     "u": "Semestre 2 / Unité 4 : L'intégration neuro-hormonale",
+     "l": [
+      {
+       "t": "الجهاز التناسلي عند الرجل: وظائف الخصية",
+       "f": "La reproduction chez l'homme : les fonctions du testicule",
+       "id": "1BAC-svt-o8"
+      },
+      {
+       "t": "تنظيم وظيفة الخصية: المركب تحت السرير البصري - الغدة النخامية",
+       "f": "Régulation de la fonction testiculaire : complexe hypothalamo-hypophysaire",
+       "id": "1BAC-svt-g25"
+      },
+      {
+       "t": "الدورات الجنسية عند المرأة: دورة المبيض ودورة الرحم",
+       "f": "Les cycles sexuels chez la femme : cycle ovarien et cycle utérin",
+       "id": "1BAC-svt-g26"
+      },
+      {
+       "t": "تنظيم الدورات الجنسية عند المرأة",
+       "f": "Régulation des cycles sexuels féminins",
+       "id": "1BAC-svt-g27"
+      },
+      {
+       "t": "الإخصاب والتعشيش والتنظيم الهرموني للحمل",
+       "f": "Fécondation, nidation et régulation hormonale de la grossesse",
+       "id": "1BAC-svt-g28"
+      },
+      {
+       "t": "الضغط الشرياني: القياس والعوامل المؤثرة",
+       "f": "La pression artérielle : mesure et facteurs de variation",
+       "id": "1BAC-svt-o9"
+      },
+      {
+       "t": "التنظيم العصبي للضغط الشرياني",
+       "f": "Régulation nerveuse de la pression artérielle",
+       "id": "1BAC-svt-g29"
+      },
+      {
+       "t": "التنظيم الهرموني للضغط الشرياني والتوازن الماء-معدني",
+       "f": "Régulation hormonale de la pression artérielle et équilibre hydrominéral",
+       "id": "1BAC-svt-g30"
+      }
+     ]
+    }
+   ]
+  },
+  "arabe": {
+   "conf": "medium",
+   "units": [
+    {
+     "u": "الدورة الأولى / المجزوءة الأولى: أنواع الخطاب",
+     "l": [
+      {
+       "t": "الخطاب الإشهاري",
+       "id": "1BAC-arabe-o1"
+      },
+      {
+       "t": "الخطاب الصحفي",
+       "id": "1BAC-arabe-o2"
+      },
+      {
+       "t": "الخطاب السياسي",
+       "id": "1BAC-arabe-o3"
+      }
+     ]
+    },
+    {
+     "u": "الدورة الأولى / المجزوءة الثانية: قضايا معاصرة",
+     "l": [
+      {
+       "t": "الإنسان والتنمية",
+       "id": "1BAC-arabe-o4"
+      },
+      {
+       "t": "الإنسان والتكنولوجيا",
+       "id": "1BAC-arabe-o5"
+      },
+      {
+       "t": "الإنسان ومشاكل الهجرة",
+       "id": "1BAC-arabe-o6"
+      }
+     ]
+    },
+    {
+     "u": "الدورة الأولى / علوم اللغة",
+     "l": [
+      {
+       "t": "الحال",
+       "id": "1BAC-arabe-g1"
+      },
+      {
+       "t": "التمييز",
+       "id": "1BAC-arabe-o13"
+      },
+      {
+       "t": "العدد: أحكام التذكير والتأنيث",
+       "id": "1BAC-arabe-o14"
+      },
+      {
+       "t": "تمييز العدد وإعرابه",
+       "id": "1BAC-arabe-g2"
+      },
+      {
+       "t": "الأمر والنهي",
+       "id": "1BAC-arabe-o15"
+      },
+      {
+       "t": "الاستفهام: أدواته ومعانيه",
+       "id": "1BAC-arabe-o17"
+      },
+      {
+       "t": "التمني",
+       "id": "1BAC-arabe-o16"
+      },
+      {
+       "t": "النداء",
+       "id": "1BAC-arabe-g3"
+      }
+     ]
+    },
+    {
+     "u": "الدورة الأولى / التعبير والإنشاء",
+     "l": [
+      {
+       "t": "مهارة تحليل صورة",
+       "id": "1BAC-arabe-o22"
+      },
+      {
+       "t": "مهارة توسيع فكرة",
+       "id": "1BAC-arabe-o23"
+      }
+     ]
+    },
+    {
+     "u": "الدورة الثانية / المجزوءة الثالثة: مفاهيم",
+     "l": [
+      {
+       "t": "الحداثة",
+       "id": "1BAC-arabe-o7"
+      },
+      {
+       "t": "التواصل",
+       "id": "1BAC-arabe-o8"
+      },
+      {
+       "t": "الإبداع",
+       "id": "1BAC-arabe-o9"
+      }
+     ]
+    },
+    {
+     "u": "الدورة الثانية / المجزوءة الرابعة: الشعر والقيم",
+     "l": [
+      {
+       "t": "التضامن",
+       "id": "1BAC-arabe-o10"
+      },
+      {
+       "t": "التسامح",
+       "id": "1BAC-arabe-o11"
+      },
+      {
+       "t": "الجمال",
+       "id": "1BAC-arabe-o12"
+      }
+     ]
+    },
+    {
+     "u": "الدورة الثانية / علوم اللغة",
+     "l": [
+      {
+       "t": "الممنوع من الصرف",
+       "id": "1BAC-arabe-g4"
+      },
+      {
+       "t": "المصدر: مصادر الأفعال الثلاثية",
+       "id": "1BAC-arabe-o19"
+      },
+      {
+       "t": "مصادر الأفعال غير الثلاثية",
+       "id": "1BAC-arabe-g5"
+      },
+      {
+       "t": "النسبة",
+       "id": "1BAC-arabe-o18"
+      },
+      {
+       "t": "الاستعارة: تعريفها وأركانها",
+       "id": "1BAC-arabe-o20"
+      },
+      {
+       "t": "الاستعارة التصريحية والاستعارة المكنية",
+       "id": "1BAC-arabe-g6"
+      },
+      {
+       "t": "الطباق",
+       "id": "1BAC-arabe-o21"
+      },
+      {
+       "t": "المقابلة",
+       "id": "1BAC-arabe-g7"
+      },
+      {
+       "t": "الإيجاز والإطناب",
+       "id": "1BAC-arabe-g8"
+      }
+     ]
+    },
+    {
+     "u": "الدورة الثانية / التعبير والإنشاء",
+     "l": [
+      {
+       "t": "مهارة الربط بين الأفكار",
+       "id": "1BAC-arabe-o24"
+      },
+      {
+       "t": "مهارة المقارنة والاستنتاج",
+       "id": "2BAC-arabe-2"
+      }
+     ]
+    }
+   ]
+  },
+  "anglais": {
+   "conf": "medium",
+   "units": [
+    {
+     "u": "Semester 1 / Unit 1: Education",
+     "l": [
+      {
+       "t": "Vocabulary: education and school life (collocations)",
+       "id": "1BAC-anglais-g1"
+      },
+      {
+       "t": "Grammar: past simple vs past continuous",
+       "id": "1BAC-anglais-o1"
+      },
+      {
+       "t": "Grammar: used to + infinitive",
+       "id": "1BAC-anglais-g2"
+      },
+      {
+       "t": "Function: asking for and giving advice",
+       "id": "1BAC-anglais-o2"
+      },
+      {
+       "t": "Reading: a text about education (skimming for the main idea)",
+       "id": "1BAC-anglais-g3"
+      },
+      {
+       "t": "Writing: a personal letter",
+       "id": "1BAC-anglais-o3"
+      }
+     ]
+    },
+    {
+     "u": "Semester 1 / Unit 2: Society",
+     "l": [
+      {
+       "t": "Vocabulary: society, family and social problems",
+       "id": "1BAC-anglais-g4"
+      },
+      {
+       "t": "Grammar: phrasal verbs",
+       "id": "1BAC-anglais-o4"
+      },
+      {
+       "t": "Function: making and responding to suggestions",
+       "id": "1BAC-anglais-o5"
+      },
+      {
+       "t": "Reading: a text about society (scanning for details)",
+       "id": "1BAC-anglais-g5"
+      },
+      {
+       "t": "Writing: from the paragraph to the essay (topic sentence, supporting details)",
+       "id": "1BAC-anglais-o6"
+      }
+     ]
+    },
+    {
+     "u": "Semester 1 / Unit 3: Health and Welfare",
+     "l": [
+      {
+       "t": "Vocabulary: health, illness and welfare",
+       "id": "1BAC-anglais-g6"
+      },
+      {
+       "t": "Grammar: modal verbs (ability, obligation, prohibition, advice)",
+       "id": "1BAC-anglais-g7"
+      },
+      {
+       "t": "Grammar: conditionals type 0 and type 1",
+       "id": "1BAC-anglais-2"
+      },
+      {
+       "t": "Function: making complaints and apologizing",
+       "id": "1BAC-anglais-o7"
+      },
+      {
+       "t": "Reading: a text about health (guessing meaning from context)",
+       "id": "1BAC-anglais-g8"
+      },
+      {
+       "t": "Writing: an e-mail or article giving health advice",
+       "id": "1BAC-anglais-g9"
+      }
+     ]
+    },
+    {
+     "u": "Semester 1 / Unit 4: Environment and Ecology",
+     "l": [
+      {
+       "t": "Vocabulary: environment and pollution (word formation: prefixes and suffixes)",
+       "id": "1BAC-anglais-g10"
+      },
+      {
+       "t": "Grammar: conditional type 2",
+       "id": "1BAC-anglais-g11"
+      },
+      {
+       "t": "Function: expressing hopes and wishes",
+       "id": "1BAC-anglais-o8"
+      },
+      {
+       "t": "Reading: a text about the environment (true/false with justification)",
+       "id": "1BAC-anglais-g12"
+      },
+      {
+       "t": "Writing: a formal letter",
+       "id": "1BAC-anglais-o9"
+      }
+     ]
+    },
+    {
+     "u": "Semester 1 / Unit 5: Entertainment",
+     "l": [
+      {
+       "t": "Vocabulary: leisure, arts and entertainment",
+       "id": "1BAC-anglais-g13"
+      },
+      {
+       "t": "Grammar: the future with will and be going to",
+       "id": "1BAC-anglais-o10"
+      },
+      {
+       "t": "Grammar: too and enough",
+       "id": "1BAC-anglais-g14"
+      },
+      {
+       "t": "Grammar: prepositions in, on, at",
+       "id": "1BAC-anglais-g15"
+      },
+      {
+       "t": "Function: expressing feelings (-ed / -ing adjectives)",
+       "id": "1BAC-anglais-o11"
+      },
+      {
+       "t": "Reading: a text about entertainment (pronoun reference)",
+       "id": "1BAC-anglais-g16"
+      },
+      {
+       "t": "Writing: an informal e-mail",
+       "id": "1BAC-anglais-o12"
+      }
+     ]
+    },
+    {
+     "u": "Semester 2 / Unit 6: Mass Media",
+     "l": [
+      {
+       "t": "Vocabulary: the media and the Internet",
+       "id": "1BAC-anglais-g17"
+      },
+      {
+       "t": "Grammar: present perfect (for, since, already, yet)",
+       "id": "1BAC-anglais-o13"
+      },
+      {
+       "t": "Grammar: present perfect vs past simple",
+       "id": "1BAC-anglais-g18"
+      },
+      {
+       "t": "Function: expressing surprise and interest",
+       "id": "1BAC-anglais-o14"
+      },
+      {
+       "t": "Reading: a media text (fact and opinion)",
+       "id": "1BAC-anglais-g19"
+      },
+      {
+       "t": "Writing: an argumentative essay (advantages and disadvantages)",
+       "id": "1BAC-anglais-3"
+      }
+     ]
+    },
+    {
+     "u": "Semester 2 / Unit 7: Celebrations",
+     "l": [
+      {
+       "t": "Vocabulary: celebrations, festivals and ceremonies",
+       "id": "1BAC-anglais-g20"
+      },
+      {
+       "t": "Grammar: relative pronouns and relative clauses",
+       "id": "1BAC-anglais-o15"
+      },
+      {
+       "t": "Grammar: the passive voice (present and past simple)",
+       "id": "1BAC-anglais-g21"
+      },
+      {
+       "t": "Function: making promises",
+       "id": "1BAC-anglais-o16"
+      },
+      {
+       "t": "Reading: a text about celebrations (sequence of events)",
+       "id": "1BAC-anglais-g22"
+      },
+      {
+       "t": "Writing: describing a celebration",
+       "id": "1BAC-anglais-g23"
+      }
+     ]
+    },
+    {
+     "u": "Semester 2 / Unit 8: Our Cultural Heritage",
+     "l": [
+      {
+       "t": "Vocabulary and theme: cultural heritage and cultural values",
+       "id": "1BAC-anglais-1"
+      },
+      {
+       "t": "Grammar: articles a, an, the, zero article",
+       "id": "1BAC-anglais-o17"
+      },
+      {
+       "t": "Grammar: irregular verbs (past simple and past participle)",
+       "id": "1BAC-anglais-g24"
+      },
+      {
+       "t": "Function: asking for and giving opinions",
+       "id": "1BAC-anglais-o18"
+      },
+      {
+       "t": "Reading: a text about cultural heritage (answering wh- questions)",
+       "id": "1BAC-anglais-g25"
+      },
+      {
+       "t": "Writing: punctuation and capitalization",
+       "id": "1BAC-anglais-o19"
+      }
+     ]
+    },
+    {
+     "u": "Semester 2 / Unit 9: Human Rights",
+     "l": [
+      {
+       "t": "Vocabulary: human rights",
+       "id": "1BAC-anglais-g26"
+      },
+      {
+       "t": "Grammar: reported speech (statements)",
+       "id": "1BAC-anglais-o20"
+      },
+      {
+       "t": "Function: expressing and accepting an apology",
+       "id": "1BAC-anglais-o21"
+      },
+      {
+       "t": "Reading: a text about human rights (completing sentences from the text)",
+       "id": "1BAC-anglais-g27"
+      },
+      {
+       "t": "Writing: a short article about human rights",
+       "id": "1BAC-anglais-g28"
+      }
+     ]
+    },
+    {
+     "u": "Semester 2 / Unit 10: Travel and Holidays",
+     "l": [
+      {
+       "t": "Vocabulary: travel, transport and holidays",
+       "id": "1BAC-anglais-g29"
+      },
+      {
+       "t": "Grammar: reported speech (questions, orders and requests)",
+       "id": "1BAC-anglais-o22"
+      },
+      {
+       "t": "Function: expressing present and past possibility",
+       "id": "1BAC-anglais-o23"
+      },
+      {
+       "t": "Reading: a travel text (identifying text type and purpose)",
+       "id": "1BAC-anglais-g30"
+      },
+      {
+       "t": "Writing: describing a place or a trip",
+       "id": "1BAC-anglais-g31"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "2BAC": {
+  "pc": {
+   "conf": "medium",
+   "units": [
+    {
+     "u": "Semestre 1 / Physique – Ondes",
+     "l": [
+      {
+       "t": "الموجات الميكانيكية المتوالية: الموجة المستعرضة والموجة الطولية",
+       "f": "Ondes mécaniques progressives : ondes transversales et longitudinales",
+       "id": "2BAC-pc-2"
+      },
+      {
+       "t": "سرعة انتشار موجة والتأخر الزمني",
+       "f": "Célérité d'une onde et retard temporel",
+       "id": "2BAC-pc-g1"
+      },
+      {
+       "t": "الموجات الميكانيكية المتوالية الدورية: الدورية الزمانية والدورية المكانية",
+       "f": "Ondes mécaniques progressives périodiques : double périodicité et longueur d'onde",
+       "id": "2BAC-pc-o1"
+      },
+      {
+       "t": "حيود الموجات الميكانيكية والوسط المبدد",
+       "f": "Diffraction des ondes mécaniques et milieu dispersif",
+       "id": "2BAC-pc-g2"
+      },
+      {
+       "t": "انتشار الموجات الضوئية: حيود الضوء",
+       "f": "Propagation des ondes lumineuses : diffraction de la lumière",
+       "id": "2BAC-pc-o2"
+      },
+      {
+       "t": "تبدد الضوء بواسطة موشور",
+       "f": "Dispersion de la lumière par un prisme",
+       "id": "2BAC-pc-g3"
+      }
+     ]
+    },
+    {
+     "u": "Semestre 1 / Physique – Transformations nucléaires",
+     "l": [
+      {
+       "t": "استقرار وعدم استقرار النوى: مخطط سيغري",
+       "f": "Stabilité et instabilité des noyaux : diagramme de Segré",
+       "id": "2BAC-pc-g4"
+      },
+      {
+       "t": "التناقص الإشعاعي: الأنشطة الإشعاعية ألفا وبيتا وانبعاث غاما",
+       "f": "Décroissance radioactive : radioactivités α, β et émission γ",
+       "id": "2BAC-pc-1"
+      },
+      {
+       "t": "قانون التناقص الإشعاعي وعمر النصف والنشاط الإشعاعي",
+       "f": "Loi de décroissance, demi-vie et activité",
+       "id": "2BAC-pc-g5"
+      },
+      {
+       "t": "التأريخ بالنشاط الإشعاعي",
+       "f": "Datation par radioactivité",
+       "id": "2BAC-pc-g6"
+      },
+      {
+       "t": "النوى والكتلة والطاقة: النقص الكتلي وطاقة الربط",
+       "f": "Noyaux, masse et énergie : défaut de masse et énergie de liaison",
+       "id": "2BAC-pc-o3"
+      },
+      {
+       "t": "الحصيلة الطاقية لتحول نووي",
+       "f": "Bilan énergétique d'une transformation nucléaire",
+       "id": "2BAC-pc-g7"
+      },
+      {
+       "t": "الانشطار والاندماج النوويان",
+       "f": "Fission et fusion nucléaires",
+       "id": "2BAC-pc-g8"
+      }
+     ]
+    },
+    {
+     "u": "Semestre 1 / Physique – Électricité",
+     "l": [
+      {
+       "t": "المكثف: الشحنة والسعة وتجميع المكثفات",
+       "f": "Le condensateur : charge, capacité et associations",
+       "id": "2BAC-pc-g9"
+      },
+      {
+       "t": "ثنائي القطب RC: الاستجابة لرتبة توتر",
+       "f": "Dipôle RC : réponse à un échelon de tension",
+       "id": "2BAC-pc-3"
+      },
+      {
+       "t": "الطاقة المخزونة في مكثف",
+       "f": "Énergie emmagasinée dans un condensateur",
+       "id": "2BAC-pc-g10"
+      },
+      {
+       "t": "الوشيعة: التوتر بين مربطيها والتحريض",
+       "f": "La bobine : tension aux bornes et inductance",
+       "id": "2BAC-pc-g11"
+      },
+      {
+       "t": "ثنائي القطب RL: الاستجابة لرتبة توتر",
+       "f": "Dipôle RL : réponse à un échelon de tension",
+       "id": "2BAC-pc-o4"
+      },
+      {
+       "t": "الطاقة المخزونة في وشيعة",
+       "f": "Énergie emmagasinée dans une bobine",
+       "id": "2BAC-pc-g12"
+      },
+      {
+       "t": "التذبذبات الحرة في دارة RLC متوالية: أنظمة التذبذب",
+       "f": "Oscillations libres d'un circuit RLC série : régimes d'oscillations",
+       "id": "2BAC-pc-o5"
+      },
+      {
+       "t": "الدارة المثالية LC: المعادلة التفاضلية والدور الخاص",
+       "f": "Circuit LC idéal : équation différentielle et période propre",
+       "id": "2BAC-pc-g13"
+      },
+      {
+       "t": "انتقالات الطاقة في دارة RLC وصيانة التذبذبات",
+       "f": "Transferts d'énergie dans le circuit RLC et entretien des oscillations",
+       "id": "2BAC-pc-g14"
+      },
+      {
+       "t": "الموجات الكهرمغنطيسية ونقل المعلومات",
+       "f": "Ondes électromagnétiques et transmission de l'information (option PC)",
+       "id": "2BAC-pc-o6"
+      },
+      {
+       "t": "تضمين الوسع",
+       "f": "Modulation d'amplitude (option PC)",
+       "id": "2BAC-pc-g15"
+      },
+      {
+       "t": "إزالة تضمين الوسع واستقبال موجة راديو",
+       "f": "Démodulation d'amplitude et réception radio (option PC)",
+       "id": "2BAC-pc-g16"
+      }
+     ]
+    },
+    {
+     "u": "Semestre 1 / Chimie – Transformations rapides et lentes d'un système chimique",
+     "l": [
+      {
+       "t": "التحولات السريعة والتحولات البطيئة",
+       "f": "Transformations lentes et transformations rapides",
+       "id": "2BAC-pc-5"
+      },
+      {
+       "t": "العوامل الحركية",
+       "f": "Les facteurs cinétiques",
+       "id": "2BAC-pc-g17"
+      },
+      {
+       "t": "التتبع الزمني لتحول كيميائي: المعايرة وقياس المواصلة والضغط",
+       "f": "Suivi temporel d'une transformation : dosage, conductimétrie et pression",
+       "id": "2BAC-pc-o7"
+      },
+      {
+       "t": "سرعة التفاعل وزمن نصف التفاعل",
+       "f": "Vitesse de réaction et temps de demi-réaction",
+       "id": "2BAC-pc-g18"
+      },
+      {
+       "t": "التفسير الميكروسكوبي لسرعة التفاعل",
+       "f": "Interprétation microscopique de la vitesse de réaction",
+       "id": "2BAC-pc-g19"
+      }
+     ]
+    },
+    {
+     "u": "Semestre 1 / Chimie – Transformations non totales d'un système chimique",
+     "l": [
+      {
+       "t": "تعريف وقياس pH محلول مائي",
+       "f": "Définition et mesure du pH d'une solution aqueuse",
+       "id": "2BAC-pc-g20"
+      },
+      {
+       "t": "التحولات الكيميائية التي تحدث في المنحيين: نسبة التقدم النهائي",
+       "f": "Transformations s'effectuant dans les deux sens : taux d'avancement final",
+       "id": "2BAC-pc-o8"
+      },
+      {
+       "t": "حالة توازن مجموعة كيميائية: خارج التفاعل وثابتة التوازن",
+       "f": "État d'équilibre d'un système : quotient de réaction et constante d'équilibre",
+       "id": "2BAC-pc-o9"
+      },
+      {
+       "t": "العوامل المؤثرة على نسبة التقدم النهائي",
+       "f": "Facteurs influant sur le taux d'avancement final",
+       "id": "2BAC-pc-g21"
+      },
+      {
+       "t": "الجداء الأيوني للماء وثابتة الحمضية pKA",
+       "f": "Produit ionique de l'eau et constante d'acidité pKA",
+       "id": "2BAC-pc-o10"
+      },
+      {
+       "t": "مخطط الهيمنة ومخطط التوزيع وثابتة توازن تفاعل حمض-قاعدة",
+       "f": "Diagrammes de prédominance et de distribution, constante d'une réaction acido-basique",
+       "id": "2BAC-pc-g22"
+      },
+      {
+       "t": "المعايرة الحمضية القاعدية: قياس pH",
+       "f": "Dosage acido-basique par pH-métrie",
+       "id": "2BAC-pc-g23"
+      },
+      {
+       "t": "الكواشف الملونة واختيار الكاشف الملائم",
+       "f": "Indicateurs colorés et choix de l'indicateur",
+       "id": "2BAC-pc-g24"
+      }
+     ]
+    },
+    {
+     "u": "Semestre 2 / Physique – Mécanique",
+     "l": [
+      {
+       "t": "متجهات الموضع والسرعة والتسارع",
+       "f": "Vecteurs position, vitesse et accélération",
+       "id": "2BAC-pc-g25"
+      },
+      {
+       "t": "قوانين نيوتن",
+       "f": "Les lois de Newton",
+       "id": "2BAC-pc-4"
+      },
+      {
+       "t": "تطبيقات: الحركة المستقيمية المتغيرة بانتظام على مستوى أفقي ومستوى مائل",
+       "f": "Applications : mouvement rectiligne uniformément varié sur plan horizontal et plan incliné",
+       "id": "2BAC-pc-g26"
+      },
+      {
+       "t": "السقوط الرأسي الحر لجسم صلب",
+       "f": "Chute libre verticale d'un solide",
+       "id": "2BAC-pc-o11"
+      },
+      {
+       "t": "السقوط الرأسي باحتكاك وطريقة أولير",
+       "f": "Chute verticale avec frottement et méthode d'Euler",
+       "id": "2BAC-pc-g27"
+      },
+      {
+       "t": "حركة قذيفة في مجال الثقالة المنتظم",
+       "f": "Mouvement d'un projectile dans le champ de pesanteur uniforme",
+       "id": "2BAC-pc-o12"
+      },
+      {
+       "t": "حركة دقيقة مشحونة في مجال مغنطيسي منتظم",
+       "f": "Mouvement d'une particule chargée dans un champ magnétique uniforme (option PC)",
+       "id": "2BAC-pc-g28"
+      },
+      {
+       "t": "قوانين كيبلر وقانون التجاذب الكوني",
+       "f": "Lois de Kepler et loi de gravitation universelle (option PC)",
+       "id": "2BAC-pc-o13"
+      },
+      {
+       "t": "الحركة الدائرية المنتظمة للأقمار الاصطناعية والكواكب",
+       "f": "Mouvement circulaire uniforme des satellites et des planètes (option PC)",
+       "id": "2BAC-pc-g29"
+      },
+      {
+       "t": "حركة دوران جسم صلب حول محور ثابت: العلاقة الأساسية للديناميك",
+       "f": "Rotation d'un solide autour d'un axe fixe : relation fondamentale de la dynamique (option PC)",
+       "id": "2BAC-pc-o14"
+      },
+      {
+       "t": "المجموعات الميكانيكية المتذبذبة: المميزات والخمود والرنين",
+       "f": "Systèmes mécaniques oscillants : caractéristiques, amortissement et résonance",
+       "id": "2BAC-pc-o15"
+      },
+      {
+       "t": "النواس المرن",
+       "f": "Le pendule élastique",
+       "id": "2BAC-pc-g30"
+      },
+      {
+       "t": "نواس اللي",
+       "f": "Le pendule de torsion",
+       "id": "2BAC-pc-g31"
+      },
+      {
+       "t": "النواس الوازن",
+       "f": "Le pendule pesant",
+       "id": "2BAC-pc-g32"
+      },
+      {
+       "t": "المظاهر الطاقية: الطاقة الميكانيكية للنواس المرن",
+       "f": "Aspects énergétiques : énergie mécanique du pendule élastique",
+       "id": "2BAC-pc-o16"
+      },
+      {
+       "t": "المظاهر الطاقية: نواس اللي والنواس الوازن",
+       "f": "Aspects énergétiques : pendule de torsion et pendule pesant",
+       "id": "2BAC-pc-g33"
+      },
+      {
+       "t": "الذرة وميكانيك نيوتن: تكمية الطاقة والأطياف",
+       "f": "Atome et mécanique de Newton : quantification de l'énergie et spectres (option PC)",
+       "id": "2BAC-pc-o17"
+      }
+     ]
+    },
+    {
+     "u": "Semestre 2 / Chimie – Sens d'évolution d'un système chimique",
+     "l": [
+      {
+       "t": "التطور التلقائي لمجموعة كيميائية: معيار التطور",
+       "f": "Évolution spontanée d'un système chimique : critère d'évolution",
+       "id": "2BAC-pc-o18"
+      },
+      {
+       "t": "التحولات التلقائية في الأعمدة: مبدأ الاشتغال",
+       "f": "Transformations spontanées dans les piles : constitution et fonctionnement",
+       "id": "2BAC-pc-o19"
+      },
+      {
+       "t": "الأعمدة وتحصيل الطاقة: كمية الكهرباء وحصيلة المادة",
+       "f": "Piles et production d'énergie : quantité d'électricité et bilan de matière",
+       "id": "2BAC-pc-g34"
+      },
+      {
+       "t": "التحولات القسرية: مبدأ التحليل الكهربائي",
+       "f": "Transformations forcées : principe de l'électrolyse (option PC)",
+       "id": "2BAC-pc-o20"
+      },
+      {
+       "t": "تطبيقات التحليل الكهربائي والمركم",
+       "f": "Applications de l'électrolyse et accumulateurs (option PC)",
+       "id": "2BAC-pc-g35"
+      }
+     ]
+    },
+    {
+     "u": "Semestre 2 / Chimie – Méthodes de contrôle de l'évolution des systèmes chimiques",
+     "l": [
+      {
+       "t": "الإسترات وأندريدات الحمض: المجموعات المميزة والتسمية",
+       "f": "Esters et anhydrides d'acide : groupes caractéristiques et nomenclature",
+       "id": "2BAC-pc-g36"
+      },
+      {
+       "t": "تفاعلا الأسترة والحلمأة: التوازن والمردود",
+       "f": "Réactions d'estérification et d'hydrolyse : équilibre et rendement",
+       "id": "2BAC-pc-o21"
+      },
+      {
+       "t": "التحكم في سرعة التفاعل وفي المردود: الحفز وإزاحة التوازن",
+       "f": "Contrôle de la vitesse et du rendement : catalyse et déplacement d'équilibre",
+       "id": "2BAC-pc-o22"
+      },
+      {
+       "t": "التحكم بتغيير متفاعل: أندريد الحمض والحلمأة القاعدية (التصبن)",
+       "f": "Contrôle par changement de réactif : anhydride d'acide et hydrolyse basique (saponification)",
+       "id": "2BAC-pc-g37"
+      }
+     ]
+    }
+   ]
+  },
+  "svt": {
+   "conf": "medium",
+   "units": [
+    {
+     "u": "Semestre 1 / Unité 1 : Consommation de la matière organique et flux d'énergie",
+     "l": [
+      {
+       "t": "الكشف عن التنفس والتخمر وشروطهما",
+       "f": "Mise en évidence de la respiration et de la fermentation",
+       "id": "2BAC-svt-g1"
+      },
+      {
+       "t": "انحلال الكليكوز في الجبلة الشفافة",
+       "f": "La glycolyse dans le hyaloplasme",
+       "id": "2BAC-svt-g2"
+      },
+      {
+       "t": "الأكسدات التنفسية في الميتوكوندري: البنية ودورة كريبس",
+       "f": "La respiration dans la mitochondrie : ultrastructure et cycle de Krebs",
+       "id": "2BAC-svt-1"
+      },
+      {
+       "t": "السلسلة التنفسية والتفسفر المؤكسد",
+       "f": "La chaîne respiratoire et la phosphorylation oxydative",
+       "id": "2BAC-svt-g3"
+      },
+      {
+       "t": "التخمر اللبني والتخمر الكحولي",
+       "f": "Fermentation lactique et fermentation alcoolique",
+       "id": "2BAC-svt-g4"
+      },
+      {
+       "t": "الحصيلة والمردود الطاقيان للتنفس والتخمر",
+       "f": "Bilan et rendement énergétiques de la respiration et de la fermentation",
+       "id": "2BAC-svt-g5"
+      },
+      {
+       "t": "التقلص العضلي: الرعشة والكزاز",
+       "f": "La contraction musculaire : secousse et tétanos",
+       "id": "2BAC-svt-g6"
+      },
+      {
+       "t": "بنية وفوق بنية العضلة الهيكلية المخططة",
+       "f": "Structure et ultrastructure du muscle strié squelettique",
+       "id": "2BAC-svt-g7"
+      },
+      {
+       "t": "آلية التقلص العضلي ودور العضلة في تحويل الطاقة",
+       "f": "Mécanisme de la contraction et rôle du muscle strié dans la conversion de l'énergie",
+       "id": "2BAC-svt-o1"
+      },
+      {
+       "t": "طرق تجديد ATP في العضلة والظواهر الحرارية",
+       "f": "Voies de régénération de l'ATP et phénomènes thermiques du muscle",
+       "id": "2BAC-svt-g8"
+      }
+     ]
+    },
+    {
+     "u": "Semestre 1 / Unité 2 : Nature et mécanisme de l'expression de l'information génétique – génie génétique",
+     "l": [
+      {
+       "t": "مفهوم الخبر الوراثي: تموضعه في النواة ودور الصبغيات",
+       "f": "Notion d'information génétique : localisation dans le noyau et rôle des chromosomes",
+       "id": "2BAC-svt-2"
+      },
+      {
+       "t": "الانقسام غير المباشر والدورة الخلوية",
+       "f": "La mitose et le cycle cellulaire",
+       "id": "2BAC-svt-g9"
+      },
+      {
+       "t": "الطبيعة الكيميائية للمادة الوراثية: تركيب وبنية ADN",
+       "f": "Nature chimique du matériel génétique : composition et structure de l'ADN",
+       "id": "2BAC-svt-g10"
+      },
+      {
+       "t": "مضاعفة ADN",
+       "f": "La réplication de l'ADN",
+       "id": "2BAC-svt-g11"
+      },
+      {
+       "t": "مفهوم الصفة والمورثة والحليل والطفرة",
+       "f": "Notions de caractère, gène, allèle et mutation",
+       "id": "2BAC-svt-g12"
+      },
+      {
+       "t": "العلاقة صفة-بروتين ومورثة-بروتين",
+       "f": "Relations caractère-protéine et gène-protéine",
+       "id": "2BAC-svt-g13"
+      },
+      {
+       "t": "الاستنساخ: من ADN إلى ARNm",
+       "f": "La transcription : de l'ADN à l'ARNm",
+       "id": "2BAC-svt-g14"
+      },
+      {
+       "t": "الرمز الوراثي",
+       "f": "Le code génétique",
+       "id": "2BAC-svt-g15"
+      },
+      {
+       "t": "الترجمة: تركيب البروتين",
+       "f": "La traduction : synthèse de la protéine",
+       "id": "2BAC-svt-g16"
+      },
+      {
+       "t": "الهندسة الوراثية: المبادئ والأدوات (النقل الطبيعي للمورثات عند البكتيريا)",
+       "f": "Génie génétique : principes, outils et transfert naturel de gènes par une bactérie (option SVT)",
+       "id": "2BAC-svt-o2"
+      },
+      {
+       "t": "تقنيات ومراحل نقل مورثة",
+       "f": "Étapes et techniques du transfert d'un gène (option SVT)",
+       "id": "2BAC-svt-g17"
+      },
+      {
+       "t": "تطبيقات الهندسة الوراثية في الفلاحة والصناعة والطب",
+       "f": "Applications du génie génétique : agriculture, industrie et médecine (option SVT)",
+       "id": "2BAC-svt-g18"
+      }
+     ]
+    },
+    {
+     "u": "Semestre 1 / Unité 3 : Transfert de l'information génétique par la reproduction sexuée – génétique humaine",
+     "l": [
+      {
+       "t": "الانقسام الاختزالي",
+       "f": "La méiose",
+       "id": "2BAC-svt-o3"
+      },
+      {
+       "t": "دور الانقسام الاختزالي في التخليط الضمصبغي والبيصبغي",
+       "f": "Brassages intrachromosomique et interchromosomique",
+       "id": "2BAC-svt-g19"
+      },
+      {
+       "t": "دور الإخصاب والدورة الصبغية",
+       "f": "Rôle de la fécondation et cycles chromosomiques",
+       "id": "2BAC-svt-g20"
+      },
+      {
+       "t": "الهجونة الأحادية: قانونا ماندل الأول والثاني، السيادة وتساوي السيادة",
+       "f": "Monohybridisme : lois de Mendel, dominance et codominance",
+       "id": "2BAC-svt-o4"
+      },
+      {
+       "t": "الوراثة المرتبطة بالجنس والمورثات المميتة",
+       "f": "Hérédité liée au sexe et gènes létaux",
+       "id": "2BAC-svt-g21"
+      },
+      {
+       "t": "الهجونة الثنائية: مورثتان مستقلتان",
+       "f": "Dihybridisme : gènes indépendants",
+       "id": "2BAC-svt-g22"
+      },
+      {
+       "t": "الهجونة الثنائية: مورثتان مرتبطتان",
+       "f": "Dihybridisme : gènes liés",
+       "id": "2BAC-svt-g23"
+      },
+      {
+       "t": "الخريطة العاملية",
+       "f": "La carte factorielle",
+       "id": "2BAC-svt-g24"
+      },
+      {
+       "t": "الوراثة البشرية: الصعوبات والوسائل (شجرة النسب والخريطة الصبغية)",
+       "f": "Génétique humaine : difficultés et outils d'étude, arbre généalogique et caryotype (option SVT)",
+       "id": "2BAC-svt-3"
+      },
+      {
+       "t": "الأمراض الوراثية المحمولة على الصبغيات اللاجنسية",
+       "f": "Maladies héréditaires autosomiques (option SVT)",
+       "id": "2BAC-svt-g25"
+      },
+      {
+       "t": "الأمراض الوراثية المرتبطة بالجنس",
+       "f": "Maladies héréditaires liées au sexe (option SVT)",
+       "id": "2BAC-svt-g26"
+      },
+      {
+       "t": "الشذوذات الصبغية",
+       "f": "Les anomalies chromosomiques (option SVT)",
+       "id": "2BAC-svt-g27"
+      },
+      {
+       "t": "تشخيص الشذوذات الصبغية قبل الولادة",
+       "f": "Diagnostic prénatal (option SVT)",
+       "id": "2BAC-svt-g28"
+      }
+     ]
+    },
+    {
+     "u": "Semestre 2 / Unité 4 : Génétique des populations (option SVT)",
+     "l": [
+      {
+       "t": "الدراسة الكمية للتغير: القياس الإحيائي",
+       "f": "Étude quantitative de la variation : la biométrie (option SVT)",
+       "id": "2BAC-svt-g29"
+      },
+      {
+       "t": "مفهوم الساكنة والمحتوى الجيني: حساب الترددات",
+       "f": "Population et pool génique : calcul des fréquences (option SVT)",
+       "id": "2BAC-svt-g30"
+      },
+      {
+       "t": "قانون هاردي-فاينبرغ وتوازن الساكنة",
+       "f": "Loi de Hardy-Weinberg et critères d'équilibre d'une population (option SVT)",
+       "id": "2BAC-svt-o5"
+      },
+      {
+       "t": "عوامل تغير البنية الوراثية للساكنة: الطفرات والانتقاء الطبيعي",
+       "f": "Facteurs de variation : mutations et sélection naturelle (option SVT)",
+       "id": "2BAC-svt-o6"
+      },
+      {
+       "t": "عوامل تغير البنية الوراثية للساكنة: الانحراف الجيني والهجرة",
+       "f": "Facteurs de variation : dérive génétique et migration (option SVT)",
+       "id": "2BAC-svt-g31"
+      },
+      {
+       "t": "معايير النوع وتعريفه",
+       "f": "Critères caractérisant l'espèce et sa définition (option SVT)",
+       "id": "2BAC-svt-o7"
+      }
+     ]
+    },
+    {
+     "u": "Semestre 2 / Unité 5 : Immunologie (option SVT)",
+     "l": [
+      {
+       "t": "الذاتي وغير الذاتي: المركب الرئيسي للتلاؤم النسيجي CMH",
+       "f": "Le soi et le non-soi : le complexe majeur d'histocompatibilité (CMH) (option SVT)",
+       "id": "2BAC-svt-4"
+      },
+      {
+       "t": "الفصائل الدموية ABO والريزوس",
+       "f": "Les groupes sanguins ABO et le facteur Rhésus (option SVT)",
+       "id": "2BAC-svt-g32"
+      },
+      {
+       "t": "الاستجابة المناعية غير النوعية: الحواجز الطبيعية والاستجابة الالتهابية",
+       "f": "Immunité non spécifique : barrières naturelles et réaction inflammatoire (option SVT)",
+       "id": "2BAC-svt-g33"
+      },
+      {
+       "t": "البلعمة وعامل التكملة",
+       "f": "La phagocytose et le complément (option SVT)",
+       "id": "2BAC-svt-g34"
+      },
+      {
+       "t": "الخلايا والأعضاء المناعية: أصل ونضج الكريات اللمفاوية",
+       "f": "Cellules et organes immunitaires : origine et maturation des lymphocytes (option SVT)",
+       "id": "2BAC-svt-g35"
+      },
+      {
+       "t": "الاستجابة المناعية النوعية ذات المسلك الخلطي",
+       "f": "Réponse immunitaire spécifique à médiation humorale (option SVT)",
+       "id": "2BAC-svt-g36"
+      },
+      {
+       "t": "مضادات الأجسام: البنية والأدوار",
+       "f": "Les anticorps : structure et rôles (option SVT)",
+       "id": "2BAC-svt-g37"
+      },
+      {
+       "t": "الاستجابة المناعية النوعية ذات المسلك الخلوي",
+       "f": "Réponse immunitaire spécifique à médiation cellulaire (option SVT)",
+       "id": "2BAC-svt-g38"
+      },
+      {
+       "t": "التعاون الخلوي بين الخلايا المناعية",
+       "f": "La coopération entre cellules immunitaires (option SVT)",
+       "id": "2BAC-svt-g39"
+      },
+      {
+       "t": "الذاكرة المناعية",
+       "f": "La mémoire immunitaire (option SVT)",
+       "id": "2BAC-svt-g40"
+      },
+      {
+       "t": "الأرجية",
+       "f": "Les dysfonctionnements : l'allergie (option SVT)",
+       "id": "2BAC-svt-g41"
+      },
+      {
+       "t": "أمراض المناعة الذاتية",
+       "f": "Les dysfonctionnements : les maladies auto-immunes (option SVT)",
+       "id": "2BAC-svt-g42"
+      },
+      {
+       "t": "القصور المناعي المكتسب: السيدا",
+       "f": "Le déficit immunitaire acquis : le SIDA (option SVT)",
+       "id": "2BAC-svt-g43"
+      },
+      {
+       "t": "التلقيح",
+       "f": "Les moyens d'aide : la vaccination (option SVT)",
+       "id": "2BAC-svt-g44"
+      },
+      {
+       "t": "الاستمصال",
+       "f": "Les moyens d'aide : la sérothérapie (option SVT)",
+       "id": "2BAC-svt-g45"
+      },
+      {
+       "t": "زرع النخاع العظمي",
+       "f": "Les moyens d'aide : la greffe de moelle osseuse (option SVT)",
+       "id": "2BAC-svt-g46"
+      }
+     ]
+    },
+    {
+     "u": "Semestre 2 / Unité 6 : Utilisation des matières organiques et inorganiques (option PC)",
+     "l": [
+      {
+       "t": "النفايات المنزلية: التركيب والآثار",
+       "f": "Les ordures ménagères : composition et impacts (option PC)",
+       "id": "2BAC-svt-o8"
+      },
+      {
+       "t": "تدبير النفايات المنزلية: الانتقاء وإعادة التصنيع وإنتاج السماد والميثان",
+       "f": "Gestion des ordures : tri, recyclage, compostage et méthanisation (option PC)",
+       "id": "2BAC-svt-g47"
+      },
+      {
+       "t": "الملوثات الناتجة عن استهلاك المواد الطاقية والصناعات الكيميائية",
+       "f": "Pollutions liées aux matières énergétiques et aux industries : sources et polluants (option PC)",
+       "id": "2BAC-svt-o9"
+      },
+      {
+       "t": "الاحتباس الحراري وثقب الأوزون والأمطار الحمضية",
+       "f": "Effet de serre, trou d'ozone et pluies acides (option PC)",
+       "id": "2BAC-svt-g48"
+      },
+      {
+       "t": "تلوث المياه والتربة والتخاصب",
+       "f": "Pollution des eaux et des sols, eutrophisation (option PC)",
+       "id": "2BAC-svt-g49"
+      },
+      {
+       "t": "الطاقات المتجددة بدائل للحد من التلوث",
+       "f": "Les énergies renouvelables, alternatives pour limiter la pollution (option PC)",
+       "id": "2BAC-svt-g50"
+      },
+      {
+       "t": "المواد المشعة والطاقة النووية: الخاصيات والاستعمالات",
+       "f": "Matières radioactives et énergie nucléaire : propriétés et utilisations (option PC)",
+       "id": "2BAC-svt-o10"
+      },
+      {
+       "t": "أخطار التلوث النووي وتدبير النفايات المشعة",
+       "f": "Dangers de la pollution nucléaire et gestion des déchets radioactifs (option PC)",
+       "id": "2BAC-svt-g51"
+      },
+      {
+       "t": "مراقبة جودة الأوساط الطبيعية: المؤشرات والمعايير",
+       "f": "Contrôle de la qualité des milieux naturels : indices biotiques et normes (option PC)",
+       "id": "2BAC-svt-o11"
+      },
+      {
+       "t": "معالجة المياه المستعملة والحفاظ على سلامة الأوساط",
+       "f": "Traitement des eaux usées et préservation de la salubrité des milieux (option PC)",
+       "id": "2BAC-svt-g52"
+      }
+     ]
+    },
+    {
+     "u": "Semestre 2 / Unité 7 : Phénomènes géologiques accompagnant la formation des chaînes de montagnes",
+     "l": [
+      {
+       "t": "السلاسل الجبلية الحديثة وعلاقتها بتكتونية الصفائح: سلاسل الطمر",
+       "f": "Chaînes de montagnes récentes et tectonique des plaques : chaînes de subduction",
+       "id": "2BAC-svt-o12"
+      },
+      {
+       "t": "سلاسل الطفو",
+       "f": "Les chaînes d'obduction",
+       "id": "2BAC-svt-g53"
+      },
+      {
+       "t": "سلاسل الاصطدام",
+       "f": "Les chaînes de collision",
+       "id": "2BAC-svt-g54"
+      },
+      {
+       "t": "التشوهات التكتونية: الطيات",
+       "f": "Les déformations tectoniques : les plis",
+       "id": "2BAC-svt-o13"
+      },
+      {
+       "t": "التشوهات التكتونية: الفوالق والسدائم",
+       "f": "Les déformations tectoniques : failles, chevauchements et nappes de charriage",
+       "id": "2BAC-svt-g55"
+      },
+      {
+       "t": "الصهارة الأنديزيتية في مناطق الطمر",
+       "f": "Le magmatisme andésitique des zones de subduction",
+       "id": "2BAC-svt-g56"
+      },
+      {
+       "t": "الصخور المتحولة في مناطق الطمر والاصطدام: البنية والتركيب العيداني",
+       "f": "Roches métamorphiques des zones de subduction et de collision : structure et minéralogie",
+       "id": "2BAC-svt-o14"
+      },
+      {
+       "t": "عوامل التحول: الضغط والحرارة والمعادن المؤشرة",
+       "f": "Facteurs du métamorphisme : pression, température et minéraux index",
+       "id": "2BAC-svt-g57"
+      },
+      {
+       "t": "السحنات والمتتاليات التحولية وعلاقتها بدينامية الصفائح",
+       "f": "Faciès et séries métamorphiques, relation avec la dynamique des plaques",
+       "id": "2BAC-svt-g58"
+      },
+      {
+       "t": "الكرانيتة وعلاقتها بالتحول: كرانيت الأناتيكتية",
+       "f": "La granitisation et sa relation avec le métamorphisme : granite d'anatexie",
+       "id": "2BAC-svt-o15"
+      },
+      {
+       "t": "الكرانيت الاندساسي وتحول التماس",
+       "f": "Le granite intrusif et le métamorphisme de contact",
+       "id": "2BAC-svt-g59"
+      }
+     ]
+    }
+   ]
+  },
+  "arabe": {
+   "conf": "high",
+   "units": [
+    {
+     "u": "الدورة الأولى / المجزوءة الأولى: العولمة، أبعاد وتحديات",
+     "l": [
+      {
+       "t": "الهوية الثقافية",
+       "id": "2BAC-arabe-o1"
+      },
+      {
+       "t": "مجتمع المعرفة",
+       "id": "2BAC-arabe-o2"
+      },
+      {
+       "t": "حوار الثقافات",
+       "id": "2BAC-arabe-g1"
+      }
+     ]
+    },
+    {
+     "u": "الدورة الأولى / المجزوءة الثانية: الديمقراطية، قضايا ورهانات",
+     "l": [
+      {
+       "t": "التربية والتكوين",
+       "id": "2BAC-arabe-o3"
+      },
+      {
+       "t": "الثقافة السياسية",
+       "id": "2BAC-arabe-o4"
+      },
+      {
+       "t": "المجتمع المدني",
+       "id": "2BAC-arabe-g2"
+      }
+     ]
+    },
+    {
+     "u": "الدورة الأولى / علوم اللغة والتعبير",
+     "l": [
+      {
+       "t": "الاشتقاق",
+       "id": "2BAC-arabe-o5"
+      },
+      {
+       "t": "الترادف",
+       "id": "2BAC-arabe-g3"
+      },
+      {
+       "t": "التضاد",
+       "id": "2BAC-arabe-g4"
+      },
+      {
+       "t": "الاقتراض",
+       "id": "2BAC-arabe-o6"
+      },
+      {
+       "t": "النحت",
+       "id": "2BAC-arabe-g5"
+      },
+      {
+       "t": "التعريب",
+       "id": "2BAC-arabe-g6"
+      },
+      {
+       "t": "مهارة تقنيات التفاوض",
+       "id": "2BAC-arabe-o7"
+      },
+      {
+       "t": "مهارة تقنيات المقابلة",
+       "id": "2BAC-arabe-g7"
+      },
+      {
+       "t": "مهارة وضع خطة عمل",
+       "id": "2BAC-arabe-o8"
+      }
+     ]
+    },
+    {
+     "u": "الدورة الثانية / المجزوءة الثالثة: جمالية الفنون الأدبية",
+     "l": [
+      {
+       "t": "الشعر: خصائصه الفنية والجمالية",
+       "id": "2BAC-arabe-o9"
+      },
+      {
+       "t": "تحليل نص شعري حديث",
+       "id": "2BAC-arabe-1"
+      },
+      {
+       "t": "القصة: المتن الحكائي والشخصيات والزمان والمكان",
+       "id": "2BAC-arabe-o10"
+      },
+      {
+       "t": "القصة: النموذج العاملي",
+       "id": "2BAC-arabe-g8"
+      },
+      {
+       "t": "المسرح",
+       "id": "2BAC-arabe-g9"
+      }
+     ]
+    },
+    {
+     "u": "الدورة الثانية / المجزوءة الرابعة: جمالية الفنون البصرية",
+     "l": [
+      {
+       "t": "السينما",
+       "id": "2BAC-arabe-o11"
+      },
+      {
+       "t": "المعمار",
+       "id": "2BAC-arabe-o12"
+      },
+      {
+       "t": "التشكيل",
+       "id": "2BAC-arabe-g10"
+      }
+     ]
+    },
+    {
+     "u": "الدورة الثانية / علوم اللغة والتعبير",
+     "l": [
+      {
+       "t": "الإيقاع",
+       "id": "2BAC-arabe-o13"
+      },
+      {
+       "t": "الانزياح",
+       "id": "2BAC-arabe-g11"
+      },
+      {
+       "t": "الجملة التفسيرية",
+       "id": "2BAC-arabe-o14"
+      },
+      {
+       "t": "الجملة الاعتراضية",
+       "id": "2BAC-arabe-g12"
+      },
+      {
+       "t": "الاتساق",
+       "id": "2BAC-arabe-o15"
+      },
+      {
+       "t": "مهارة كتابة مشهد مسرحي",
+       "id": "2BAC-arabe-o16"
+      },
+      {
+       "t": "مهارة إعداد بطاقة حول شريط سينمائي",
+       "id": "2BAC-arabe-o17"
+      }
+     ]
+    }
+   ]
+  },
+  "anglais": {
+   "conf": "medium",
+   "units": [
+    {
+     "u": "Semester 1 / Unit 1: The Gifts of Youth",
+     "l": [
+      {
+       "t": "Vocabulary: youth qualities and problems (collocations)",
+       "id": "2BAC-anglais-g1"
+      },
+      {
+       "t": "Grammar: gerund and infinitive",
+       "id": "2BAC-anglais-o1"
+      },
+      {
+       "t": "Function: expressing, asking for and responding to opinions (agreeing / disagreeing)",
+       "id": "2BAC-anglais-o2"
+      },
+      {
+       "t": "Reading: a text about youth (main idea and details)",
+       "id": "2BAC-anglais-g2"
+      },
+      {
+       "t": "Writing: a descriptive paragraph",
+       "id": "2BAC-anglais-g3"
+      }
+     ]
+    },
+    {
+     "u": "Semester 1 / Unit 2: Humour",
+     "l": [
+      {
+       "t": "Vocabulary: humour (synonyms and antonyms, idiomatic expressions)",
+       "id": "2BAC-anglais-g4"
+      },
+      {
+       "t": "Grammar: past tenses review and the past perfect",
+       "id": "2BAC-anglais-g5"
+      },
+      {
+       "t": "Function: making and responding to requests",
+       "id": "2BAC-anglais-o3"
+      },
+      {
+       "t": "Function: expressing lack of understanding and asking for clarification",
+       "id": "2BAC-anglais-g6"
+      },
+      {
+       "t": "Reading: a text about humour (inferring meaning and tone)",
+       "id": "2BAC-anglais-g7"
+      },
+      {
+       "t": "Writing: a narrative paragraph (telling a story)",
+       "id": "2BAC-anglais-g8"
+      }
+     ]
+    },
+    {
+     "u": "Semester 1 / Unit 3: Formal, Informal and Non-formal Education",
+     "l": [
+      {
+       "t": "Vocabulary and theme: formal, informal and non-formal education",
+       "id": "2BAC-anglais-o4"
+      },
+      {
+       "t": "Grammar: modals in the present",
+       "id": "2BAC-anglais-g9"
+      },
+      {
+       "t": "Grammar: modals in the past (must have, should have, could have...)",
+       "id": "2BAC-anglais-g10"
+      },
+      {
+       "t": "Function: expressing regret (wish / if only)",
+       "id": "2BAC-anglais-g11"
+      },
+      {
+       "t": "Function: expressing purpose",
+       "id": "2BAC-anglais-g12"
+      },
+      {
+       "t": "Reading: a text about education (true/false with justification)",
+       "id": "2BAC-anglais-g13"
+      },
+      {
+       "t": "Writing: an article about education",
+       "id": "2BAC-anglais-g14"
+      }
+     ]
+    },
+    {
+     "u": "Semester 1 / Unit 4: Sustainable Development",
+     "l": [
+      {
+       "t": "Vocabulary: sustainable development (word formation: prefixes and suffixes)",
+       "id": "2BAC-anglais-g15"
+      },
+      {
+       "t": "Grammar: future perfect",
+       "id": "2BAC-anglais-o5"
+      },
+      {
+       "t": "Function: expressing cause and effect",
+       "id": "2BAC-anglais-o6"
+      },
+      {
+       "t": "Reading: a text about sustainable development (word reference)",
+       "id": "2BAC-anglais-g16"
+      },
+      {
+       "t": "Writing: a cause and effect essay",
+       "id": "2BAC-anglais-g17"
+      }
+     ]
+    },
+    {
+     "u": "Semester 1 / Unit 5: Women and Power",
+     "l": [
+      {
+       "t": "Vocabulary and theme: women and power",
+       "id": "2BAC-anglais-1"
+      },
+      {
+       "t": "Grammar: the passive voice with different tenses",
+       "id": "2BAC-anglais-g18"
+      },
+      {
+       "t": "Grammar: the passive voice with modals",
+       "id": "2BAC-anglais-g19"
+      },
+      {
+       "t": "Function: expressing addition and concession (linking words)",
+       "id": "2BAC-anglais-g20"
+      },
+      {
+       "t": "Reading: a text about women's achievements",
+       "id": "2BAC-anglais-g21"
+      },
+      {
+       "t": "Writing: a biography",
+       "id": "2BAC-anglais-g22"
+      }
+     ]
+    },
+    {
+     "u": "Semester 2 / Unit 6: Cultural Values",
+     "l": [
+      {
+       "t": "Vocabulary: cultural values, stereotypes and diversity",
+       "id": "2BAC-anglais-g23"
+      },
+      {
+       "t": "Grammar: phrasal verbs",
+       "id": "2BAC-anglais-o7"
+      },
+      {
+       "t": "Function: making complaints",
+       "id": "2BAC-anglais-o8"
+      },
+      {
+       "t": "Function: apologizing and accepting apologies",
+       "id": "2BAC-anglais-g24"
+      },
+      {
+       "t": "Reading: a text about cultural issues (finding synonyms in the text)",
+       "id": "2BAC-anglais-g25"
+      },
+      {
+       "t": "Writing: a formal letter of complaint",
+       "id": "2BAC-anglais-o9"
+      }
+     ]
+    },
+    {
+     "u": "Semester 2 / Unit 7: Citizenship",
+     "l": [
+      {
+       "t": "Vocabulary: citizenship and volunteering",
+       "id": "2BAC-anglais-g26"
+      },
+      {
+       "t": "Grammar: reported speech (statements and time changes)",
+       "id": "2BAC-anglais-2"
+      },
+      {
+       "t": "Grammar: reported speech (questions, commands and requests)",
+       "id": "2BAC-anglais-g27"
+      },
+      {
+       "t": "Function: asking for and giving advice",
+       "id": "2BAC-anglais-o10"
+      },
+      {
+       "t": "Function: defining",
+       "id": "2BAC-anglais-g28"
+      },
+      {
+       "t": "Reading: a text about citizenship (completing sentences)",
+       "id": "2BAC-anglais-g29"
+      },
+      {
+       "t": "Writing: an opinion essay",
+       "id": "2BAC-anglais-3"
+      }
+     ]
+    },
+    {
+     "u": "Semester 2 / Unit 8: International Organizations",
+     "l": [
+      {
+       "t": "Vocabulary: international organizations and acronyms",
+       "id": "2BAC-anglais-g30"
+      },
+      {
+       "t": "Grammar: restrictive and non-restrictive relative clauses",
+       "id": "2BAC-anglais-g31"
+      },
+      {
+       "t": "Function: responding to good and bad news",
+       "id": "2BAC-anglais-o11"
+      },
+      {
+       "t": "Reading: a text about an international organization",
+       "id": "2BAC-anglais-g32"
+      },
+      {
+       "t": "Writing: a report",
+       "id": "2BAC-anglais-g33"
+      }
+     ]
+    },
+    {
+     "u": "Semester 2 / Unit 9: Advances in Science and Technology",
+     "l": [
+      {
+       "t": "Vocabulary: science and technology (collocations and compound words)",
+       "id": "2BAC-anglais-g34"
+      },
+      {
+       "t": "Grammar: conditionals type 1 and type 2",
+       "id": "2BAC-anglais-o12"
+      },
+      {
+       "t": "Grammar: conditional type 3",
+       "id": "2BAC-anglais-g35"
+      },
+      {
+       "t": "Function: expressing certainty and uncertainty",
+       "id": "2BAC-anglais-o13"
+      },
+      {
+       "t": "Reading: a scientific text (paragraph ideas and titles)",
+       "id": "2BAC-anglais-g36"
+      },
+      {
+       "t": "Writing: an essay on the advantages and disadvantages of technology",
+       "id": "2BAC-anglais-g37"
+      }
+     ]
+    },
+    {
+     "u": "Semester 2 / Unit 10: Brain Drain",
+     "l": [
+      {
+       "t": "Vocabulary and theme: brain drain",
+       "id": "2BAC-anglais-o14"
+      },
+      {
+       "t": "Function: comparing and contrasting",
+       "id": "2BAC-anglais-g38"
+      },
+      {
+       "t": "Reading: a text about brain drain (causes, effects and solutions)",
+       "id": "2BAC-anglais-g39"
+      },
+      {
+       "t": "Writing: an argumentative essay",
+       "id": "2BAC-anglais-g40"
+      },
+      {
+       "t": "Writing: a film or book review",
+       "id": "2BAC-anglais-g41"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}
