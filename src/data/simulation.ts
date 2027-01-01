@@ -80,19 +80,19 @@ export function buildDemoState(parent: AppState['parent'], center = false): AppS
   const now = new Date().toISOString();
   const children: Child[] = [
     {
-      id: 'demo-yasmine', name: 'Yasmine', gender: 'f', levelId: '4AP', scienceLang: 'fr', pioneer: false, chronoEnabled: false, createdAt: now,
+      id: 'demo-yasmine', name: 'Tilila', gender: 'f', levelId: '4AP', scienceLang: 'fr', pioneer: false, chronoEnabled: false, createdAt: now,
       reminder: { enabled: true, hour: 18, minute: 0 },
       avatar: { kind: 'illus', id: 'k5', bg: '#FDE68A' },
-      teacher: { name: 'Oustadati Nadia', gender: 'f', avatar: { kind: 'illus', id: 't1', bg: '#DDD6FE' } },
+      teacher: { name: 'Oustadati Touda', gender: 'f', avatar: { kind: 'illus', id: 't1', bg: '#DDD6FE' } },
     },
     {
-      id: 'demo-adam', name: 'Adam', gender: 'm', levelId: '2AC', scienceLang: 'fr', pioneer: false, chronoEnabled: true, createdAt: now,
+      id: 'demo-adam', name: 'Lahcen', gender: 'm', levelId: '2AC', scienceLang: 'fr', pioneer: false, chronoEnabled: true, createdAt: now,
       reminder: { enabled: true, hour: 18, minute: 0 },
       avatar: { kind: 'illus', id: 'k2', bg: '#BFDBFE' },
-      teacher: { name: 'Ustad Karim', gender: 'm', avatar: { kind: 'illus', id: 't2', bg: '#BBF7D0' } },
+      teacher: { name: 'Ustad Mbarek', gender: 'm', avatar: { kind: 'illus', id: 't2', bg: '#BBF7D0' } },
     },
     {
-      id: 'demo-salma', name: 'Salma', gender: 'f', levelId: '2BAC', scienceLang: 'fr', pioneer: false, chronoEnabled: true, createdAt: now,
+      id: 'demo-salma', name: 'Rahma', gender: 'f', levelId: '2BAC', scienceLang: 'fr', pioneer: false, chronoEnabled: true, createdAt: now,
       reminder: { enabled: true, hour: 18, minute: 0 },
       avatar: { kind: 'illus', id: 'k7', bg: '#FBCFE8' },
       teacher: { name: 'Oustadati', gender: 'f', avatar: { kind: 'illus', id: 't3', bg: '#FED7AA' } },
@@ -106,7 +106,7 @@ export function buildDemoState(parent: AppState['parent'], center = false): AppS
 
   if (center) {
     children.forEach((c) => { c.group = 'Samedi matin'; });
-    ['Aya Benali', 'Ilyas Tazi', 'Hiba Amrani', 'Omar Idrissi', 'Sara Alaoui', 'Rayan Fassi', 'Nour Berrada', 'Anas Chraibi', 'Malak Ziani', 'Youssef Naciri', 'Imane Lahlou', 'Mehdi Ouazzani'].forEach((name, i) => {
+    ['Itto Aït Lahcen', 'Salek Laaroussi', 'Khira Bouziane', 'Idder Ouhammou', 'Fatou Maelainine', 'Bouchaib Doukkali', 'Hanae Khamlichi', 'Chouaib Azzouzi', 'Esther Azoulay', 'Mbarek Dahmani', 'Ourida Amzil', 'Jilali Rahmouni'].forEach((name, i) => {
       const id = `demo-eleve-${i + 1}`;
       children.push({
         ...children[i % 3], id, name, gender: i % 2 ? 'm' : 'f', group: i < 6 ? 'Samedi matin' : 'Mercredi après-midi', reminder: undefined,

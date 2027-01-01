@@ -15,7 +15,7 @@ export const GEN_D_2BAC_FRANCAIS_4: Chapter[] = [
     ],
     lesson: [
       { type: 'h', text: 'Pour commencer' },
-      { type: 'p', text: 'Lis ces phrases : « Salma a prêté son livre à Hind. Elle l’a perdu. Le marché de Fès est animé. » Chaque phrase est correcte, et pourtant le lecteur est gêné. Qui a perdu le livre ? Pourquoi parle-t-on soudain du marché ? Un texte n’est pas une simple suite de phrases : il doit tenir ensemble. C’est ce qu’on appelle la cohérence.' },
+      { type: 'p', text: 'Lis ces phrases : « Rabia a prêté son livre à Basma. Elle l’a perdu. Le marché de Fès est animé. » Chaque phrase est correcte, et pourtant le lecteur est gêné. Qui a perdu le livre ? Pourquoi parle-t-on soudain du marché ? Un texte n’est pas une simple suite de phrases : il doit tenir ensemble. C’est ce qu’on appelle la cohérence.' },
       { type: 'h', text: '1. Les reprises : parler du même élément sans le répéter' },
       { type: 'rule', text: 'Une reprise (ou substitut) est un mot ou un groupe qui désigne un élément déjà nommé. Cet élément est le référent. L’ensemble des mots qui désignent le même référent forme une chaîne de reprises. On parle d’anaphore grammaticale ; ne la confonds pas avec l’anaphore, figure de style qui répète un mot en début de phrase ou de vers.' },
       { type: 'list', items: [
@@ -45,7 +45,7 @@ export const GEN_D_2BAC_FRANCAIS_4: Chapter[] = [
         'Je relie la progression à l’intention du texte : raconter, expliquer, décrire.',
         'Dans ma copie, je vérifie que chaque pronom a un seul référent possible.',
       ] },
-      { type: 'example', text: 'Correction du texte de départ. « Salma a prêté son livre à Hind. Elle l’a perdu » est ambigu : « elle » peut désigner Salma ou Hind. Solution : « Salma a prêté son livre à Hind, mais cette dernière l’a perdu. » La phrase sur le marché n’a aucun lien avec le thème : on la supprime, ou on crée un lien : « Hind l’a perdu au marché de Fès, où la foule était dense. »' },
+      { type: 'example', text: 'Correction du texte de départ. « Rabia a prêté son livre à Basma. Elle l’a perdu » est ambigu : « elle » peut désigner Rabia ou Basma. Solution : « Rabia a prêté son livre à Basma, mais cette dernière l’a perdu. » La phrase sur le marché n’a aucun lien avec le thème : on la supprime, ou on crée un lien : « Basma l’a perdu au marché de Fès, où la foule était dense. »' },
       { type: 'h', text: '5. Erreurs fréquentes' },
       { type: 'list', items: [
         'Pronom sans référent clair : « Ils ont augmenté les prix. » Qui, « ils » ? Nomme-les.',
@@ -65,7 +65,7 @@ export const GEN_D_2BAC_FRANCAIS_4: Chapter[] = [
       { id: 'q6', type: 'qcm', prompt: '« Lire enrichit le vocabulaire. Ce vocabulaire facilite l’expression. Une expression aisée donne confiance. » Quelle est la progression ?', choices: ['à thème constant', 'à thèmes dérivés', 'linéaire'], answer: 2, explanation: 'Le propos de chaque phrase (vocabulaire, expression) devient le thème de la suivante.' },
       { id: 'q7', type: 'qcm', prompt: 'Quelle progression convient le mieux à la description d’une maison pièce par pièce ?', choices: ['linéaire', 'à thèmes dérivés', 'aucune'], answer: 1, explanation: 'Le thème général « la maison » se divise en sous-thèmes : le salon, la cuisine, le patio.' },
       { id: 'q8', type: 'text', prompt: 'Complète par un nom qui résume l’idée : « Le nombre de lecteurs a diminué. Cette … inquiète les libraires. » (un mot)', accept: ['diminution', 'baisse', 'réduction', 'chute'], explanation: 'On transforme le verbe « diminuer » en nom : « cette diminution » ou « cette baisse ». C’est une nominalisation qui assure la progression linéaire.' },
-      { id: 'q9', type: 'tf', prompt: 'Vrai ou faux : dans « Karim a vu Anas quand il sortait du lycée », le référent de « il » est parfaitement clair.', answer: false, explanation: 'Faux : « il » peut désigner Karim ou Anas. On peut écrire : « En sortant du lycée, Karim a vu Anas ».' },
+      { id: 'q9', type: 'tf', prompt: 'Vrai ou faux : dans « Brik a vu Anouar quand il sortait du lycée », le référent de « il » est parfaitement clair.', answer: false, explanation: 'Faux : « il » peut désigner Brik ou Anouar. On peut écrire : « En sortant du lycée, Brik a vu Anouar ».' },
       { id: 'q10', type: 'qcm', prompt: 'Un auteur reprend « le maire » par « ce bienfaiteur ». Quel est l’effet ?', choices: ['un jugement valorisant', 'un effet comique obligatoire', 'aucune nuance'], answer: 0, explanation: 'Le mot « bienfaiteur » contient une évaluation positive : la reprise exprime le point de vue de l’auteur.' },
       { id: 'q11', type: 'open', prompt: 'Réécris ce texte en évitant les répétitions et l’ambiguïté : « Bouchaïb vit avec sa femme dans un village. Bouchaïb aime le thé. La femme de Bouchaïb prépare des tajines. Bouchaïb aime les tajines. Bouchaïb écrit des poèmes. »', modelAnswer: 'Bouchaïb vit avec sa femme dans un village. Le vieil homme aime le thé, et il apprécie tout autant les tajines que lui prépare son épouse. À ses heures calmes, il écrit aussi des poèmes.', explanation: 'On a utilisé un groupe nominal (« le vieil homme »), un pronom (« il »), un synonyme (« son épouse ») et une relative (« que lui prépare »). Le thème constant est conservé : c’est toujours Bouchaïb.' },
       { id: 'q12', type: 'open', prompt: 'Écris trois phrases sur les transports en ville en utilisant une progression linéaire. Indique ensuite comment chaque propos devient thème.', modelAnswer: '« Les voitures encombrent les rues. Ces embouteillages provoquent une forte pollution. La pollution nuit à la santé des habitants. » Le propos 1 (encombrent les rues) devient le thème 2 (ces embouteillages) ; le propos 2 (forte pollution) devient le thème 3 (la pollution).', explanation: 'Vérifie que le début de chaque phrase reprend la fin de la précédente, par un nom ou une nominalisation.' },
@@ -158,7 +158,7 @@ export const GEN_D_2BAC_FRANCAIS_4: Chapter[] = [
     ],
     lesson: [
       { type: 'h', text: 'Pour commencer' },
-      { type: 'p', text: 'Yassine veut que ses parents acceptent son inscription dans un club de théâtre. Il peut dire : « Cela améliorera mon expression orale », ou « Mon professeur le recommande », ou encore « Ce serait le plus beau cadeau de ma vie ». Même but, trois stratégies. Apprendre à argumenter, c’est apprendre à les choisir ; apprendre à lire, c’est savoir les reconnaître.' },
+      { type: 'p', text: 'Allal veut que ses parents acceptent son inscription dans un club de théâtre. Il peut dire : « Cela améliorera mon expression orale », ou « Mon professeur le recommande », ou encore « Ce serait le plus beau cadeau de ma vie ». Même but, trois stratégies. Apprendre à argumenter, c’est apprendre à les choisir ; apprendre à lire, c’est savoir les reconnaître.' },
       { type: 'h', text: '1. Convaincre ou persuader' },
       { type: 'rule', text: 'Convaincre : s’adresser à la raison du destinataire, par des arguments logiques, des faits, des preuves. Persuader : s’adresser à ses émotions et à son imagination, par des images, des exclamations, l’appel à la pitié ou à l’admiration. La plupart des textes mêlent les deux.' },
       { type: 'h', text: '2. Les types d’arguments' },
@@ -226,7 +226,7 @@ export const GEN_D_2BAC_FRANCAIS_4: Chapter[] = [
     ],
     lesson: [
       { type: 'h', text: 'Pour commencer' },
-      { type: 'p', text: 'Deux élèves reçoivent le même sujet. Imane écrit aussitôt ; au bout de quinze lignes, elle ne sait plus quoi dire. Omar consacre vingt minutes au brouillon, puis rédige sans s’arrêter. La différence n’est pas une question de don : Omar suit une méthode en cinq étapes. Les voici.' },
+      { type: 'p', text: 'Deux élèves reçoivent le même sujet. Ikram écrit aussitôt ; au bout de quinze lignes, elle ne sait plus quoi dire. Achour consacre vingt minutes au brouillon, puis rédige sans s’arrêter. La différence n’est pas une question de don : Achour suit une méthode en cinq étapes. Les voici.' },
       { type: 'h', text: '1. Analyser le sujet' },
       { type: 'list', items: [
         'Le thème : de quoi parle-t-on ? Je souligne les mots-clés et je les définis.',
@@ -415,9 +415,9 @@ export const GEN_D_2BAC_FRANCAIS_4: Chapter[] = [
     ],
     lesson: [
       { type: 'h', text: 'Pour commencer' },
-      { type: 'p', text: 'Au conseil du lycée, Nour propose un jardin partagé. Un camarade objecte : « Cela demandera beaucoup de travail. » Nour peut se fâcher, ignorer l’objection, ou répondre : « C’est vrai, il faudra s’organiser ; mais avec deux élèves par jour, chacun n’y passera qu’un quart d’heure. » La troisième réponse est la plus efficace : elle concède, puis elle réfute.' },
+      { type: 'p', text: 'Au conseil du lycée, Souad propose un jardin partagé. Un camarade objecte : « Cela demandera beaucoup de travail. » Souad peut se fâcher, ignorer l’objection, ou répondre : « C’est vrai, il faudra s’organiser ; mais avec deux élèves par jour, chacun n’y passera qu’un quart d’heure. » La troisième réponse est la plus efficace : elle concède, puis elle réfute.' },
       { type: 'h', text: '1. Trois notions à distinguer' },
-      { type: 'rule', text: 'Opposition : on met face à face deux faits différents (« Ali aime lire, tandis que sa sœur préfère dessiner »). Concession : on admet un fait ou un argument, mais il n’empêche pas la conclusion inverse (« Bien qu’il soit malade, il est venu »). Réfutation : on rejette un argument adverse en montrant qu’il est inexact, incomplet ou sans rapport.' },
+      { type: 'rule', text: 'Opposition : on met face à face deux faits différents (« Akram aime lire, tandis que sa sœur préfère dessiner »). Concession : on admet un fait ou un argument, mais il n’empêche pas la conclusion inverse (« Bien qu’il soit malade, il est venu »). Réfutation : on rejette un argument adverse en montrant qu’il est inexact, incomplet ou sans rapport.' },
       { type: 'p', text: 'Pourquoi concéder ? Pour montrer que l’on a écouté, paraître honnête et prévenir l’objection avant que l’adversaire ne la formule. Une concession bien placée rend la thèse plus solide, à condition de garder le dernier mot pour sa propre idée.' },
       { type: 'h', text: '2. Les outils de la concession' },
       { type: 'list', items: [
@@ -582,7 +582,7 @@ export const GEN_D_2BAC_FRANCAIS_4: Chapter[] = [
         'Garder la parole poliment : « Permettez-moi de terminer. »',
         'Revenir au sujet : « Revenons à la question posée. »',
       ] },
-      { type: 'example', text: 'Un échange réussi, sur l’uniforme au lycée. Rim : « La blouse commune réduit les différences sociales visibles. » Adam : « Si je vous comprends bien, elle créerait plus d’égalité. Je vous rejoins sur l’intention, mais les différences réapparaissent dans les chaussures ou les téléphones. » Rim : « C’est vrai en partie. Toutefois, limiter une comparaison, c’est déjà un progrès. » Chacun écoute, reformule, concède et argumente.' },
+      { type: 'example', text: 'Un échange réussi, sur l’uniforme au lycée. Safia : « La blouse commune réduit les différences sociales visibles. » Idder : « Si je vous comprends bien, elle créerait plus d’égalité. Je vous rejoins sur l’intention, mais les différences réapparaissent dans les chaussures ou les téléphones. » Safia : « C’est vrai en partie. Toutefois, limiter une comparaison, c’est déjà un progrès. » Chacun écoute, reformule, concède et argumente.' },
       { type: 'h', text: '4. Répondre aux questions et gérer le trac' },
       { type: 'p', text: 'Le trac est normal : il montre que l’exercice compte pour toi. Respire lentement avant de commencer, apprends par cœur ta première phrase et prévois de l’eau. Face à une question, écoute jusqu’au bout, prends deux secondes, réponds en allant à l’essentiel. Si tu n’as pas compris, demande une reformulation. Si tu ne sais pas, dis-le simplement : « Je n’ai pas cette information, mais je peux la chercher. »' },
       { type: 'h', text: '5. Erreurs fréquentes' },

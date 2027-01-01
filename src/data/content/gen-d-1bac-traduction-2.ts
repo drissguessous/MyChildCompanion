@@ -14,7 +14,7 @@ export const GEN_D_1BAC_TRADUCTION_2: Chapter[] = [
     ],
     lesson: [
       { type: "h", text: "Pour commencer : un mot, deux cours" },
-      { type: "p", text: "En SVT, Salma lit : « L’enzyme est une protéine qui accélère une réaction chimique. » Dans un ancien manuel en arabe, elle trouve : « الإنزيم بروتين يُسَرِّعُ تفاعلا كيميائيا ». Les deux phrases disent la même chose, mais la phrase arabe n’a ni « est », ni « une », ni « qui ». Traduire une définition, c’est garder exactement le sens en changeant la construction." },
+      { type: "p", text: "En SVT, Nihal lit : « L’enzyme est une protéine qui accélère une réaction chimique. » Dans un ancien manuel en arabe, elle trouve : « الإنزيم بروتين يُسَرِّعُ تفاعلا كيميائيا ». Les deux phrases disent la même chose, mais la phrase arabe n’a ni « est », ni « une », ni « qui ». Traduire une définition, c’est garder exactement le sens en changeant la construction." },
       { type: "h", text: "1. Les parties d’une définition" },
       { type: "rule", text: "Une définition scientifique contient : le terme défini (المُعَرَّف) + un verbe ou une formule de définition + le genre, c’est-à-dire la catégorie générale + les caractères propres, qui distinguent ce terme des autres de la même catégorie." },
       { type: "p", text: "Exemple : « Le thermomètre (terme) est (verbe) un instrument (genre) qui sert à mesurer la température (caractère propre). » Avant de traduire, repère ces quatre parties : si une seule disparaît dans la traduction, la définition devient incomplète ou inexacte." },
@@ -294,7 +294,7 @@ export const GEN_D_1BAC_TRADUCTION_2: Chapter[] = [
     ],
     lesson: [
       { type: "h", text: "Pour commencer : passer de ce que l’on sait à ce que l’on écrit" },
-      { type: "p", text: "Omar comprend très bien un texte arabe sur la digestion. Pourtant, quand il le traduit en français, il écrit : « L’estomac organe important et il digère les aliments et il produit un suc. » Le sens est là, mais la phrase suit encore l’arabe : « être » manque et « et » revient trop souvent. Ce cours montre comment écrire en vrai français." },
+      { type: "p", text: "Abdeslam comprend très bien un texte arabe sur la digestion. Pourtant, quand il le traduit en français, il écrit : « L’estomac organe important et il digère les aliments et il produit un suc. » Le sens est là, mais la phrase suit encore l’arabe : « être » manque et « et » revient trop souvent. Ce cours montre comment écrire en vrai français." },
       { type: "h", text: "1. Ce que l’arabe ne dit pas et que le français exige" },
       { type: "rule", text: "En français, toute phrase verbale a besoin d’un sujet et d’un verbe conjugué. Une جملة اسمية arabe demande donc l’ajout d’un verbe, le plus souvent « être » : المعدة عضو مهم → L’estomac est un organe important." },
       { type: "list", items: [

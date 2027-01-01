@@ -14,7 +14,7 @@ export const GEN_D_2BAC_PC_5: Chapter[] = [
       'Relier K, la concentration initiale et le taux d’avancement final τ',
     ],
     lesson: [
-      { type: 'p', text: 'Au laboratoire du lycée, Salma prépare une solution d’acide éthanoïque, l’acide du vinaigre. Elle mesure le pH : il se stabilise à 3,4 et ne bouge plus, même après une heure. Pourtant, presque toutes les molécules d’acide sont encore là. Pourquoi la réaction semble-t-elle s’arrêter avant la fin ? Quelle grandeur permet de prévoir cet état final ?' },
+      { type: 'p', text: 'Au laboratoire du lycée, Manal prépare une solution d’acide éthanoïque, l’acide du vinaigre. Elle mesure le pH : il se stabilise à 3,4 et ne bouge plus, même après une heure. Pourtant, presque toutes les molécules d’acide sont encore là. Pourquoi la réaction semble-t-elle s’arrêter avant la fin ? Quelle grandeur permet de prévoir cet état final ?' },
       { type: 'h', text: '1. Un équilibre dynamique' },
       { type: 'p', text: 'Une transformation non totale met en jeu deux réactions inverses, notées avec une double flèche : réactifs ⇌ produits. Au début, la réaction directe est la plus rapide. Les produits s’accumulent, la réaction inverse accélère, puis les deux vitesses deviennent égales. Les quantités de matière ne varient plus : c’est l’état d’équilibre. À l’échelle microscopique, les deux réactions continuent ; on parle d’équilibre dynamique.' },
       { type: 'h', text: '2. Le quotient de réaction Qr' },
@@ -77,7 +77,7 @@ export const GEN_D_2BAC_PC_5: Chapter[] = [
       'Comparer la force de deux acides dans des conditions correctes',
     ],
     lesson: [
-      { type: 'p', text: 'Yassine dilue dix fois du vinaigre pour nettoyer une bouilloire entartrée. La solution est moins acide, c’est attendu. Mais une chose l’étonne : la proportion de molécules d’acide qui ont réagi avec l’eau a augmenté ! De quoi dépend donc cette proportion, que l’on appelle taux d’avancement final ?' },
+      { type: 'p', text: 'Allal dilue dix fois du vinaigre pour nettoyer une bouilloire entartrée. La solution est moins acide, c’est attendu. Mais une chose l’étonne : la proportion de molécules d’acide qui ont réagi avec l’eau a augmenté ! De quoi dépend donc cette proportion, que l’on appelle taux d’avancement final ?' },
       { type: 'h', text: '1. Rappel : le taux d’avancement final' },
       { type: 'rule', text: 'τ = xf / xmax, avec 0 ≤ τ ≤ 1. Si τ = 1, la transformation est totale. Si τ < 1, elle est limitée et conduit à un équilibre. Pour un acide AH de concentration C dans l’eau : τ = [H₃O⁺]éq / C = 10^(−pH) / C.' },
       { type: 'p', text: 'Le taux τ n’a pas d’unité ; on l’exprime souvent en pourcentage. Il indique quelle fraction de l’acide apporté a réellement réagi avec l’eau.' },
@@ -339,7 +339,7 @@ export const GEN_D_2BAC_PC_5: Chapter[] = [
       'Réaliser et exploiter un dosage colorimétrique',
     ],
     lesson: [
-      { type: 'p', text: 'Dans la cuisine, Imane fait bouillir du chou rouge. Elle verse du citron dans l’eau violette : elle devient rose. Avec un peu de bicarbonate, elle tourne au bleu-vert. Le chou rouge contient des pigments dont la couleur dépend du pH. Les chimistes utilisent le même phénomène pour repérer la fin d’un dosage sans pH-mètre.' },
+      { type: 'p', text: 'Dans la cuisine, Abla fait bouillir du chou rouge. Elle verse du citron dans l’eau violette : elle devient rose. Avec un peu de bicarbonate, elle tourne au bleu-vert. Le chou rouge contient des pigments dont la couleur dépend du pH. Les chimistes utilisent le même phénomène pour repérer la fin d’un dosage sans pH-mètre.' },
       { type: 'h', text: '1. Qu’est-ce qu’un indicateur coloré ?' },
       { type: 'rule', text: 'Un indicateur coloré acido-basique est un couple acide-base, noté HIn/In⁻, dont la forme acide et la forme basique ont des couleurs différentes en solution. Sa réaction avec l’eau est HIn + H₂O ⇌ In⁻ + H₃O⁺, de constante d’acidité Ki, avec pKi = −log Ki.' },
       { type: 'p', text: 'Pour ce couple, pH = pKi + log([In⁻]/[HIn]). La couleur vue dépend donc du rapport des deux concentrations. En pratique, l’œil ne distingue qu’une seule couleur quand une forme est environ dix fois plus concentrée que l’autre.' },

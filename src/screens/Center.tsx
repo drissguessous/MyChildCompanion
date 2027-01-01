@@ -155,7 +155,7 @@ function BulkAddBody() {
         <P style={{ fontWeight: '700', marginBottom: 8 }}>{t('Niveau (système Massar)')}</P>
         <Row style={{ marginBottom: 14 }}>{LEVELS.map((l) => <Chip key={l.id} label={l.cycle === 'lycee' ? `${l.base ?? l.id} · ${l.short}` : l.id} active={levelId === l.id} onPress={() => setLevel(l.id)} />)}</Row>
         <Field label={t('Groupe (facultatif)')} value={group} onChangeText={setGroup} placeholder="Samedi matin" maxLength={30} />
-        <Field label={t('Un nom par ligne')} value={text} onChangeText={setText} multiline style={{ minHeight: 160, textAlignVertical: 'top' }} placeholder={'Yasmine A.\nAdam B.'} autoCorrect={false} />
+        <Field label={t('Un nom par ligne')} value={text} onChangeText={setText} multiline style={{ minHeight: 160, textAlignVertical: 'top' }} placeholder={'Tilila A.\nSalek L.'} autoCorrect={false} />
         {fresh.length < names.length && <Muted style={{ marginBottom: 8 }}>{t('{n} élève(s) déjà inscrit(s) à ce niveau ne seront pas ajoutés.', { n: names.length - fresh.length })}</Muted>}
         <Btn icon="✅" label={t('Ajouter {n} élève(s)', { n: fresh.length })} disabled={!levelId || !fresh.length}
           onPress={() => { addChildren(fresh.map((name, i) => newChild({ id: `c-${Date.now()}-${i}`, name, levelId, pioneer, group: group.trim() || undefined }, i))); nav.back(); }} />

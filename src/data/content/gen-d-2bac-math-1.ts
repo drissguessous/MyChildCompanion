@@ -406,7 +406,7 @@ export const GEN_D_2BAC_MATH_1: Chapter[] = [
     ],
     lesson: [
       { type: 'h', text: 'Toujours plus près, sans dépasser' },
-      { type: 'p', text: 'Yassine est à 2 mètres d’un mur. À chaque étape, il parcourt la moitié de la distance restante. Après une étape, il a parcouru 1 m ; puis 1,5 m ; puis 1,75 m ; puis 1,875 m… La distance parcourue augmente toujours, reste inférieure à 2 et s’approche autant que l’on veut de 2. On dit que cette suite converge vers 2. Elle est croissante et majorée : ces deux mots suffiront à prouver la convergence.' },
+      { type: 'p', text: 'Anir est à 2 mètres d’un mur. À chaque étape, il parcourt la moitié de la distance restante. Après une étape, il a parcouru 1 m ; puis 1,5 m ; puis 1,75 m ; puis 1,875 m… La distance parcourue augmente toujours, reste inférieure à 2 et s’approche autant que l’on veut de 2. On dit que cette suite converge vers 2. Elle est croissante et majorée : ces deux mots suffiront à prouver la convergence.' },
       { type: 'h', text: 'Limite finie, limite infinie' },
       { type: 'rule', text: 'u(n) tend vers le réel L si tout intervalle ouvert contenant L contient tous les termes de la suite à partir d’un certain rang. La suite est alors convergente. u(n) tend vers +∞ si, pour tout réel A, on a u(n) > A à partir d’un certain rang. Une suite qui n’a pas de limite finie est dite divergente.' },
       { type: 'list', items: [

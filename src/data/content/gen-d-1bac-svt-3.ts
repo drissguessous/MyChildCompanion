@@ -551,7 +551,7 @@ export const GEN_D_1BAC_SVT_3: Chapter[] = [
       'Distinguer hypoglycémie et hyperglycémie',
     ],
     lesson: [
-      { type: 'p', text: 'Pendant le Ramadan, Imane reste toute la journée sans manger. Son cerveau consomme pourtant du glucose à chaque minute. Après le ftour, riche en dattes et en harira, le sucre afflue dans son sang. Malgré ces situations opposées, le taux de glucose de son sang reste proche de 1 g/L. Comment est-ce possible ?' },
+      { type: 'p', text: 'Pendant le Ramadan, Ines reste toute la journée sans manger. Son cerveau consomme pourtant du glucose à chaque minute. Après le ftour, riche en dattes et en harira, le sucre afflue dans son sang. Malgré ces situations opposées, le taux de glucose de son sang reste proche de 1 g/L. Comment est-ce possible ?' },
       { type: 'h', text: '1. Définition et valeurs' },
       { type: 'rule', text: 'La glycémie est la concentration de glucose dans le plasma sanguin. À jeun, chez une personne en bonne santé, elle est proche de 1 g/L (environ 0,7 à 1,1 g/L), soit environ 5,5 mmol/L.' },
       { type: 'p', text: 'La conversion utilise la masse molaire du glucose, 180 g/mol : 1 g/L = 1/180 mol/L ≈ 0,0056 mol/L ≈ 5,6 mmol/L. La glycémie se mesure au laboratoire, ou avec un lecteur à partir d’une goutte de sang.' },

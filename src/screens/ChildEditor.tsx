@@ -83,7 +83,7 @@ function ChildForm({ initial, onboarding }: { initial?: Child; onboarding?: bool
       <SchoolChoice value={c.pioneer} onChange={(pioneer) => set({ pioneer })} />
       <Card>
         <H style={{ fontSize: 18 }}>👧 {t('L’enfant')}</H>
-        <Field label={t('Prénom')} value={c.name} onChangeText={(name) => set({ name })} placeholder="Yasmine" maxLength={24} />
+        <Field label={t('Prénom')} value={c.name} onChangeText={(name) => set({ name })} placeholder="Tilila" maxLength={24} />
         <Row style={{ marginBottom: 14 }}>
           <Chip label={t('Fille')} active={c.gender === 'f'} onPress={() => set({ gender: 'f' })} />
           <Chip label={t('Garçon')} active={c.gender === 'm'} onPress={() => set({ gender: 'm' })} />

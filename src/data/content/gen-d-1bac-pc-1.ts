@@ -135,7 +135,7 @@ export const GEN_D_1BAC_PC_1: Chapter[] = [
       'Calculer la somme des travaux des forces appliquées à un solide en translation',
     ],
     lesson: [
-      { type: 'p', text: 'Dans un souk de Marrakech, Youssef tire une caisse avec une corde inclinée. Il fournit un effort, la caisse avance, et le sol frotte. Quelle partie de son effort fait réellement avancer la caisse ? La grandeur physique qui relie la force et le déplacement s’appelle le travail.' },
+      { type: 'p', text: 'Dans un souk de Marrakech, Akram tire une caisse avec une corde inclinée. Il fournit un effort, la caisse avance, et le sol frotte. Quelle partie de son effort fait réellement avancer la caisse ? La grandeur physique qui relie la force et le déplacement s’appelle le travail.' },
       { type: 'h', text: '1. Force constante et déplacement' },
       { type: 'p', text: 'Une force est constante quand sa direction, son sens et sa valeur ne changent pas pendant le mouvement. Une force travaille quand son point d’application se déplace et qu’elle agit sur ce déplacement : elle peut le favoriser ou s’y opposer.' },
       { type: 'rule', text: 'Travail d’une force constante F dont le point d’application va de A à B : W(F) = F⃗·AB⃗ = F × AB × cos α. F en newtons (N), AB en mètres (m), W en joules (J), α est l’angle entre F⃗ et AB⃗.' },
@@ -159,7 +159,7 @@ export const GEN_D_1BAC_PC_1: Chapter[] = [
         'Additionner algébriquement les travaux et interpréter le résultat.',
       ] },
       { type: 'h', text: '5. Exemples résolus' },
-      { type: 'example', text: 'Exemple 1. Youssef tire avec F = 50 N sur 10 m, la corde faisant 60° avec le sol horizontal. W(F) = 50 × 10 × cos 60° = 500 × 0,5 = 250 J. Le travail est positif : il est moteur.' },
+      { type: 'example', text: 'Exemple 1. Akram tire avec F = 50 N sur 10 m, la corde faisant 60° avec le sol horizontal. W(F) = 50 × 10 × cos 60° = 500 × 0,5 = 250 J. Le travail est positif : il est moteur.' },
       { type: 'example', text: 'Exemple 2 (bilan complet). Une caisse de 20 kg avance de 5,0 m sur un sol horizontal. Traction : F = 80 N, inclinée de 30°. Frottements : f = 40 N. W(F) = 80 × 5,0 × cos 30° ≈ 346 J. W(f) = −40 × 5,0 = −200 J. Le poids et la réaction normale sont perpendiculaires au déplacement : travaux nuls. Somme : 346 − 200 = 146 J. Elle est positive : la caisse accélère.' },
       { type: 'example', text: 'Exemple 3 (plan incliné). Un colis de 10 kg glisse à vitesse constante sur une pente de 30°, de longueur 4,0 m (g = 10 N/kg). Le poids fait avec le déplacement un angle de 90° − 30° = 60°. W(P) = 10 × 10 × 4,0 × cos 60° = 200 J. La vitesse est constante, donc ΣW = 0 : W(P) + W(f) = 0, d’où W(f) = −200 J. Comme W(f) = −f × 4,0, on trouve f = 50 N.' },
       { type: 'example', text: 'Exemple 4 (coordonnées). F⃗ a pour coordonnées (3 ; 4) en newtons et AB⃗ a pour coordonnées (2 ; 5) en mètres. W(F) = 3 × 2 + 4 × 5 = 26 J.' },

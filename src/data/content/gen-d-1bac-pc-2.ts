@@ -38,7 +38,7 @@ export const GEN_D_1BAC_PC_2: Chapter[] = [
       { type: 'example', text: 'Exemple 1 (calculer Em). Une orange de masse 200 g passe à l’altitude z = 3,0 m avec la vitesse 4,0 m/s. Référence : le sol. Ec = ½ × 0,200 × 4,0² = 1,6 J. Epp = 0,200 × 10 × 3,0 = 6,0 J. Donc Em = 1,6 + 6,0 = 7,6 J.' },
       { type: 'example', text: 'Exemple 2 (chute libre). Une bille est lâchée sans vitesse d’une hauteur h = 5,0 m. En A : Em = m·g·h. Au sol, en B : Em = ½·m·v². La conservation donne ½·m·v² = m·g·h, d’où v = √(2·g·h) = √(2 × 10 × 5,0) = √100 = 10 m/s. La masse n’intervient pas.' },
       { type: 'example', text: 'Exemple 3 (pendule). Une petite boule est suspendue à un fil de longueur L = 0,80 m. On l’écarte de θ = 60° et on la lâche sans vitesse. Hauteur de départ au-dessus du point le plus bas : h = L·(1 − cos θ) = 0,80 × (1 − 0,5) = 0,40 m. La tension du fil est perpendiculaire à la trajectoire, son travail est nul, donc Em se conserve : v = √(2·g·h) = √(2 × 10 × 0,40) = √8,0 ≈ 2,8 m/s au point le plus bas.' },
-      { type: 'example', text: 'Exemple 4 (hauteur maximale). Yassine lance une balle verticalement vers le haut à 6,0 m/s depuis le niveau z = 0. Au sommet, la vitesse est nulle. ½·m·v₀² = m·g·h, donc h = v₀²/(2·g) = 36/20 = 1,8 m.' },
+      { type: 'example', text: 'Exemple 4 (hauteur maximale). Amnay lance une balle verticalement vers le haut à 6,0 m/s depuis le niveau z = 0. Au sommet, la vitesse est nulle. ½·m·v₀² = m·g·h, donc h = v₀²/(2·g) = 36/20 = 1,8 m.' },
       { type: 'h', text: '6. Erreurs fréquentes' },
       { type: 'list', items: [
         'Oublier le carré de la vitesse, ou laisser la masse en grammes. Écris les conversions avant le calcul.',
@@ -77,7 +77,7 @@ export const GEN_D_1BAC_PC_2: Chapter[] = [
       'Calculer une force de frottement, une distance d’arrêt ou une énergie dissipée',
     ],
     lesson: [
-      { type: 'p', text: 'Hamza descend une rue en pente à vélo sans pédaler, puis roule sur le plat : il finit par s’arrêter. Après un long freinage, les patins de frein sont chauds. Où est passée l’énergie mécanique du départ ? Elle n’a pas disparu : les frottements l’ont transformée en énergie thermique.' },
+      { type: 'p', text: 'Massine descend une rue en pente à vélo sans pédaler, puis roule sur le plat : il finit par s’arrêter. Après un long freinage, les patins de frein sont chauds. Où est passée l’énergie mécanique du départ ? Elle n’a pas disparu : les frottements l’ont transformée en énergie thermique.' },
       { type: 'h', text: '1. Les frottements' },
       { type: 'p', text: 'Quand un solide glisse sur un support avec frottement, la réaction R du support n’est plus perpendiculaire au déplacement. On la décompose en une composante normale RN, perpendiculaire au support, et une composante tangentielle f, appelée force de frottement, opposée au sens du mouvement. L’air exerce lui aussi une force de frottement sur les objets en mouvement.' },
       { type: 'rule', text: 'Travail d’une force de frottement d’intensité constante f sur un trajet de longueur L : W(f) = −f·L. Ce travail est négatif : il est résistant. Le travail de la composante normale RN est nul.' },
@@ -228,7 +228,7 @@ export const GEN_D_1BAC_PC_2: Chapter[] = [
         'Étape 5 : arrondir avec un nombre raisonnable de chiffres significatifs.',
       ] },
       { type: 'h', text: '5. Exemples résolus' },
-      { type: 'example', text: 'Exemple 1 (solide pesé). Salma met 6,84 g de saccharose dans son verre de thé. n = m/M = 6,84/342 = 0,0200 mol. Nombre de molécules : N = 0,0200 × 6,02×10²³ ≈ 1,20×10²² molécules.' },
+      { type: 'example', text: 'Exemple 1 (solide pesé). Tamou met 6,84 g de saccharose dans son verre de thé. n = m/M = 6,84/342 = 0,0200 mol. Nombre de molécules : N = 0,0200 × 6,02×10²³ ≈ 1,20×10²² molécules.' },
       { type: 'example', text: 'Exemple 2 (liquide mesuré). On dispose de 23 mL d’éthanol C₂H₆O, de masse volumique 0,79 g/mL. M = 2 × 12 + 6 + 16 = 46 g/mol. m = ρ·V = 0,79 × 23 = 18,17 g. n = 18,17/46 ≈ 0,40 mol.' },
       { type: 'example', text: 'Exemple 3 (volume à prélever). On veut 0,10 mol d’acide éthanoïque pur C₂H₄O₂, de densité 1,05. M = 24 + 4 + 32 = 60 g/mol. m = 0,10 × 60 = 6,0 g. ρ = 1,05 g/mL, donc V = m/ρ = 6,0/1,05 ≈ 5,7 mL.' },
       { type: 'example', text: 'Exemple 4 (solide dont on connaît le volume). Une pièce de fer a un volume de 2,0 cm³. Données : ρ = 7,8 g/cm³, M = 56 g/mol. m = 7,8 × 2,0 = 15,6 g. n = 15,6/56 ≈ 0,28 mol.' },

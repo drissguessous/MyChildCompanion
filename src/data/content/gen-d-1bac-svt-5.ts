@@ -280,7 +280,7 @@ export const GEN_D_1BAC_SVT_5: Chapter[] = [
       'Relier la pression artérielle au débit cardiaque, aux résistances et à la volémie',
     ],
     lesson: [
-      { type: 'p', text: 'Au centre de santé, l’infirmière place un brassard autour du bras de la grand-mère de Karim, le gonfle, puis annonce : « 13/8 ». Que signifient ces deux nombres ? Pourquoi en faut-il deux ? Et pourquoi lui a-t-elle demandé de rester assise au calme quelques minutes avant la mesure ?' },
+      { type: 'p', text: 'Au centre de santé, l’infirmière place un brassard autour du bras de la grand-mère de Lahcen, le gonfle, puis annonce : « 13/8 ». Que signifient ces deux nombres ? Pourquoi en faut-il deux ? Et pourquoi lui a-t-elle demandé de rester assise au calme quelques minutes avant la mesure ?' },
       { type: 'h', text: '1. Qu’est-ce que la pression artérielle ?' },
       { type: 'p', text: 'Le cœur éjecte le sang dans les artères. Le sang appuie alors sur leur paroi : c’est la pression artérielle. Elle permet au sang de circuler jusqu’aux organes. Elle varie à chaque battement : elle monte quand les ventricules se contractent (systole) et descend quand ils se relâchent (diastole). Elle ne tombe pas à zéro, car la paroi élastique des grosses artères, étirée pendant la systole, revient sur elle-même et continue de pousser le sang.' },
       { type: 'rule', text: 'Pression systolique (PS), ou maximale : environ 120 mmHg au repos chez l’adulte. Pression diastolique (PD), ou minimale : environ 80 mmHg. On dit « 12/8 » quand on l’exprime en cmHg. Pression différentielle : PS − PD.' },
@@ -413,7 +413,7 @@ export const GEN_D_1BAC_SVT_5: Chapter[] = [
       'Construire un schéma de régulation neuro-hormonale',
     ],
     lesson: [
-      { type: 'p', text: 'Après une longue marche au soleil près d’Errachidia, Karim a très soif et ses urines sont rares et foncées. Il a perdu de l’eau et des sels par la sueur : son volume sanguin a diminué et sa pression risque de baisser. Le réflexe nerveux réagit en quelques secondes, mais il ne peut pas remplacer l’eau perdue. Des hormones prennent le relais, avec l’aide des reins.' },
+      { type: 'p', text: 'Après une longue marche au soleil près d’Errachidia, Hamou a très soif et ses urines sont rares et foncées. Il a perdu de l’eau et des sels par la sueur : son volume sanguin a diminué et sa pression risque de baisser. Le réflexe nerveux réagit en quelques secondes, mais il ne peut pas remplacer l’eau perdue. Des hormones prennent le relais, avec l’aide des reins.' },
       { type: 'h', text: '1. Une hormone rapide : l’adrénaline' },
       { type: 'p', text: 'Lors d’un stress, d’un effort ou d’une chute de pression, l’orthosympathique stimule la médullosurrénale, partie centrale de la glande surrénale. Elle libère dans le sang l’adrénaline, avec un peu de noradrénaline. Ces hormones augmentent la fréquence et la force des battements, et contractent de nombreuses artérioles : la pression monte.' },
       { type: 'h', text: '2. Le système rénine-angiotensine-aldostérone' },
@@ -431,7 +431,7 @@ export const GEN_D_1BAC_SVT_5: Chapter[] = [
         'Étape 4 : noter l’effet, puis le retour vers la normale, avec le signe de la rétroaction négative.',
       ] },
       { type: 'h', text: '5. Exemples résolus' },
-      { type: 'example', text: 'Exemple 1 (Karim). Perte d’eau par la sueur → pression osmotique du sang en hausse et volémie en baisse → plus d’ADH et soif → plus d’eau réabsorbée par le rein et eau bue → urines rares et concentrées, volémie et pression osmotique rétablies.' },
+      { type: 'example', text: 'Exemple 1 (Hamou). Perte d’eau par la sueur → pression osmotique du sang en hausse et volémie en baisse → plus d’ADH et soif → plus d’eau réabsorbée par le rein et eau bue → urines rares et concentrées, volémie et pression osmotique rétablies.' },
       { type: 'example', text: 'Exemple 2 (calculer la réabsorption). Les reins filtrent environ 180 L de plasma par jour et rejettent 1,5 L d’urine. Volume réabsorbé : 180 − 1,5 = 178,5 L. Pourcentage : 178,5/180 × 100 ≈ 99,2 %. Une petite variation de cette réabsorption change donc beaucoup le volume d’urine.' },
       { type: 'example', text: 'Exemple 3 (médicament). Un patient hypertendu reçoit un inhibiteur de l’enzyme de conversion. L’angiotensine II diminue : moins de vasoconstriction, moins d’aldostérone, donc moins de Na⁺ et d’eau retenus. Les résistances et la volémie baissent, et la pression aussi.' },
       { type: 'example', text: 'Exemple 4 (expérience). Chez un animal, on rétrécit l’artère d’un rein. La pression diminue dans ce rein, qui libère davantage de rénine. L’angiotensine II et l’aldostérone augmentent, et une hypertension s’installe. Le rein participe donc à la régulation de la pression par voie hormonale.' },

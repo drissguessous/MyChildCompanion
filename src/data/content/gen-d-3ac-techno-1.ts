@@ -6,7 +6,7 @@ export const GEN_D_3AC_TECHNO_1: Chapter[] = [
     title: 'L’approche fonctionnelle',
     objectives: ['Distinguer un besoin d’un produit', 'Exprimer un besoin à l’aide de la bête à cornes', 'Valider un besoin en posant les bonnes questions', 'Situer les étapes de l’approche fonctionnelle'],
     lesson: [
-      { type: 'p', text: 'Salma étudie le soir dans une chambre peu éclairée. Elle dit : « Il me faut une lampe de bureau. » A-t-elle vraiment besoin d’une lampe ? Non : elle a besoin d’éclairer son plan de travail. La lampe est une solution parmi d’autres. Penser d’abord au besoin et au service rendu, avant de penser à l’objet, c’est le principe de l’approche fonctionnelle.' },
+      { type: 'p', text: 'Dounia étudie le soir dans une chambre peu éclairée. Elle dit : « Il me faut une lampe de bureau. » A-t-elle vraiment besoin d’une lampe ? Non : elle a besoin d’éclairer son plan de travail. La lampe est une solution parmi d’autres. Penser d’abord au besoin et au service rendu, avant de penser à l’objet, c’est le principe de l’approche fonctionnelle.' },
       { type: 'h', text: '1. Le besoin et le produit' },
       { type: 'rule', text: 'Le besoin est une nécessité ou un désir éprouvé par un utilisateur. Le produit est ce qui est fourni à l’utilisateur pour satisfaire ce besoin : un objet (un cartable), un service (le transport en tramway) ou un système (un distributeur de billets).' },
       { type: 'p', text: 'Un même besoin peut être satisfait par plusieurs produits. Pour se déplacer de Salé à Rabat, on peut prendre le tramway, le bus, le vélo ou la voiture. Si on nomme tout de suite un produit, on ferme la porte aux autres idées.' },
@@ -173,7 +173,7 @@ export const GEN_D_3AC_TECHNO_1: Chapter[] = [
     title: 'La hiérarchisation des fonctions : le tri croisé',
     objectives: ['Expliquer pourquoi on hiérarchise les fonctions', 'Remplir une matrice de tri croisé', 'Calculer le total et le pourcentage de chaque fonction', 'Classer les fonctions et interpréter l’histogramme'],
     lesson: [
-      { type: 'p', text: 'Pour choisir un téléphone, Yassine hésite : l’autonomie compte-t-elle plus que l’appareil photo ? Et le prix ? Comparer tout en même temps est difficile. Comparer deux qualités à la fois est beaucoup plus simple. Le tri croisé utilise cette idée pour classer les fonctions d’un produit.' },
+      { type: 'p', text: 'Pour choisir un téléphone, Anir hésite : l’autonomie compte-t-elle plus que l’appareil photo ? Et le prix ? Comparer tout en même temps est difficile. Comparer deux qualités à la fois est beaucoup plus simple. Le tri croisé utilise cette idée pour classer les fonctions d’un produit.' },
       { type: 'h', text: '1. Pourquoi hiérarchiser ?' },
       { type: 'rule', text: 'Hiérarchiser les fonctions, c’est les classer de la plus importante à la moins importante pour l’utilisateur. Ce classement aide le concepteur à répartir ses efforts et le budget du projet.' },
       { type: 'h', text: '2. Le principe du tri croisé' },
