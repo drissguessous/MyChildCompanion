@@ -16,6 +16,7 @@ errs=$(echo "$all" | grep -v "src/data/content/gen-"; for g in "${ok[@]}"; do ec
 if [ -n "$(echo "$errs" | tr -d '[:space:]')" ]; then echo "$errs" | head; cp /tmp/content-done.bak scripts/content-done.json; node scripts/wire-generated.mjs; exit 1; fi
 r=$( (npm run -s check:tone && npm run -s check:i18n && npm run -s check:content) 2>&1) || { echo "$r" | tail -8; cp /tmp/content-done.bak scripts/content-done.json; node scripts/wire-generated.mjs; exit 1; }
 echo "$r" | grep "Contenu"
+git add -u src/data/content
 git add scripts src/data/chapters.ts src/data/exams-generated.ts src/data/programme
 git add -f $(printf "src/data/content/gen-%s.ts " "${ok[@]}")
 git commit -q -m "Contenu : ${ok[*]}"
