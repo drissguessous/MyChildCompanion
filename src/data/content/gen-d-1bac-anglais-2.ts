@@ -38,7 +38,7 @@ export const GEN_D_1BAC_ANGLAIS_2: Chapter[] = [
         'Step 5: check the punctuation. “How about”, “Why don’t we” and “Shall we” need a question mark. “Let’s” does not.',
       ] },
       { type: 'h', text: '6. Worked examples' },
-      { type: 'example', text: 'Example 1 (choosing the form). Complete: “What about ___ (visit) the Ghali Tower?” The word before the gap is “about”, a preposition. So we need -ing: What about visiting the Ghali Tower?' },
+      { type: 'example', text: 'Example 1 (choosing the form). Complete: “What about ___ (visit) the Hassan Tower?” The word before the gap is “about”, a preposition. So we need -ing: What about visiting the Hassan Tower?' },
       { type: 'example', text: 'Example 2 (rewriting). Rewrite with “Why don’t we”: “Let’s clean the beach.” Both expressions take the base form, so the verb does not change. We add a question mark: Why don’t we clean the beach?' },
       { type: 'example', text: 'Example 3 (a full dialogue). Hiba: “Our street is full of rubbish. How about organizing a clean-up day?” Allal: “Sounds great! Shall we do it this Friday?” Hiba: “I’d rather not. Many people are busy on Fridays. Why don’t we choose Sunday morning?” Allal: “Good idea. I suggest asking the neighbours to join us.” Notice that Hiba refuses politely: she gives a reason and then offers another day.' },
       { type: 'h', text: '7. Common mistakes' },
