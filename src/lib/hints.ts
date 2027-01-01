@@ -2,7 +2,7 @@
  * « Explique-moi » : une piste de méthode pour chaque question, sans donner la réponse
  * (le corrigé reste protégé par le mot de passe parent).
  */
-import { CHAPTERS, getChapter } from '../data';
+import { chaptersFor, getChapter } from '../data';
 import type { Chapter, Question } from '../data/types';
 import type { Activity } from './activities';
 import { unitOf } from './activities';
@@ -65,7 +65,7 @@ export function hintFor(q: Question, act: Activity): Hint {
   if (act.kind === 'exercice') ch = getChapter(act.refId);
   else if (act.kind === 'entrainement') skillId = act.refId.split(':')[0];
   else if (act.kind === 'bilan') { ch = getChapter(unit); if (!ch && getSkill(unit)) skillId = unit; }
-  else ch = CHAPTERS.find((c) => c.levelId === act.levelId && c.subjectId === act.subjectId);
+  else ch = act.subjectId && chaptersFor(act.levelId, act.subjectId)[0];
   const lang = ch?.lang ?? act.lang;
   const tipLang = lang === 'ar' ? 'ar' : 'fr';
   return {

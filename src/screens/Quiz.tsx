@@ -122,7 +122,11 @@ export function Quiz({ mode, refId, resume }: { mode: ActivityKind; refId: strin
   // bilan et entraînement ont une graine aléatoire : la clé ignore la graine, le brouillon garde le refId exact
   const stable = mode === 'bilan' || mode === 'entrainement' ? refId.split(':').filter((_, i, a) => !(mode === 'bilan' ? i === 2 : i === a.length - 2)).join(':') : refId;
   const draftKey = `${mode}:${stable}`;
-  const [draft] = useState(() => (child ? state.drafts?.[child.id]?.[draftKey] : undefined));
+  const [draft] = useState(() => {
+    const d = child ? state.drafts?.[child.id]?.[draftKey] : undefined;
+    // Cours enrichi depuis l'enregistrement : les réponses ne correspondent plus aux questions
+    return d && (d.total ?? -1) === (resolveActivity(mode, d.refId)?.questions.length ?? 0) ? d : undefined;
+  });
   const sameRef = draft?.refId === refId;
   useEffect(() => {
     if (draft && !sameRef && mode === 'entrainement') nav.replace({ name: 'Quiz', mode, refId: draft.refId, resume: true });
@@ -136,7 +140,7 @@ export function Quiz({ mode, refId, resume }: { mode: ActivityKind; refId: strin
   function setAnswers(u: Answers | ((a: Answers) => Answers)) {
     setAnswersRaw((prev) => {
       const next = typeof u === 'function' ? u(prev) : u;
-      if (child) saveDraft(child.id, draftKey, Object.keys(next).length ? { refId, answers: next, elapsedSec: Math.round((Date.now() - startedAt) / 1000), savedAt: new Date().toISOString() } : undefined);
+      if (child) saveDraft(child.id, draftKey, Object.keys(next).length ? { refId, total: act?.questions.length, answers: next, elapsedSec: Math.round((Date.now() - startedAt) / 1000), savedAt: new Date().toISOString() } : undefined);
       return next;
     });
   }
@@ -281,18 +285,19 @@ export function Result({ attemptId }: { attemptId: string }) {
   const act = resolveActivity(attempt.kind, attempt.refId);
   const questions = act?.questions ?? [];
   const g = gradeAll(questions, attempt.answers, attempt.openGrades);
+  const changed = g.total !== attempt.total; // cours enrichi depuis : la note enregistrée fait foi
   const x = coach.ctx(child, child.teacher, lang);
   const sameRef = (a: Attempt) => (attempt.kind === 'entrainement' ? a.refId.split(':')[0] === attempt.refId.split(':')[0] : a.refId === attempt.refId);
   const previous = state.attempts
     .filter((a) => a.childId === child.id && a.kind === attempt.kind && sameRef(a) && a.date < attempt.date)
     .sort((a, b) => b.date.localeCompare(a.date))[0];
-  const autoRatio = g.autoTotal > 0 ? g.autoEarned / g.autoTotal : attempt.earned / Math.max(1, attempt.total);
+  const autoRatio = !changed && g.autoTotal > 0 ? g.autoEarned / g.autoTotal : attempt.earned / Math.max(1, attempt.total);
   const prevRatio = previous ? previous.earned / Math.max(1, previous.total) : undefined;
   const msg = coach.resultMessage(x, autoRatio, prevRatio, attempt.date.length);
   const ok = g.outcomes.filter((o) => o.status === 'correct').length;
   const review = g.outcomes.filter((o) => o.status === 'review').length;
   const pending = g.outcomes.filter((o) => o.status === 'pending').length;
-  const mastery = attempt.kind === 'bilan' ? masteryFromBilan(attempt.refId, attempt.answers) : [];
+  const mastery = attempt.kind === 'bilan' && !changed ? masteryFromBilan(attempt.refId, attempt.answers) : [];
 
   return (
     <Screen title={t('Résultat')}>

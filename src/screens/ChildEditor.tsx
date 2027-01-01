@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { Switch, View } from 'react-native';
 import { LEVELS } from '../data/curriculum';
+import { hasArabicSciences, hasPioneer } from '../data/programme';
 import { useI18n } from '../i18n';
 import { ensurePermission, remindersSupported } from '../lib/reminders';
 import { useApp } from '../store/AppContext';
@@ -77,12 +78,30 @@ function ChildForm({ initial, onboarding }: { initial?: Child; onboarding?: bool
             <Muted style={{ marginBottom: 6 }}>{cycle(cy)}</Muted>
             <Row>
               {LEVELS.filter((l) => l.cycle === cy).map((l) => (
-                <Chip key={l.id} label={l.short === l.id ? l.id : `${l.id} · ${l.short}`} active={c.levelId === l.id} onPress={() => set({ levelId: l.id })} />
+                <Chip key={l.id} label={l.short === l.id ? l.id : `${l.base ?? l.id} · ${l.short}`} active={c.levelId === l.id} onPress={() => set({ levelId: l.id })} />
               ))}
             </Row>
           </View>
         ))}
         {lvl && <Muted style={{ marginBottom: 12 }}>{level(lvl)}</Muted>}
+        {lvl && hasArabicSciences(lvl.id) && (
+          <View style={{ marginBottom: 12 }}>
+            <P style={{ fontWeight: '700', marginBottom: 6 }}>{t('Langue des maths et des sciences')}</P>
+            <Row>
+              <Chip label={t('En français')} active={c.scienceLang !== 'ar'} onPress={() => set({ scienceLang: 'fr' })} />
+              <Chip label={t('En arabe')} active={c.scienceLang === 'ar'} onPress={() => set({ scienceLang: 'ar' })} />
+            </Row>
+          </View>
+        )}
+        {lvl && hasPioneer(lvl.id) && (
+          <Row style={{ justifyContent: 'space-between', marginBottom: 12 }}>
+            <View style={{ flex: 1 }}>
+              <P style={{ fontWeight: '700' }}>{t('École pionnière')}</P>
+              <Muted>{t('Les leçons suivent l’ordre de l’année dans les écoles pionnières.')}</Muted>
+            </View>
+            <Switch value={!!c.pioneer} onValueChange={(v) => set({ pioneer: v })} trackColor={{ true: C.primary }} />
+          </Row>
+        )}
         <Row style={{ justifyContent: 'space-between', marginTop: 4 }}>
           <View style={{ flex: 1 }}>
             <P style={{ fontWeight: '700' }}>{t('Chronomètre pendant les examens')}</P>

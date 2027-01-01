@@ -2,6 +2,7 @@
  * Générateurs d'exercices : entraînement illimité, bilans et défis famille.
  * Déterministes à partir d'une graine, pour pouvoir recalculer le corrigé.
  */
+import { baseLevel } from '../data/curriculum';
 import type { Question, SubjectId } from '../data/types';
 
 export function rng(seed: number) {
@@ -130,6 +131,7 @@ export const getSkill = (id: string) => SKILLS.find((s) => s.id === id);
 
 /** Compétences du niveau, puis celles des niveaux précédents (mise à niveau). */
 export function skillsFor(levelId: string, levelOrder: string[]): { current: Skill[]; review: Skill[] } {
+  levelId = baseLevel(levelId); // une filière partage les automatismes de son année
   const idx = levelOrder.indexOf(levelId);
   const before = new Set(levelOrder.slice(Math.max(0, idx - 2), idx));
   const current = SKILLS.filter((s) => s.levels.includes(levelId));

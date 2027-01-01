@@ -12,7 +12,27 @@ export type SubjectId =
   | 'pc'
   | 'hg'
   | 'islamique'
-  | 'philo';
+  | 'philo'
+  | 'amazigh'
+  | 'informatique'
+  | 'techno'
+  | 'famille'
+  | 'arts'
+  | 'eps'
+  | 'traduction'
+  | 'si'
+  | 'agro'
+  | 'eco'
+  | 'compta'
+  | 'orga'
+  | 'droit'
+  | 'infogestion'
+  | 'langue'
+  | 'adab'
+  | 'tafsir'
+  | 'fiqh'
+  | 'faraid'
+  | 'design';
 
 export interface Subject {
   id: SubjectId;
@@ -30,6 +50,12 @@ export interface Level {
   gradeScale: 10 | 20;
   subjects: SubjectId[];
   certifyingExam?: string;
+  /** Filière : niveau général de référence (automatismes, rappels des années précédentes). */
+  base?: string;
+  /** Matières dont le programme est celui d'un autre niveau ou d'une autre filière. */
+  from?: Partial<Record<SubjectId, string>>;
+  /** Unités d'une matière réservées à une autre option (texte recherché dans le nom de l'unité ou de la leçon). */
+  exclude?: Partial<Record<SubjectId, string>>;
 }
 
 export type Block =
@@ -79,5 +105,7 @@ export interface Exam {
   durationMin: number;
   kind: 'controle' | 'examen-blanc';
   instructions: string;
+  /** Si présent : seules filières concernées par ce sujet. */
+  tracks?: string[];
   sections: ExamSection[];
 }

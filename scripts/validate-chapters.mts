@@ -15,6 +15,22 @@ const errs: string[] = [];
 const fail = (m: string) => errs.push(m);
 const right = (q: Question) => (q.type === 'qcm' || q.type === 'tf' ? q.answer : q.type === 'number' ? String(q.answer).replace('.', ',') : q.type === 'text' ? q.accept[0] : 'x');
 const expected = manifestPath ? (JSON.parse(readFileSync(manifestPath, 'utf8'))[group] as { id: string; levelId: string; subjectId: string }[]) : undefined;
+/** Exigences des cours détaillés (lots d-…). */
+function checkDetail(c: Chapter, where: string) {
+  const l = c.levelId; const light = ['eps', 'arts'].includes(c.subjectId);
+  const [words, blocks, examples, exos] = light ? [90, 6, 1, 5] : /^[12]AP/.test(l) ? [110, 8, 2, 8] : /AP/.test(l) ? [180, 9, 3, 8] : /AC/.test(l) ? [270, 11, 3, 10] : [370, 12, 3, 10];
+  const text = c.lesson.map((b) => ('text' in b ? b.text : b.items.join(' '))).join(' ');
+  const n = Math.round(text.split(/\s+/).length * (c.lang === 'ar' ? 1.25 : 1));
+  if (n < words) fail(`${where}: cours trop court (${n} mots comptés, minimum ${words})`);
+  if (c.lesson.length < blocks) fail(`${where}: ${c.lesson.length} blocs, minimum ${blocks}`);
+  if (c.lesson.filter((b) => b.type === 'example').length < examples) fail(`${where}: au moins ${examples} exemples`);
+  if (c.exercises.length < exos) fail(`${where}: ${c.exercises.length} exercices, minimum ${exos}`);
+  const qcm = c.exercises.filter((q) => q.type === 'qcm');
+  if (qcm.length > 3 && new Set(qcm.map((q) => (q as { answer: number }).answer)).size < 2) fail(`${where}: la bonne réponse des QCM est toujours à la même place`);
+  const e = expected?.find((x) => x.id === c.id) as { lang?: string } | undefined;
+  if (e?.lang && e.lang !== 'zgh' && e.lang !== c.lang) fail(`${where}: langue attendue ${e.lang}`);
+  if (/<[a-z]+>|\*\*|\$[^$]+\$|\\frac/.test(text)) fail(`${where}: balises ou LaTeX interdits dans le texte`);
+}
 const ids = new Set<string>();
 for (const c of chapters) {
   const where = c.id ?? '(sans id)';
@@ -30,6 +46,7 @@ for (const c of chapters) {
   if (!c.lesson?.some((b) => b.type === 'rule')) fail(`${where}: aucun bloc « rule » (à retenir)`);
   for (const b of c.lesson ?? []) if (b.type === 'tip' && FORBIDDEN.test(b.text)) fail(`${where}: astuce contraire à la charte : ${b.text}`);
   if ((c.exercises?.length ?? 0) < 5) fail(`${where}: moins de 5 exercices`);
+  if (group?.startsWith('d-')) checkDetail(c, where);
   const qids = new Set<string>();
   for (const q of c.exercises ?? []) {
     if (qids.has(q.id)) fail(`${where}/${q.id}: id de question en double`); qids.add(q.id);

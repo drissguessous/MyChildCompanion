@@ -42,6 +42,9 @@ function CorrectionBody({ attemptId }: { attemptId: string }) {
   const earned = g.outcomes.reduce((s, o) => s + o.earned, 0);
   const grade = toScale(earned, g.total, attempt.scale);
 
+  // Cours enrichi depuis cet exercice : les questions ont changé, la note enregistrée est conservée
+  if (g.total !== attempt.total) return <Card><P>{t('Ce cours a été enrichi depuis cet exercice. La note est conservée ({a}/{b}), mais la correction détaillée n’est plus disponible.', { a: formatGrade(attempt.grade), b: attempt.scale })}</P></Card>;
+
   function save() {
     saveAttempt({ ...attempt, openGrades, earned, grade, provisional: !allGraded });
     setSaved(true);

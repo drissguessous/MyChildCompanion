@@ -4,8 +4,8 @@
  * séances courtes (3 tâches par jour), un jour de repos par semaine,
  * un examen blanc en fin de semaine quand il existe, bilan final.
  */
-import { CHAPTERS, examsFor, getChapter } from '../data';
-import { LEVELS } from '../data/curriculum';
+import { examsFor, getChapter, levelChapters, type ProgrammeOptions } from '../data';
+import { BASE_LEVEL_IDS } from '../data/curriculum';
 import { getSkill, skillsFor } from './generators';
 import { gradeAll, type Answers } from './grading';
 import { resolveActivity, unitOf, unitTitle } from './activities';
@@ -59,7 +59,7 @@ export function masteryFromBilan(refId: string, answers: Answers): Mastery[] {
   return [...byUnit.entries()].map(([unit, v]) => ({ unit, title: unitTitle(unit), ratio: v.ok / v.n })).sort((a, b) => a.ratio - b.ratio);
 }
 
-export function buildPlan(childId: string, levelId: string, mastery: Mastery[], start = new Date()): Plan {
+export function buildPlan(childId: string, levelId: string, mastery: Mastery[], start = new Date(), opts: ProgrammeOptions = {}): Plan {
   const weak = mastery.filter((m) => m.ratio < 0.6);
   const medium = mastery.filter((m) => m.ratio >= 0.6 && m.ratio < 0.85);
   const strong = mastery.filter((m) => m.ratio >= 0.85);
@@ -86,10 +86,10 @@ export function buildPlan(childId: string, levelId: string, mastery: Mastery[], 
   ];
   // Chapitres de l'année non couverts par le bilan : lecture + exercices
   const covered = new Set(mastery.map((m) => m.unit));
-  for (const c of CHAPTERS.filter((ch) => ch.levelId === levelId && !covered.has(ch.id))) {
+  for (const c of levelChapters(levelId, undefined, opts).filter((ch) => !covered.has(ch.id))) {
     queue.push(task('lesson', c.id, c.title), task('exercice', c.id, c.title));
   }
-  const fillers = skillsFor(levelId, LEVELS.map((l) => l.id)).current;
+  const fillers = skillsFor(levelId, BASE_LEVEL_IDS).current;
   const exams = examsFor(levelId);
 
   const days: PlanDay[] = [];

@@ -23,6 +23,7 @@ export interface Child {
   avatar: Avatar;
   teacher: Teacher;
   scienceLang: 'fr' | 'ar';
+  pioneer?: boolean; // école pionnière (répartition annuelle propre)
   chronoEnabled: boolean;
   createdAt: string;
   reminder?: { enabled: boolean; hour: number; minute: number };
@@ -59,6 +60,7 @@ export interface ParentAuth {
 
 export interface Draft {
   refId: string; // pour bilan/entraînement, contient la graine des questions
+  total?: number; // nombre de questions au moment de l'enregistrement
   answers: Answers;
   elapsedSec: number; // temps déjà passé, le chrono reprend là où il était
   savedAt: string;

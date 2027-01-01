@@ -33,6 +33,7 @@ for (const s of SKILLS) for (let seed = 1; seed < 40; seed++) {
 }
 for (const lvl of Object.keys(PROGRAMME)) {
   const act = resolveActivity('bilan', bilanRef(lvl, 7));
+  if (act && act.questions.length > 45) fail(`${lvl}: bilan trop long (${act.questions.length})`);
   if (!act || act.questions.length < 4) fail(`${lvl}: bilan trop court (${act?.questions.length ?? 0})`);
   const ans = Object.fromEntries(act.questions.map((q, i) => [q.id, i % 2 ? right(q) : '']));
   const plan = buildPlan('x', lvl, masteryFromBilan(act.refId, ans));
@@ -40,6 +41,7 @@ for (const lvl of Object.keys(PROGRAMME)) {
 }
 const demo = buildDemoState(undefined);
 if (demo.children.length !== 3 || !Object.keys(demo.plans).length) fail('démo incomplète');
+if (demo.attempts.length > 400) fail('démo trop lourde');
 for (const a of demo.attempts) if (!resolveActivity(a.kind, a.refId)) fail(`démo : activité introuvable ${a.kind} ${a.refId}`);
 const rem = plannedReminders(demo);
 if (!rem.length) fail('aucun rappel planifié pour la démo');
@@ -52,4 +54,4 @@ if (matchChoice('réponse B', ['x', 'y', 'z']) !== 1 || matchChoice('la troisiè
 if (matchTrueFalse('c’est vrai') !== true || matchTrueFalse('faux') !== false) fail('dictée vrai/faux');
 
 if (errors) { console.error(`\n${errors} erreur(s).`); process.exit(1); }
-console.log(`✓ Contenu et logique vérifiés : ${CHAPTERS.length} cours, ${EXAMS_LIST.length} examens, ${SKILLS.length} générateurs × 39 graines, 12 bilans et plans, démo (${demo.attempts.length} tentatives, ${rem.length} rappels).`);
+console.log(`✓ Contenu et logique vérifiés : ${CHAPTERS.length} cours, ${EXAMS_LIST.length} examens, ${SKILLS.length} générateurs × 39 graines, bilans et plans de ${Object.keys(PROGRAMME).length} niveaux et filières, démo (${demo.attempts.length} tentatives, ${rem.length} rappels).`);

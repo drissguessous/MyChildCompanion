@@ -3,6 +3,7 @@ import { Pressable, Text, View } from 'react-native';
 import { getLevel, LEVELS } from '../data/curriculum';
 import { useI18n } from '../i18n';
 import { bilanRef, practiceRef } from '../lib/activities';
+import { optionsOf } from '../lib/options';
 import { badgesFor } from '../lib/badges';
 import { generate, skillsFor, weekNumber } from '../lib/generators';
 import { buildPlan, masteryFromBilan, planProgress } from '../lib/plan';
@@ -50,7 +51,7 @@ export function PlanScreen({ fromAttempt }: { fromAttempt?: string }) {
     if (!child || !attempt || attempt.kind !== 'bilan') return;
     const existing = state.plans[child.id];
     if (existing && existing.createdAt > attempt.date) return;
-    savePlan(buildPlan(child.id, child.levelId, masteryFromBilan(attempt.refId, attempt.answers)));
+    savePlan(buildPlan(child.id, child.levelId, masteryFromBilan(attempt.refId, attempt.answers), undefined, optionsOf(child)));
   }, [attempt?.id]); // eslint-disable-line react-hooks/exhaustive-deps
   if (!child) return null;
   const plan = state.plans[child.id];
@@ -60,7 +61,7 @@ export function PlanScreen({ fromAttempt }: { fromAttempt?: string }) {
       <Screen title={t('Mon plan')}>
         <TeacherBubble avatar={child.teacher.avatar} name={child.teacher.name}
           text={t('Pour te préparer un plan rien que pour toi, je commence par un petit bilan. Ce n’est pas une note : ça m’aide à savoir ce que tu sais déjà.')} />
-        <Btn icon="🗺️" label={t('Commencer mon bilan')} onPress={() => nav.push({ name: 'Quiz', mode: 'bilan', refId: bilanRef(child.levelId) })} />
+        <Btn icon="🗺️" label={t('Commencer mon bilan')} onPress={() => nav.push({ name: 'Quiz', mode: 'bilan', refId: bilanRef(child.levelId, undefined, optionsOf(child)) })} />
       </Screen>
     );
   }
@@ -119,7 +120,7 @@ export function PlanScreen({ fromAttempt }: { fromAttempt?: string }) {
       })}
       <Row gap={10}>
         <Btn small kind="soft" icon="🖨️" label={t('Imprimer le plan')} loading={printing} onPress={printPlan} />
-        <Btn small kind="ghost" icon="🗺️" label={t('Refaire un bilan')} onPress={() => nav.push({ name: 'Quiz', mode: 'bilan', refId: bilanRef(child.levelId) })} />
+        <Btn small kind="ghost" icon="🗺️" label={t('Refaire un bilan')} onPress={() => nav.push({ name: 'Quiz', mode: 'bilan', refId: bilanRef(child.levelId, undefined, optionsOf(child)) })} />
       </Row>
     </Screen>
   );

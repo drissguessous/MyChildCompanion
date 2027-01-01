@@ -6,6 +6,7 @@ import { topicsFor } from '../data/programme';
 import type { Block, SubjectId } from '../data/types';
 import { useI18n } from '../i18n';
 import { practiceRef } from '../lib/activities';
+import { optionsOf } from '../lib/options';
 import { skillsFor } from '../lib/generators';
 import { formatGrade } from '../lib/grading';
 import { html, printHtml } from '../lib/print';
@@ -31,7 +32,7 @@ export function SubjectScreen({ subjectId }: { subjectId: SubjectId }) {
   if (!child) return null;
   const s = SUBJECTS[subjectId];
   const level = getLevel(child.levelId);
-  const topics = topicsFor(level.id, subjectId);
+  const topics = topicsFor(level.id, subjectId, optionsOf(child));
   const exams = examsFor(level.id, subjectId);
   const skills = skillsFor(level.id, LEVELS.map((l) => l.id)).current.filter((k) => k.subjectId === subjectId);
   const mine = state.attempts.filter((a) => a.childId === child.id);

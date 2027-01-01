@@ -1,0 +1,3505 @@
+{
+ "d-3ac-hg-1": [
+  {
+   "id": "3AC-hg-o1",
+   "unit": "التاريخ",
+   "topic": "ازدهار الرأسمالية الأوربية خلال القرن 19م",
+   "topicFr": null,
+   "levelId": "3AC",
+   "subjectId": "hg",
+   "lang": "ar"
+  },
+  {
+   "id": "3AC-hg-o2",
+   "unit": "التاريخ",
+   "topic": "الإمبريالية وليدة الرأسمالية",
+   "topicFr": null,
+   "levelId": "3AC",
+   "subjectId": "hg",
+   "lang": "ar"
+  },
+  {
+   "id": "3AC-hg-1",
+   "unit": "التاريخ",
+   "topic": "الضغط الاستعماري على المغرب",
+   "topicFr": "Les pressions coloniales sur le Maroc",
+   "levelId": "3AC",
+   "subjectId": "hg",
+   "lang": "ar"
+  },
+  {
+   "id": "3AC-hg-o3",
+   "unit": "التاريخ",
+   "topic": "الحرب العالمية الأولى: الأسباب والنتائج",
+   "topicFr": null,
+   "levelId": "3AC",
+   "subjectId": "hg",
+   "lang": "ar"
+  },
+  {
+   "id": "3AC-hg-o4",
+   "unit": "التاريخ",
+   "topic": "انهيار الإمبراطورية العثمانية والتدخل الاستعماري في المشرق العربي",
+   "topicFr": null,
+   "levelId": "3AC",
+   "subjectId": "hg",
+   "lang": "ar"
+  },
+  {
+   "id": "3AC-hg-o5",
+   "unit": "التاريخ",
+   "topic": "أزمة 1929: الأسباب والمظاهر والنتائج",
+   "topicFr": null,
+   "levelId": "3AC",
+   "subjectId": "hg",
+   "lang": "ar"
+  },
+  {
+   "id": "3AC-hg-o6",
+   "unit": "التاريخ",
+   "topic": "ظاهرة الأنظمة الديكتاتورية: دراسة حالة النازية",
+   "topicFr": null,
+   "levelId": "3AC",
+   "subjectId": "hg",
+   "lang": "ar"
+  }
+ ],
+ "d-3ac-hg-2": [
+  {
+   "id": "3AC-hg-o7",
+   "unit": "التاريخ",
+   "topic": "الحرب العالمية الثانية: الأسباب والنتائج",
+   "topicFr": null,
+   "levelId": "3AC",
+   "subjectId": "hg",
+   "lang": "ar"
+  },
+  {
+   "id": "3AC-hg-o8",
+   "unit": "التاريخ",
+   "topic": "القضية الفلسطينية والصراع العربي الإسرائيلي",
+   "topicFr": null,
+   "levelId": "3AC",
+   "subjectId": "hg",
+   "lang": "ar"
+  },
+  {
+   "id": "3AC-hg-2",
+   "unit": "التاريخ",
+   "topic": "المغرب: الكفاح من أجل الاستقلال وإتمام الوحدة الترابية",
+   "topicFr": "Le Maroc : la lutte pour l'indépendance et le parachèvement de l'intégrité territoriale",
+   "levelId": "3AC",
+   "subjectId": "hg",
+   "lang": "ar"
+  },
+  {
+   "id": "3AC-hg-o9",
+   "unit": "التاريخ",
+   "topic": "المراحل الكبرى لبناء الدولة المغربية الحديثة",
+   "topicFr": null,
+   "levelId": "3AC",
+   "subjectId": "hg",
+   "lang": "ar"
+  },
+  {
+   "id": "3AC-hg-o10",
+   "unit": "التاريخ",
+   "topic": "ملف حول المقاومة المغربية",
+   "topicFr": null,
+   "levelId": "3AC",
+   "subjectId": "hg",
+   "lang": "ar"
+  },
+  {
+   "id": "3AC-hg-o11",
+   "unit": "الجغرافيا",
+   "topic": "المغرب العربي: عناصر الوحدة والتنوع",
+   "topicFr": null,
+   "levelId": "3AC",
+   "subjectId": "hg",
+   "lang": "ar"
+  },
+  {
+   "id": "3AC-hg-o12",
+   "unit": "الجغرافيا",
+   "topic": "المغرب العربي بين التكامل والتحديات",
+   "topicFr": null,
+   "levelId": "3AC",
+   "subjectId": "hg",
+   "lang": "ar"
+  },
+  {
+   "id": "3AC-hg-o13",
+   "unit": "الجغرافيا",
+   "topic": "اتحاد المغرب العربي خيار استراتيجي للتكتل الإقليمي",
+   "topicFr": null,
+   "levelId": "3AC",
+   "subjectId": "hg",
+   "lang": "ar"
+  }
+ ],
+ "d-3ac-hg-3": [
+  {
+   "id": "3AC-hg-o14",
+   "unit": "الجغرافيا",
+   "topic": "الاتحاد الأوربي: إمكانياته ومكانته الاقتصادية في العالم",
+   "topicFr": null,
+   "levelId": "3AC",
+   "subjectId": "hg",
+   "lang": "ar"
+  },
+  {
+   "id": "3AC-hg-o15",
+   "unit": "الجغرافيا",
+   "topic": "الاتحاد الأوربي بين الاندماج والمنافسة",
+   "topicFr": null,
+   "levelId": "3AC",
+   "subjectId": "hg",
+   "lang": "ar"
+  },
+  {
+   "id": "3AC-hg-o16",
+   "unit": "الجغرافيا",
+   "topic": "معيقات التكتلات الجهوية: مقارنة بين الاتحاد الأوربي والمغرب العربي",
+   "topicFr": null,
+   "levelId": "3AC",
+   "subjectId": "hg",
+   "lang": "ar"
+  },
+  {
+   "id": "3AC-hg-o17",
+   "unit": "الجغرافيا",
+   "topic": "الولايات المتحدة الأمريكية قوة عالمية",
+   "topicFr": null,
+   "levelId": "3AC",
+   "subjectId": "hg",
+   "lang": "ar"
+  },
+  {
+   "id": "3AC-hg-o18",
+   "unit": "الجغرافيا",
+   "topic": "اليابان قوة تكنولوجية",
+   "topicFr": null,
+   "levelId": "3AC",
+   "subjectId": "hg",
+   "lang": "ar"
+  },
+  {
+   "id": "3AC-hg-o19",
+   "unit": "الجغرافيا",
+   "topic": "روسيا ورهانات التحول",
+   "topicFr": null,
+   "levelId": "3AC",
+   "subjectId": "hg",
+   "lang": "ar"
+  },
+  {
+   "id": "3AC-hg-o20",
+   "unit": "الجغرافيا",
+   "topic": "مصر نموذج تنموي عربي",
+   "topicFr": null,
+   "levelId": "3AC",
+   "subjectId": "hg",
+   "lang": "ar"
+  }
+ ],
+ "d-3ac-hg-4": [
+  {
+   "id": "3AC-hg-o21",
+   "unit": "الجغرافيا",
+   "topic": "نيجيريا بين الغنى الطبيعي والضعف التنموي",
+   "topicFr": null,
+   "levelId": "3AC",
+   "subjectId": "hg",
+   "lang": "ar"
+  },
+  {
+   "id": "3AC-hg-o22",
+   "unit": "الجغرافيا",
+   "topic": "التدرب على معالجة ظاهرة اقتصادية باعتماد النهج الجغرافي",
+   "topicFr": null,
+   "levelId": "3AC",
+   "subjectId": "hg",
+   "lang": "ar"
+  },
+  {
+   "id": "3AC-hg-o23",
+   "unit": "التربية على المواطنة",
+   "topic": "المشاركة حق وواجب: ننتخب ممثلينا في مجلس المؤسسة",
+   "topicFr": null,
+   "levelId": "3AC",
+   "subjectId": "hg",
+   "lang": "ar"
+  },
+  {
+   "id": "3AC-hg-o24",
+   "unit": "التربية على المواطنة",
+   "topic": "كيف نعالج مشكلا اجتماعيا انطلاقا من أمثلة محلية",
+   "topicFr": null,
+   "levelId": "3AC",
+   "subjectId": "hg",
+   "lang": "ar"
+  },
+  {
+   "id": "3AC-hg-o25",
+   "unit": "التربية على المواطنة",
+   "topic": "مسؤولية الدولة والأفراد والجماعات في حل المشاكل الاجتماعية",
+   "topicFr": null,
+   "levelId": "3AC",
+   "subjectId": "hg",
+   "lang": "ar"
+  },
+  {
+   "id": "3AC-hg-o26",
+   "unit": "التربية على المواطنة",
+   "topic": "ملف حول مؤسسة محمد الخامس للتضامن",
+   "topicFr": null,
+   "levelId": "3AC",
+   "subjectId": "hg",
+   "lang": "ar"
+  },
+  {
+   "id": "3AC-hg-o27",
+   "unit": "التربية على المواطنة",
+   "topic": "تخليق الحياة العامة: المفهوم والآليات",
+   "topicFr": null,
+   "levelId": "3AC",
+   "subjectId": "hg",
+   "lang": "ar"
+  },
+  {
+   "id": "3AC-hg-o28",
+   "unit": "التربية على المواطنة",
+   "topic": "إلى أين ألجأ في حالة خرق حق من حقوقي الدستورية أو حقوق غيري؟",
+   "topicFr": null,
+   "levelId": "3AC",
+   "subjectId": "hg",
+   "lang": "ar"
+  }
+ ],
+ "d-3ac-hg-5": [
+  {
+   "id": "3AC-hg-o29",
+   "unit": "التربية على المواطنة",
+   "topic": "الحفاظ على التراث وتطويره",
+   "topicFr": null,
+   "levelId": "3AC",
+   "subjectId": "hg",
+   "lang": "ar"
+  },
+  {
+   "id": "3AC-hg-o30",
+   "unit": "التربية على المواطنة",
+   "topic": "الحفاظ على الموارد الطبيعية",
+   "topicFr": null,
+   "levelId": "3AC",
+   "subjectId": "hg",
+   "lang": "ar"
+  },
+  {
+   "id": "3AC-hg-o31",
+   "unit": "التربية على المواطنة",
+   "topic": "نحن والعالم نتقاسم الكرة الأرضية",
+   "topicFr": null,
+   "levelId": "3AC",
+   "subjectId": "hg",
+   "lang": "ar"
+  },
+  {
+   "id": "3AC-hg-o32",
+   "unit": "التربية على المواطنة",
+   "topic": "المغرب وحوار الأديان",
+   "topicFr": null,
+   "levelId": "3AC",
+   "subjectId": "hg",
+   "lang": "ar"
+  },
+  {
+   "id": "3AC-hg-o33",
+   "unit": "التربية على المواطنة",
+   "topic": "المغرب والسلم العالمي",
+   "topicFr": null,
+   "levelId": "3AC",
+   "subjectId": "hg",
+   "lang": "ar"
+  },
+  {
+   "id": "3AC-hg-o34",
+   "unit": "التربية على المواطنة",
+   "topic": "اقتراح برامج إعلامية تتوخى النهوض بقيم المواطنة",
+   "topicFr": null,
+   "levelId": "3AC",
+   "subjectId": "hg",
+   "lang": "ar"
+  },
+  {
+   "id": "3AC-hg-3",
+   "unit": "Compléments",
+   "topic": "La mondialisation",
+   "topicFr": null,
+   "levelId": "3AC",
+   "subjectId": "hg",
+   "lang": "ar"
+  }
+ ],
+ "d-2ac-hg-1": [
+  {
+   "id": "2AC-hg-o1",
+   "unit": "التاريخ",
+   "topic": "الدولة الإدريسية من خلال وثائق تاريخية",
+   "topicFr": null,
+   "levelId": "2AC",
+   "subjectId": "hg",
+   "lang": "ar"
+  },
+  {
+   "id": "2AC-hg-o2",
+   "unit": "التاريخ",
+   "topic": "ازدهار الدولة المغربية: المرابطون والموحدون",
+   "topicFr": null,
+   "levelId": "2AC",
+   "subjectId": "hg",
+   "lang": "ar"
+  },
+  {
+   "id": "2AC-hg-o3",
+   "unit": "التاريخ",
+   "topic": "تراجع الجهاد وبداية حرب الاسترداد",
+   "topicFr": null,
+   "levelId": "2AC",
+   "subjectId": "hg",
+   "lang": "ar"
+  },
+  {
+   "id": "2AC-hg-o4",
+   "unit": "التاريخ",
+   "topic": "الغزو الإيبيري وردود فعل المغاربة",
+   "topicFr": null,
+   "levelId": "2AC",
+   "subjectId": "hg",
+   "lang": "ar"
+  },
+  {
+   "id": "2AC-hg-o5",
+   "unit": "التاريخ",
+   "topic": "الدولة العلوية وإعادة توحيد البلاد (التأسيس)",
+   "topicFr": null,
+   "levelId": "2AC",
+   "subjectId": "hg",
+   "lang": "ar"
+  },
+  {
+   "id": "2AC-hg-o6",
+   "unit": "التاريخ",
+   "topic": "المغرب بين الانفتاح والانغلاق",
+   "topicFr": null,
+   "levelId": "2AC",
+   "subjectId": "hg",
+   "lang": "ar"
+  },
+  {
+   "id": "2AC-hg-o7",
+   "unit": "التاريخ",
+   "topic": "الإمبراطورية العثمانية في أقصى امتدادها",
+   "topicFr": null,
+   "levelId": "2AC",
+   "subjectId": "hg",
+   "lang": "ar"
+  },
+  {
+   "id": "2AC-hg-o8",
+   "unit": "التاريخ",
+   "topic": "النهضة الأوربية: بداية انبعاث أوربا",
+   "topicFr": null,
+   "levelId": "2AC",
+   "subjectId": "hg",
+   "lang": "ar"
+  }
+ ],
+ "d-2ac-hg-2": [
+  {
+   "id": "2AC-hg-3",
+   "unit": "التاريخ",
+   "topic": "الاكتشافات الجغرافية",
+   "topicFr": "Les grandes découvertes",
+   "levelId": "2AC",
+   "subjectId": "hg",
+   "lang": "ar"
+  },
+  {
+   "id": "2AC-hg-o9",
+   "unit": "التاريخ",
+   "topic": "الثورة الفلاحية والثورة الصناعية في أوربا",
+   "topicFr": null,
+   "levelId": "2AC",
+   "subjectId": "hg",
+   "lang": "ar"
+  },
+  {
+   "id": "2AC-hg-o10",
+   "unit": "التاريخ",
+   "topic": "الثورة الفرنسية وليدة فكر الأنوار",
+   "topicFr": null,
+   "levelId": "2AC",
+   "subjectId": "hg",
+   "lang": "ar"
+  },
+  {
+   "id": "2AC-hg-o11",
+   "unit": "التاريخ",
+   "topic": "نشأة الولايات المتحدة الأمريكية",
+   "topicFr": null,
+   "levelId": "2AC",
+   "subjectId": "hg",
+   "lang": "ar"
+  },
+  {
+   "id": "2AC-hg-o12",
+   "unit": "الجغرافيا",
+   "topic": "المغرب: موقع استراتيجي",
+   "topicFr": null,
+   "levelId": "2AC",
+   "subjectId": "hg",
+   "lang": "ar"
+  },
+  {
+   "id": "2AC-hg-o13",
+   "unit": "الجغرافيا",
+   "topic": "المغرب: تضاريس وموارد سطحية متنوعة",
+   "topicFr": null,
+   "levelId": "2AC",
+   "subjectId": "hg",
+   "lang": "ar"
+  },
+  {
+   "id": "2AC-hg-o14",
+   "unit": "الجغرافيا",
+   "topic": "المغرب: موارد باطنية مختلفة",
+   "topicFr": null,
+   "levelId": "2AC",
+   "subjectId": "hg",
+   "lang": "ar"
+  },
+  {
+   "id": "2AC-hg-o15",
+   "unit": "الجغرافيا",
+   "topic": "التدرب على رسم خريطة تضاريس المغرب وتوطين الموارد الطبيعية",
+   "topicFr": null,
+   "levelId": "2AC",
+   "subjectId": "hg",
+   "lang": "ar"
+  },
+  {
+   "id": "2AC-hg-o16",
+   "unit": "الجغرافيا",
+   "topic": "المغرب: مناخ متنوع الخصائص",
+   "topicFr": null,
+   "levelId": "2AC",
+   "subjectId": "hg",
+   "lang": "ar"
+  }
+ ],
+ "d-2ac-hg-3": [
+  {
+   "id": "2AC-hg-o17",
+   "unit": "الجغرافيا",
+   "topic": "التدرب على رسم وقراءة المبيانات المناخية",
+   "topicFr": null,
+   "levelId": "2AC",
+   "subjectId": "hg",
+   "lang": "ar"
+  },
+  {
+   "id": "2AC-hg-o18",
+   "unit": "الجغرافيا",
+   "topic": "سكان المغرب: دراسة ديمغرافية",
+   "topicFr": null,
+   "levelId": "2AC",
+   "subjectId": "hg",
+   "lang": "ar"
+  },
+  {
+   "id": "2AC-hg-o19",
+   "unit": "الجغرافيا",
+   "topic": "ملف: المغرب ومؤشر التنمية البشرية",
+   "topicFr": null,
+   "levelId": "2AC",
+   "subjectId": "hg",
+   "lang": "ar"
+  },
+  {
+   "id": "2AC-hg-o20",
+   "unit": "الجغرافيا",
+   "topic": "تنظيم المجال الفلاحي والصيد البحري بالمغرب",
+   "topicFr": null,
+   "levelId": "2AC",
+   "subjectId": "hg",
+   "lang": "ar"
+  },
+  {
+   "id": "2AC-hg-o21",
+   "unit": "الجغرافيا",
+   "topic": "تنظيم المجال الصناعي بالمغرب: تنمية ضرورية من أجل تحديث الاقتصاد",
+   "topicFr": null,
+   "levelId": "2AC",
+   "subjectId": "hg",
+   "lang": "ar"
+  },
+  {
+   "id": "2AC-hg-o22",
+   "unit": "الجغرافيا",
+   "topic": "التجارة مرآة للاقتصاد المغربي",
+   "topicFr": null,
+   "levelId": "2AC",
+   "subjectId": "hg",
+   "lang": "ar"
+  },
+  {
+   "id": "2AC-hg-o23",
+   "unit": "الجغرافيا",
+   "topic": "السياحة بالمغرب ومستلزمات التطور",
+   "topicFr": null,
+   "levelId": "2AC",
+   "subjectId": "hg",
+   "lang": "ar"
+  },
+  {
+   "id": "2AC-hg-o24",
+   "unit": "الجغرافيا",
+   "topic": "قضايا تعيق التنمية المستدامة بالمغرب",
+   "topicFr": null,
+   "levelId": "2AC",
+   "subjectId": "hg",
+   "lang": "ar"
+  }
+ ],
+ "d-2ac-hg-4": [
+  {
+   "id": "2AC-hg-o25",
+   "unit": "الجغرافيا",
+   "topic": "ملف حول ظاهرة الهجرة",
+   "topicFr": null,
+   "levelId": "2AC",
+   "subjectId": "hg",
+   "lang": "ar"
+  },
+  {
+   "id": "2AC-hg-o26",
+   "unit": "التربية على المواطنة",
+   "topic": "مقومات الدولة المغربية",
+   "topicFr": null,
+   "levelId": "2AC",
+   "subjectId": "hg",
+   "lang": "ar"
+  },
+  {
+   "id": "2AC-hg-o27",
+   "unit": "التربية على المواطنة",
+   "topic": "الدستور المغربي: القانون الأسمى للأمة",
+   "topicFr": null,
+   "levelId": "2AC",
+   "subjectId": "hg",
+   "lang": "ar"
+  },
+  {
+   "id": "2AC-hg-o28",
+   "unit": "التربية على المواطنة",
+   "topic": "الملك",
+   "topicFr": null,
+   "levelId": "2AC",
+   "subjectId": "hg",
+   "lang": "ar"
+  },
+  {
+   "id": "2AC-hg-o29",
+   "unit": "التربية على المواطنة",
+   "topic": "البرلمان",
+   "topicFr": null,
+   "levelId": "2AC",
+   "subjectId": "hg",
+   "lang": "ar"
+  },
+  {
+   "id": "2AC-hg-o30",
+   "unit": "التربية على المواطنة",
+   "topic": "الحكومة",
+   "topicFr": null,
+   "levelId": "2AC",
+   "subjectId": "hg",
+   "lang": "ar"
+  },
+  {
+   "id": "2AC-hg-o31",
+   "unit": "التربية على المواطنة",
+   "topic": "القضاء (قضاء الأحداث)",
+   "topicFr": null,
+   "levelId": "2AC",
+   "subjectId": "hg",
+   "lang": "ar"
+  },
+  {
+   "id": "2AC-hg-o32",
+   "unit": "التربية على المواطنة",
+   "topic": "الحقوق المدنية والسياسية",
+   "topicFr": null,
+   "levelId": "2AC",
+   "subjectId": "hg",
+   "lang": "ar"
+  },
+  {
+   "id": "2AC-hg-o33",
+   "unit": "التربية على المواطنة",
+   "topic": "الحريات العامة بالمغرب",
+   "topicFr": null,
+   "levelId": "2AC",
+   "subjectId": "hg",
+   "lang": "ar"
+  }
+ ],
+ "d-2ac-hg-5": [
+  {
+   "id": "2AC-hg-o34",
+   "unit": "التربية على المواطنة",
+   "topic": "الأحزاب السياسية ودورها في تأطير المواطنين",
+   "topicFr": null,
+   "levelId": "2AC",
+   "subjectId": "hg",
+   "lang": "ar"
+  },
+  {
+   "id": "2AC-hg-o35",
+   "unit": "التربية على المواطنة",
+   "topic": "النقابات والمنظمات المهنية",
+   "topicFr": null,
+   "levelId": "2AC",
+   "subjectId": "hg",
+   "lang": "ar"
+  },
+  {
+   "id": "2AC-hg-o36",
+   "unit": "التربية على المواطنة",
+   "topic": "الصحافة",
+   "topicFr": null,
+   "levelId": "2AC",
+   "subjectId": "hg",
+   "lang": "ar"
+  },
+  {
+   "id": "2AC-hg-o37",
+   "unit": "التربية على المواطنة",
+   "topic": "الحقوق الاقتصادية والاجتماعية والثقافية",
+   "topicFr": null,
+   "levelId": "2AC",
+   "subjectId": "hg",
+   "lang": "ar"
+  },
+  {
+   "id": "2AC-hg-o38",
+   "unit": "التربية على المواطنة",
+   "topic": "الديمقراطية المحلية ومؤسسات تفعيلها",
+   "topicFr": null,
+   "levelId": "2AC",
+   "subjectId": "hg",
+   "lang": "ar"
+  },
+  {
+   "id": "2AC-hg-o39",
+   "unit": "التربية على المواطنة",
+   "topic": "الجمعيات كتعبير عن ممارسة المواطنة",
+   "topicFr": null,
+   "levelId": "2AC",
+   "subjectId": "hg",
+   "lang": "ar"
+  },
+  {
+   "id": "2AC-hg-1",
+   "unit": "Compléments",
+   "topic": "Le Maroc au Moyen Âge",
+   "topicFr": null,
+   "levelId": "2AC",
+   "subjectId": "hg",
+   "lang": "ar"
+  },
+  {
+   "id": "2AC-hg-2",
+   "unit": "Compléments",
+   "topic": "La population mondiale",
+   "topicFr": null,
+   "levelId": "2AC",
+   "subjectId": "hg",
+   "lang": "ar"
+  }
+ ],
+ "d-1ac-hg-1": [
+  {
+   "id": "1AC-hg-o1",
+   "unit": "التاريخ",
+   "topic": "حضارة بلاد الرافدين",
+   "topicFr": null,
+   "levelId": "1AC",
+   "subjectId": "hg",
+   "lang": "ar"
+  },
+  {
+   "id": "1AC-hg-o2",
+   "unit": "التاريخ",
+   "topic": "حضارة مصر القديمة",
+   "topicFr": null,
+   "levelId": "1AC",
+   "subjectId": "hg",
+   "lang": "ar"
+  },
+  {
+   "id": "1AC-hg-o3",
+   "unit": "التاريخ",
+   "topic": "الحضارة الإغريقية",
+   "topicFr": null,
+   "levelId": "1AC",
+   "subjectId": "hg",
+   "lang": "ar"
+  },
+  {
+   "id": "1AC-hg-o4",
+   "unit": "التاريخ",
+   "topic": "المغرب القديم: الفينيقيون والقرطاجيون",
+   "topicFr": null,
+   "levelId": "1AC",
+   "subjectId": "hg",
+   "lang": "ar"
+  },
+  {
+   "id": "1AC-hg-o5",
+   "unit": "التاريخ",
+   "topic": "المغرب القديم: الممالك الأمازيغية ومقاومة الرومان",
+   "topicFr": null,
+   "levelId": "1AC",
+   "subjectId": "hg",
+   "lang": "ar"
+  },
+  {
+   "id": "1AC-hg-o6",
+   "unit": "التاريخ",
+   "topic": "الديانات في الحضارات القديمة بين التعدد والتوحيد",
+   "topicFr": null,
+   "levelId": "1AC",
+   "subjectId": "hg",
+   "lang": "ar"
+  },
+  {
+   "id": "1AC-hg-o7",
+   "unit": "التاريخ",
+   "topic": "نشأة الدولة الإسلامية",
+   "topicFr": null,
+   "levelId": "1AC",
+   "subjectId": "hg",
+   "lang": "ar"
+  },
+  {
+   "id": "1AC-hg-o8",
+   "unit": "التاريخ",
+   "topic": "الخلفاء الراشدون",
+   "topicFr": null,
+   "levelId": "1AC",
+   "subjectId": "hg",
+   "lang": "ar"
+  }
+ ],
+ "d-1ac-hg-2": [
+  {
+   "id": "1AC-hg-o9",
+   "unit": "التاريخ",
+   "topic": "الخلافة الإسلامية الكبرى: الأمويون والعباسيون",
+   "topicFr": null,
+   "levelId": "1AC",
+   "subjectId": "hg",
+   "lang": "ar"
+  },
+  {
+   "id": "1AC-hg-o10",
+   "unit": "التاريخ",
+   "topic": "الحضارة الإسلامية: نماذج من الإنتاج الفكري",
+   "topicFr": null,
+   "levelId": "1AC",
+   "subjectId": "hg",
+   "lang": "ar"
+  },
+  {
+   "id": "1AC-hg-o11",
+   "unit": "التاريخ",
+   "topic": "النظام الفيودالي في أوربا في العصر الوسيط",
+   "topicFr": null,
+   "levelId": "1AC",
+   "subjectId": "hg",
+   "lang": "ar"
+  },
+  {
+   "id": "1AC-hg-o12",
+   "unit": "التاريخ",
+   "topic": "الحروب الصليبية: المواجهة واحتكاك الحضارات",
+   "topicFr": null,
+   "levelId": "1AC",
+   "subjectId": "hg",
+   "lang": "ar"
+  },
+  {
+   "id": "1AC-hg-o13",
+   "unit": "التاريخ",
+   "topic": "ملف: حوار الحضارات",
+   "topicFr": null,
+   "levelId": "1AC",
+   "subjectId": "hg",
+   "lang": "ar"
+  },
+  {
+   "id": "1AC-hg-3",
+   "unit": "الجغرافيا",
+   "topic": "الأرض: شكلها وتمثيلها",
+   "topicFr": "La Terre : forme et représentation",
+   "levelId": "1AC",
+   "subjectId": "hg",
+   "lang": "ar"
+  },
+  {
+   "id": "1AC-hg-o14",
+   "unit": "الجغرافيا",
+   "topic": "التدرب على رسم الإحداثيات الجغرافية وتحديد الموقع",
+   "topicFr": null,
+   "levelId": "1AC",
+   "subjectId": "hg",
+   "lang": "ar"
+  }
+ ],
+ "d-1ac-hg-3": [
+  {
+   "id": "1AC-hg-o15",
+   "unit": "الجغرافيا",
+   "topic": "الأرض في الكون",
+   "topicFr": null,
+   "levelId": "1AC",
+   "subjectId": "hg",
+   "lang": "ar"
+  },
+  {
+   "id": "1AC-hg-o16",
+   "unit": "الجغرافيا",
+   "topic": "الأرض كوكب في تحول مستمر",
+   "topicFr": null,
+   "levelId": "1AC",
+   "subjectId": "hg",
+   "lang": "ar"
+  },
+  {
+   "id": "1AC-hg-o17",
+   "unit": "الجغرافيا",
+   "topic": "اليابس والمائي",
+   "topicFr": null,
+   "levelId": "1AC",
+   "subjectId": "hg",
+   "lang": "ar"
+  },
+  {
+   "id": "1AC-hg-o18",
+   "unit": "الجغرافيا",
+   "topic": "الغلاف الجوي",
+   "topicFr": null,
+   "levelId": "1AC",
+   "subjectId": "hg",
+   "lang": "ar"
+  },
+  {
+   "id": "1AC-hg-o19",
+   "unit": "الجغرافيا",
+   "topic": "ملف: الاستخدام السلمي للبحر",
+   "topicFr": null,
+   "levelId": "1AC",
+   "subjectId": "hg",
+   "lang": "ar"
+  },
+  {
+   "id": "1AC-hg-o20",
+   "unit": "الجغرافيا",
+   "topic": "دينامية السكان وتوزيعهم",
+   "topicFr": null,
+   "levelId": "1AC",
+   "subjectId": "hg",
+   "lang": "ar"
+  },
+  {
+   "id": "1AC-hg-o21",
+   "unit": "الجغرافيا",
+   "topic": "التدرب على تمثيل البنية السكانية والكثافة السكانية",
+   "topicFr": null,
+   "levelId": "1AC",
+   "subjectId": "hg",
+   "lang": "ar"
+  },
+  {
+   "id": "1AC-hg-o22",
+   "unit": "الجغرافيا",
+   "topic": "أنشطة السكان: الفلاحة",
+   "topicFr": null,
+   "levelId": "1AC",
+   "subjectId": "hg",
+   "lang": "ar"
+  }
+ ],
+ "d-1ac-hg-4": [
+  {
+   "id": "1AC-hg-o23",
+   "unit": "الجغرافيا",
+   "topic": "أنشطة السكان: الصناعة",
+   "topicFr": null,
+   "levelId": "1AC",
+   "subjectId": "hg",
+   "lang": "ar"
+  },
+  {
+   "id": "1AC-hg-o24",
+   "unit": "الجغرافيا",
+   "topic": "أنشطة السكان: التجارة والخدمات",
+   "topicFr": null,
+   "levelId": "1AC",
+   "subjectId": "hg",
+   "lang": "ar"
+  },
+  {
+   "id": "1AC-hg-o25",
+   "unit": "الجغرافيا",
+   "topic": "ملف: الخصائص الطبيعية والبشرية لمحيط المتعلم وكيفية استغلالها",
+   "topicFr": null,
+   "levelId": "1AC",
+   "subjectId": "hg",
+   "lang": "ar"
+  },
+  {
+   "id": "1AC-hg-o26",
+   "unit": "التربية على المواطنة",
+   "topic": "الكرامة",
+   "topicFr": null,
+   "levelId": "1AC",
+   "subjectId": "hg",
+   "lang": "ar"
+  },
+  {
+   "id": "1AC-hg-o27",
+   "unit": "التربية على المواطنة",
+   "topic": "الحرية",
+   "topicFr": null,
+   "levelId": "1AC",
+   "subjectId": "hg",
+   "lang": "ar"
+  },
+  {
+   "id": "1AC-hg-o28",
+   "unit": "التربية على المواطنة",
+   "topic": "المساواة",
+   "topicFr": null,
+   "levelId": "1AC",
+   "subjectId": "hg",
+   "lang": "ar"
+  },
+  {
+   "id": "1AC-hg-o29",
+   "unit": "التربية على المواطنة",
+   "topic": "العدل",
+   "topicFr": null,
+   "levelId": "1AC",
+   "subjectId": "hg",
+   "lang": "ar"
+  }
+ ],
+ "d-1ac-hg-5": [
+  {
+   "id": "1AC-hg-o30",
+   "unit": "التربية على المواطنة",
+   "topic": "التضامن",
+   "topicFr": null,
+   "levelId": "1AC",
+   "subjectId": "hg",
+   "lang": "ar"
+  },
+  {
+   "id": "1AC-hg-o31",
+   "unit": "التربية على المواطنة",
+   "topic": "التسامح",
+   "topicFr": null,
+   "levelId": "1AC",
+   "subjectId": "hg",
+   "lang": "ar"
+  },
+  {
+   "id": "1AC-hg-o32",
+   "unit": "التربية على المواطنة",
+   "topic": "الديمقراطية",
+   "topicFr": null,
+   "levelId": "1AC",
+   "subjectId": "hg",
+   "lang": "ar"
+  },
+  {
+   "id": "1AC-hg-o33",
+   "unit": "التربية على المواطنة",
+   "topic": "السلم",
+   "topicFr": null,
+   "levelId": "1AC",
+   "subjectId": "hg",
+   "lang": "ar"
+  },
+  {
+   "id": "1AC-hg-o34",
+   "unit": "التربية على المواطنة",
+   "topic": "القاعدة القانونية",
+   "topicFr": null,
+   "levelId": "1AC",
+   "subjectId": "hg",
+   "lang": "ar"
+  },
+  {
+   "id": "1AC-hg-o35",
+   "unit": "التربية على المواطنة",
+   "topic": "زيارة مؤسسة مهتمة بحقوق الإنسان",
+   "topicFr": null,
+   "levelId": "1AC",
+   "subjectId": "hg",
+   "lang": "ar"
+  },
+  {
+   "id": "1AC-hg-1",
+   "unit": "Compléments",
+   "topic": "Introduction à l’histoire : sources et repères",
+   "topicFr": null,
+   "levelId": "1AC",
+   "subjectId": "hg",
+   "lang": "ar"
+  },
+  {
+   "id": "1AC-hg-2",
+   "unit": "Compléments",
+   "topic": "Les grandes civilisations antiques",
+   "topicFr": null,
+   "levelId": "1AC",
+   "subjectId": "hg",
+   "lang": "ar"
+  }
+ ],
+ "d-6ap-hg-1": [
+  {
+   "id": "6AP-hg-o1",
+   "unit": "التاريخ",
+   "topic": "العصور التاريخية",
+   "topicFr": "Les grandes périodes historiques",
+   "levelId": "6AP",
+   "subjectId": "hg",
+   "lang": "ar"
+  },
+  {
+   "id": "6AP-hg-o2",
+   "unit": "التاريخ",
+   "topic": "الإنسان البدائي: حياته، أدواته، مسكنه (العصر الحجري القديم)",
+   "topicFr": "L'homme préhistorique (Paléolithique)",
+   "levelId": "6AP",
+   "subjectId": "hg",
+   "lang": "ar"
+  },
+  {
+   "id": "6AP-hg-o3",
+   "unit": "التاريخ",
+   "topic": "الفلاحة والاستقرار (العصر الحجري الحديث)",
+   "topicFr": "Agriculture et sédentarisation (Néolithique)",
+   "levelId": "6AP",
+   "subjectId": "hg",
+   "lang": "ar"
+  },
+  {
+   "id": "6AP-hg-o4",
+   "unit": "التاريخ",
+   "topic": "المعادن وتطور الأدوات",
+   "topicFr": "Les métaux et l'évolution des outils",
+   "levelId": "6AP",
+   "subjectId": "hg",
+   "lang": "ar"
+  },
+  {
+   "id": "6AP-hg-o5",
+   "unit": "التاريخ",
+   "topic": "وصول الفينيقيين والقرطاجيين إلى المغرب",
+   "topicFr": "Phéniciens et Carthaginois au Maroc",
+   "levelId": "6AP",
+   "subjectId": "hg",
+   "lang": "ar"
+  },
+  {
+   "id": "6AP-hg-o6",
+   "unit": "التاريخ",
+   "topic": "وصول الرومان ومقاومة الممالك الأمازيغية",
+   "topicFr": "Les Romains et la résistance des royaumes amazighs",
+   "levelId": "6AP",
+   "subjectId": "hg",
+   "lang": "ar"
+  },
+  {
+   "id": "6AP-hg-o7",
+   "unit": "التاريخ",
+   "topic": "الفتح الإسلامي",
+   "topicFr": "La conquête islamique",
+   "levelId": "6AP",
+   "subjectId": "hg",
+   "lang": "ar"
+  },
+  {
+   "id": "6AP-hg-o8",
+   "unit": "التاريخ",
+   "topic": "دراسة مدينة إسلامية: فاس في عهد الأدارسة نموذجا",
+   "topicFr": "Une ville islamique : Fès sous les Idrissides",
+   "levelId": "6AP",
+   "subjectId": "hg",
+   "lang": "ar"
+  },
+  {
+   "id": "6AP-hg-o9",
+   "unit": "التاريخ",
+   "topic": "أقرأ خريطة تاريخية: المرابطون - الطرق التجارية",
+   "topicFr": "Carte historique : les Almoravides et les routes commerciales",
+   "levelId": "6AP",
+   "subjectId": "hg",
+   "lang": "ar"
+  },
+  {
+   "id": "6AP-hg-o10",
+   "unit": "التاريخ",
+   "topic": "أدرس آثارا تاريخية في عهد الموحدين: الكتبية وحسان",
+   "topicFr": "Monuments almohades : la Koutoubia et la tour Hassan",
+   "levelId": "6AP",
+   "subjectId": "hg",
+   "lang": "ar"
+  }
+ ],
+ "d-6ap-hg-2": [
+  {
+   "id": "6AP-hg-1",
+   "unit": "التاريخ",
+   "topic": "السعديون: النشأة والتوسع",
+   "topicFr": "Les Saadiens : origine et expansion",
+   "levelId": "6AP",
+   "subjectId": "hg",
+   "lang": "ar"
+  },
+  {
+   "id": "6AP-hg-o11",
+   "unit": "التاريخ",
+   "topic": "أنجز خطا وجدولا زمنيين يمثلان المراحل الكبرى للدولة العلوية",
+   "topicFr": "Frise chronologique de la dynastie alaouite",
+   "levelId": "6AP",
+   "subjectId": "hg",
+   "lang": "ar"
+  },
+  {
+   "id": "6AP-hg-o12",
+   "unit": "الجغرافيا",
+   "topic": "ما هي الجغرافيا؟ بماذا تهتم؟ وما فائدتها بالنسبة لنا؟",
+   "topicFr": "Qu'est-ce que la géographie ?",
+   "levelId": "6AP",
+   "subjectId": "hg",
+   "lang": "ar"
+  },
+  {
+   "id": "6AP-hg-o13",
+   "unit": "الجغرافيا",
+   "topic": "جهتنا: أين تقع؟ خصوصياتها ومواردها",
+   "topicFr": "Notre région",
+   "levelId": "6AP",
+   "subjectId": "hg",
+   "lang": "ar"
+  },
+  {
+   "id": "6AP-hg-o14",
+   "unit": "الجغرافيا",
+   "topic": "أدرس ظاهرة/مشكلة جهوية",
+   "topicFr": "Étudier un phénomène régional",
+   "levelId": "6AP",
+   "subjectId": "hg",
+   "lang": "ar"
+  },
+  {
+   "id": "6AP-hg-o15",
+   "unit": "الجغرافيا",
+   "topic": "أتعرف موقع المغرب في إفريقيا والعالم",
+   "topicFr": "La situation du Maroc",
+   "levelId": "6AP",
+   "subjectId": "hg",
+   "lang": "ar"
+  },
+  {
+   "id": "4AP-hg-1",
+   "unit": "الجغرافيا",
+   "topic": "أتعرف تضاريس المغرب",
+   "topicFr": "Le relief du Maroc",
+   "levelId": "6AP",
+   "subjectId": "hg",
+   "lang": "ar"
+  },
+  {
+   "id": "6AP-hg-o16",
+   "unit": "الجغرافيا",
+   "topic": "أتعرف مناخ المغرب",
+   "topicFr": "Le climat du Maroc",
+   "levelId": "6AP",
+   "subjectId": "hg",
+   "lang": "ar"
+  },
+  {
+   "id": "6AP-hg-o17",
+   "unit": "الجغرافيا",
+   "topic": "أتعرف توزيع السكان وأدرس الكثافة السكانية",
+   "topicFr": "Répartition et densité de la population",
+   "levelId": "6AP",
+   "subjectId": "hg",
+   "lang": "ar"
+  }
+ ],
+ "d-6ap-hg-3": [
+  {
+   "id": "6AP-hg-o18",
+   "unit": "الجغرافيا",
+   "topic": "أدرس مشهدا حضريا",
+   "topicFr": "Un paysage urbain",
+   "levelId": "6AP",
+   "subjectId": "hg",
+   "lang": "ar"
+  },
+  {
+   "id": "6AP-hg-o19",
+   "unit": "الجغرافيا",
+   "topic": "أدرس مشهدا ريفيا",
+   "topicFr": "Un paysage rural",
+   "levelId": "6AP",
+   "subjectId": "hg",
+   "lang": "ar"
+  },
+  {
+   "id": "6AP-hg-o20",
+   "unit": "الجغرافيا",
+   "topic": "أدرس نشاطا اقتصاديا",
+   "topicFr": "Une activité économique",
+   "levelId": "6AP",
+   "subjectId": "hg",
+   "lang": "ar"
+  },
+  {
+   "id": "6AP-hg-o21",
+   "unit": "الجغرافيا",
+   "topic": "أدرس مجالا ملوثا محليا أو وطنيا",
+   "topicFr": "Un espace pollué",
+   "levelId": "6AP",
+   "subjectId": "hg",
+   "lang": "ar"
+  },
+  {
+   "id": "6AP-hg-o22",
+   "unit": "الجغرافيا",
+   "topic": "معالجة مشكل بيئي",
+   "topicFr": "Traiter un problème environnemental",
+   "levelId": "6AP",
+   "subjectId": "hg",
+   "lang": "ar"
+  },
+  {
+   "id": "6AP-hg-o23",
+   "unit": "التربية على المواطنة",
+   "topic": "ما هي اتفاقية حقوق الطفل؟",
+   "topicFr": "La Convention des droits de l'enfant",
+   "levelId": "6AP",
+   "subjectId": "hg",
+   "lang": "ar"
+  },
+  {
+   "id": "6AP-hg-o24",
+   "unit": "التربية على المواطنة",
+   "topic": "معنى المصلحة الفضلى",
+   "topicFr": "L'intérêt supérieur de l'enfant",
+   "levelId": "6AP",
+   "subjectId": "hg",
+   "lang": "ar"
+  },
+  {
+   "id": "6AP-hg-o25",
+   "unit": "التربية على المواطنة",
+   "topic": "معنى عدم التمييز",
+   "topicFr": "La non-discrimination",
+   "levelId": "6AP",
+   "subjectId": "hg",
+   "lang": "ar"
+  },
+  {
+   "id": "6AP-hg-o26",
+   "unit": "التربية على المواطنة",
+   "topic": "حقي في اسم وجنسية وهوية",
+   "topicFr": "Droit au nom, à la nationalité et à l'identité",
+   "levelId": "6AP",
+   "subjectId": "hg",
+   "lang": "ar"
+  },
+  {
+   "id": "6AP-hg-o27",
+   "unit": "التربية على المواطنة",
+   "topic": "حقي في الصحة",
+   "topicFr": "Droit à la santé",
+   "levelId": "6AP",
+   "subjectId": "hg",
+   "lang": "ar"
+  }
+ ],
+ "d-6ap-hg-4": [
+  {
+   "id": "6AP-hg-o28",
+   "unit": "التربية على المواطنة",
+   "topic": "حقي في التربية",
+   "topicFr": "Droit à l'éducation",
+   "levelId": "6AP",
+   "subjectId": "hg",
+   "lang": "ar"
+  },
+  {
+   "id": "6AP-hg-o29",
+   "unit": "التربية على المواطنة",
+   "topic": "حقي في الترفيه",
+   "topicFr": "Droit aux loisirs",
+   "levelId": "6AP",
+   "subjectId": "hg",
+   "lang": "ar"
+  },
+  {
+   "id": "6AP-hg-o30",
+   "unit": "التربية على المواطنة",
+   "topic": "حقي في الحماية من سوء المعاملة",
+   "topicFr": "Droit à la protection contre la maltraitance",
+   "levelId": "6AP",
+   "subjectId": "hg",
+   "lang": "ar"
+  },
+  {
+   "id": "6AP-hg-o31",
+   "unit": "التربية على المواطنة",
+   "topic": "ما هي الجهات التي عليها حمايتي؟",
+   "topicFr": "Qui doit me protéger ?",
+   "levelId": "6AP",
+   "subjectId": "hg",
+   "lang": "ar"
+  },
+  {
+   "id": "6AP-hg-o32",
+   "unit": "التربية على المواطنة",
+   "topic": "كيف أحمي نفسي بنفسي؟ كيف أحمي غيري؟",
+   "topicFr": "Me protéger et protéger les autres",
+   "levelId": "6AP",
+   "subjectId": "hg",
+   "lang": "ar"
+  },
+  {
+   "id": "6AP-hg-o33",
+   "unit": "التربية على المواطنة",
+   "topic": "حقي في المشاركة في اتخاذ القرارات التي تهمني",
+   "topicFr": "Droit de participer aux décisions",
+   "levelId": "6AP",
+   "subjectId": "hg",
+   "lang": "ar"
+  },
+  {
+   "id": "6AP-hg-o34",
+   "unit": "التربية على المواطنة",
+   "topic": "حقي وواجبي في المشاركة في تنمية جماعتي (محليا/وطنيا)",
+   "topicFr": "Participer au développement de ma commune",
+   "levelId": "6AP",
+   "subjectId": "hg",
+   "lang": "ar"
+  },
+  {
+   "id": "6AP-hg-2",
+   "unit": "Compléments",
+   "topic": "Le Maroc indépendant",
+   "topicFr": null,
+   "levelId": "6AP",
+   "subjectId": "hg",
+   "lang": "ar"
+  },
+  {
+   "id": "6AP-hg-3",
+   "unit": "Compléments",
+   "topic": "Le développement durable",
+   "topicFr": null,
+   "levelId": "6AP",
+   "subjectId": "hg",
+   "lang": "ar"
+  }
+ ],
+ "d-5ap-hg-1": [
+  {
+   "id": "5AP-hg-o1",
+   "unit": "التاريخ",
+   "topic": "حياتنا بين الأمس واليوم: السكن",
+   "topicFr": "Hier et aujourd'hui : l'habitat",
+   "levelId": "5AP",
+   "subjectId": "hg",
+   "lang": "ar"
+  },
+  {
+   "id": "5AP-hg-o2",
+   "unit": "التاريخ",
+   "topic": "حياتنا بين الأمس واليوم: اللباس",
+   "topicFr": "Hier et aujourd'hui : les vêtements",
+   "levelId": "5AP",
+   "subjectId": "hg",
+   "lang": "ar"
+  },
+  {
+   "id": "5AP-hg-o3",
+   "unit": "التاريخ",
+   "topic": "حياتنا بين الأمس واليوم: المواصلات",
+   "topicFr": "Hier et aujourd'hui : les transports",
+   "levelId": "5AP",
+   "subjectId": "hg",
+   "lang": "ar"
+  },
+  {
+   "id": "5AP-hg-o4",
+   "unit": "التاريخ",
+   "topic": "حياتنا بين الأمس واليوم: التجارة",
+   "topicFr": "Hier et aujourd'hui : le commerce",
+   "levelId": "5AP",
+   "subjectId": "hg",
+   "lang": "ar"
+  },
+  {
+   "id": "5AP-hg-o5",
+   "unit": "التاريخ",
+   "topic": "حياتنا بين الأمس واليوم: التعليم",
+   "topicFr": "Hier et aujourd'hui : l'enseignement",
+   "levelId": "5AP",
+   "subjectId": "hg",
+   "lang": "ar"
+  },
+  {
+   "id": "5AP-hg-o6",
+   "unit": "التاريخ",
+   "topic": "ما يشهد على الماضي في مدينتي",
+   "topicFr": "Les traces du passé dans ma ville",
+   "levelId": "5AP",
+   "subjectId": "hg",
+   "lang": "ar"
+  },
+  {
+   "id": "5AP-hg-o7",
+   "unit": "التاريخ",
+   "topic": "أمثل في جدول زمني (1)",
+   "topicFr": "Représenter sur une frise chronologique (1)",
+   "levelId": "5AP",
+   "subjectId": "hg",
+   "lang": "ar"
+  },
+  {
+   "id": "5AP-hg-o8",
+   "unit": "التاريخ",
+   "topic": "أمثل في جدول زمني (2)",
+   "topicFr": "Représenter sur une frise chronologique (2)",
+   "levelId": "5AP",
+   "subjectId": "hg",
+   "lang": "ar"
+  },
+  {
+   "id": "5AP-hg-o9",
+   "unit": "التاريخ",
+   "topic": "أكتشف ماضيا قريبا: الشهادة الشفوية",
+   "topicFr": "Un passé proche : le témoignage oral",
+   "levelId": "5AP",
+   "subjectId": "hg",
+   "lang": "ar"
+  },
+  {
+   "id": "5AP-hg-o10",
+   "unit": "التاريخ",
+   "topic": "أكتشف ماضيا بعيدا: الوثيقة المكتوبة",
+   "topicFr": "Un passé lointain : le document écrit",
+   "levelId": "5AP",
+   "subjectId": "hg",
+   "lang": "ar"
+  }
+ ],
+ "d-5ap-hg-2": [
+  {
+   "id": "5AP-hg-o11",
+   "unit": "التاريخ",
+   "topic": "أكتشف ماضيا بعيدا جدا: الأركيولوجيا",
+   "topicFr": "Un passé très lointain : l'archéologie",
+   "levelId": "5AP",
+   "subjectId": "hg",
+   "lang": "ar"
+  },
+  {
+   "id": "5AP-hg-o12",
+   "unit": "التاريخ",
+   "topic": "تكوين ملف حول معلمة",
+   "topicFr": "Constituer un dossier sur un monument",
+   "levelId": "5AP",
+   "subjectId": "hg",
+   "lang": "ar"
+  },
+  {
+   "id": "5AP-hg-o13",
+   "unit": "الجغرافيا",
+   "topic": "أتعرف المبادئ الأولى في التعبير الخريطي",
+   "topicFr": "Les bases de la cartographie",
+   "levelId": "5AP",
+   "subjectId": "hg",
+   "lang": "ar"
+  },
+  {
+   "id": "5AP-hg-o14",
+   "unit": "الجغرافيا",
+   "topic": "أستعمل مقاييس مختلفة",
+   "topicFr": "Utiliser différentes échelles",
+   "levelId": "5AP",
+   "subjectId": "hg",
+   "lang": "ar"
+  },
+  {
+   "id": "5AP-hg-o15",
+   "unit": "الجغرافيا",
+   "topic": "أتعرف معنى الطبوغرافيا",
+   "topicFr": "La topographie",
+   "levelId": "5AP",
+   "subjectId": "hg",
+   "lang": "ar"
+  },
+  {
+   "id": "5AP-hg-o16",
+   "unit": "الجغرافيا",
+   "topic": "أتعلم قراءة خطوط التسوية",
+   "topicFr": "Lire les courbes de niveau",
+   "levelId": "5AP",
+   "subjectId": "hg",
+   "lang": "ar"
+  },
+  {
+   "id": "5AP-hg-o17",
+   "unit": "الجغرافيا",
+   "topic": "أتعرف بعض مكونات المناخ",
+   "topicFr": "Les éléments du climat",
+   "levelId": "5AP",
+   "subjectId": "hg",
+   "lang": "ar"
+  },
+  {
+   "id": "5AP-hg-o18",
+   "unit": "الجغرافيا",
+   "topic": "كيف ألاحظ وأصف",
+   "topicFr": "Observer et décrire",
+   "levelId": "5AP",
+   "subjectId": "hg",
+   "lang": "ar"
+  },
+  {
+   "id": "5AP-hg-o19",
+   "unit": "الجغرافيا",
+   "topic": "أتعرف نمط استغلال المجال الجغرافي",
+   "topicFr": "L'utilisation de l'espace géographique",
+   "levelId": "5AP",
+   "subjectId": "hg",
+   "lang": "ar"
+  },
+  {
+   "id": "5AP-hg-o20",
+   "unit": "الجغرافيا",
+   "topic": "أتعرف أنماط توزيع السكان",
+   "topicFr": "La répartition de la population",
+   "levelId": "5AP",
+   "subjectId": "hg",
+   "lang": "ar"
+  },
+  {
+   "id": "5AP-hg-o21",
+   "unit": "الجغرافيا",
+   "topic": "أدرس نماذج من أنشطة السكان",
+   "topicFr": "Les activités de la population",
+   "levelId": "5AP",
+   "subjectId": "hg",
+   "lang": "ar"
+  }
+ ],
+ "d-5ap-hg-3": [
+  {
+   "id": "5AP-hg-o22",
+   "unit": "الجغرافيا",
+   "topic": "أصف شكل الحي",
+   "topicFr": "Décrire le quartier",
+   "levelId": "5AP",
+   "subjectId": "hg",
+   "lang": "ar"
+  },
+  {
+   "id": "5AP-hg-o23",
+   "unit": "الجغرافيا",
+   "topic": "أتعرف نماذج من الأنشطة البشرية",
+   "topicFr": "Exemples d'activités humaines",
+   "levelId": "5AP",
+   "subjectId": "hg",
+   "lang": "ar"
+  },
+  {
+   "id": "5AP-hg-o24",
+   "unit": "الجغرافيا",
+   "topic": "أتدرب على دراسة مشكل في المجال",
+   "topicFr": "Étudier un problème d'aménagement",
+   "levelId": "5AP",
+   "subjectId": "hg",
+   "lang": "ar"
+  },
+  {
+   "id": "5AP-hg-o25",
+   "unit": "التربية على المواطنة",
+   "topic": "ما هو الحق؟",
+   "topicFr": "Qu'est-ce qu'un droit ?",
+   "levelId": "5AP",
+   "subjectId": "hg",
+   "lang": "ar"
+  },
+  {
+   "id": "5AP-hg-o26",
+   "unit": "التربية على المواطنة",
+   "topic": "ما هو الواجب/المسؤولية؟",
+   "topicFr": "Qu'est-ce qu'un devoir ?",
+   "levelId": "5AP",
+   "subjectId": "hg",
+   "lang": "ar"
+  },
+  {
+   "id": "5AP-hg-o27",
+   "unit": "التربية على المواطنة",
+   "topic": "ما العلاقة بين حقي وحق الآخر؟",
+   "topicFr": "Mon droit et le droit de l'autre",
+   "levelId": "5AP",
+   "subjectId": "hg",
+   "lang": "ar"
+  },
+  {
+   "id": "4AP-hg-3",
+   "unit": "التربية على المواطنة",
+   "topic": "ما العلاقة بين الحق والواجب؟",
+   "topicFr": "Droits et devoirs",
+   "levelId": "5AP",
+   "subjectId": "hg",
+   "lang": "ar"
+  },
+  {
+   "id": "5AP-hg-o28",
+   "unit": "التربية على المواطنة",
+   "topic": "الحق في الاختلاف (الرأي)",
+   "topicFr": "Le droit à la différence d'opinion",
+   "levelId": "5AP",
+   "subjectId": "hg",
+   "lang": "ar"
+  },
+  {
+   "id": "5AP-hg-o29",
+   "unit": "التربية على المواطنة",
+   "topic": "كيف أعد وأقدم ملفا",
+   "topicFr": "Préparer et présenter un dossier",
+   "levelId": "5AP",
+   "subjectId": "hg",
+   "lang": "ar"
+  },
+  {
+   "id": "5AP-hg-o30",
+   "unit": "التربية على المواطنة",
+   "topic": "حقوقي وواجباتي في البيت وتجاه أسرتي",
+   "topicFr": "Droits et devoirs en famille",
+   "levelId": "5AP",
+   "subjectId": "hg",
+   "lang": "ar"
+  }
+ ],
+ "d-5ap-hg-4": [
+  {
+   "id": "5AP-hg-o31",
+   "unit": "التربية على المواطنة",
+   "topic": "حقوقي وواجباتي في الطريق",
+   "topicFr": "Droits et devoirs sur la route",
+   "levelId": "5AP",
+   "subjectId": "hg",
+   "lang": "ar"
+  },
+  {
+   "id": "5AP-hg-o32",
+   "unit": "التربية على المواطنة",
+   "topic": "حقوقي وواجباتي في المدرسة",
+   "topicFr": "Droits et devoirs à l'école",
+   "levelId": "5AP",
+   "subjectId": "hg",
+   "lang": "ar"
+  },
+  {
+   "id": "5AP-hg-o33",
+   "unit": "التربية على المواطنة",
+   "topic": "كيف نمارس مواطنتنا في المدرسة؟",
+   "topicFr": "Exercer sa citoyenneté à l'école",
+   "levelId": "5AP",
+   "subjectId": "hg",
+   "lang": "ar"
+  },
+  {
+   "id": "5AP-hg-o34",
+   "unit": "التربية على المواطنة",
+   "topic": "انتخاب مجلس القسم",
+   "topicFr": "Élire le conseil de classe",
+   "levelId": "5AP",
+   "subjectId": "hg",
+   "lang": "ar"
+  },
+  {
+   "id": "5AP-hg-o35",
+   "unit": "التربية على المواطنة",
+   "topic": "كيف ننجز جريدة مدرسية؟",
+   "topicFr": "Réaliser un journal scolaire",
+   "levelId": "5AP",
+   "subjectId": "hg",
+   "lang": "ar"
+  },
+  {
+   "id": "5AP-hg-o36",
+   "unit": "التربية على المواطنة",
+   "topic": "من مجلس القسم إلى المجلس البلدي",
+   "topicFr": "Du conseil de classe au conseil communal",
+   "levelId": "5AP",
+   "subjectId": "hg",
+   "lang": "ar"
+  },
+  {
+   "id": "5AP-hg-o37",
+   "unit": "التربية على المواطنة",
+   "topic": "كيف أخطط وأنجز مشروعا لفائدة الجماعة",
+   "topicFr": "Mener un projet pour la commune",
+   "levelId": "5AP",
+   "subjectId": "hg",
+   "lang": "ar"
+  },
+  {
+   "id": "5AP-hg-1",
+   "unit": "Compléments",
+   "topic": "Les Almoravides et les Almohades",
+   "topicFr": null,
+   "levelId": "5AP",
+   "subjectId": "hg",
+   "lang": "ar"
+  },
+  {
+   "id": "5AP-hg-2",
+   "unit": "Compléments",
+   "topic": "Les ressources naturelles du Maroc",
+   "topicFr": null,
+   "levelId": "5AP",
+   "subjectId": "hg",
+   "lang": "ar"
+  },
+  {
+   "id": "5AP-hg-3",
+   "unit": "Compléments",
+   "topic": "La citoyenneté",
+   "topicFr": null,
+   "levelId": "5AP",
+   "subjectId": "hg",
+   "lang": "ar"
+  }
+ ],
+ "d-4ap-hg-1": [
+  {
+   "id": "4AP-hg-o1",
+   "unit": "التاريخ",
+   "topic": "تاريخ مدرستي",
+   "topicFr": "L'histoire de mon école",
+   "levelId": "4AP",
+   "subjectId": "hg",
+   "lang": "ar"
+  },
+  {
+   "id": "4AP-hg-o2",
+   "unit": "التاريخ",
+   "topic": "كيف نحسب الزمن",
+   "topicFr": "Comment mesurer le temps",
+   "levelId": "4AP",
+   "subjectId": "hg",
+   "lang": "ar"
+  },
+  {
+   "id": "4AP-hg-o3",
+   "unit": "التاريخ",
+   "topic": "السوق بين الأمس واليوم",
+   "topicFr": "Le souk d'hier à aujourd'hui",
+   "levelId": "4AP",
+   "subjectId": "hg",
+   "lang": "ar"
+  },
+  {
+   "id": "4AP-hg-o4",
+   "unit": "التاريخ",
+   "topic": "ألاحظ معالم الحي الذي أسكنه",
+   "topicFr": "Les monuments de mon quartier",
+   "levelId": "4AP",
+   "subjectId": "hg",
+   "lang": "ar"
+  },
+  {
+   "id": "4AP-hg-o5",
+   "unit": "التاريخ",
+   "topic": "أبحث عن معالم قريتي",
+   "topicFr": "Les repères de mon village",
+   "levelId": "4AP",
+   "subjectId": "hg",
+   "lang": "ar"
+  },
+  {
+   "id": "4AP-hg-o6",
+   "unit": "التاريخ",
+   "topic": "كيف نسمي ما قمنا به خلال هذه السنة؟ خطوات المؤرخ",
+   "topicFr": "La démarche de l'historien",
+   "levelId": "4AP",
+   "subjectId": "hg",
+   "lang": "ar"
+  },
+  {
+   "id": "4AP-hg-o7",
+   "unit": "الجغرافيا",
+   "topic": "التعريف الأولي بالجغرافيا وبفائدتها اليومية",
+   "topicFr": "Qu'est-ce que la géographie ?",
+   "levelId": "4AP",
+   "subjectId": "hg",
+   "lang": "ar"
+  },
+  {
+   "id": "4AP-hg-o8",
+   "unit": "الجغرافيا",
+   "topic": "الجغرافي الصغير - كيف يشتغل الجغرافي؟",
+   "topicFr": "Le petit géographe",
+   "levelId": "4AP",
+   "subjectId": "hg",
+   "lang": "ar"
+  },
+  {
+   "id": "4AP-hg-o9",
+   "unit": "الجغرافيا",
+   "topic": "في الطريق إلى المدرسة - أكتشف محيطي وأرسمه وأضع مفتاحا لرسمي",
+   "topicFr": "Sur le chemin de l'école : dessiner et légender",
+   "levelId": "4AP",
+   "subjectId": "hg",
+   "lang": "ar"
+  },
+  {
+   "id": "4AP-hg-o10",
+   "unit": "الجغرافيا",
+   "topic": "أحسب مقياسا انطلاقا من الفصل الدراسي",
+   "topicFr": "Calculer une échelle",
+   "levelId": "4AP",
+   "subjectId": "hg",
+   "lang": "ar"
+  }
+ ],
+ "d-4ap-hg-2": [
+  {
+   "id": "4AP-hg-o11",
+   "unit": "الجغرافيا",
+   "topic": "أتعلم حساب كثافة انطلاقا من الفصل الدراسي",
+   "topicFr": "Calculer une densité",
+   "levelId": "4AP",
+   "subjectId": "hg",
+   "lang": "ar"
+  },
+  {
+   "id": "4AP-hg-o12",
+   "unit": "الجغرافيا",
+   "topic": "أتعرف مكونات محيط مدرستي",
+   "topicFr": "L'environnement de mon école",
+   "levelId": "4AP",
+   "subjectId": "hg",
+   "lang": "ar"
+  },
+  {
+   "id": "4AP-hg-o13",
+   "unit": "الجغرافيا",
+   "topic": "أتعرف المرافق الكبرى لمدرستي",
+   "topicFr": "Les espaces de mon école",
+   "levelId": "4AP",
+   "subjectId": "hg",
+   "lang": "ar"
+  },
+  {
+   "id": "4AP-hg-o14",
+   "unit": "الجغرافيا",
+   "topic": "أمثل مرافق مدرستي في شكل رسم باستعمال رموز لها",
+   "topicFr": "Représenter mon école avec des symboles",
+   "levelId": "4AP",
+   "subjectId": "hg",
+   "lang": "ar"
+  },
+  {
+   "id": "4AP-hg-o15",
+   "unit": "الجغرافيا",
+   "topic": "أرصد ألوان السماء وأتابع نشرة جوية",
+   "topicFr": "Observer le ciel et suivre la météo",
+   "levelId": "4AP",
+   "subjectId": "hg",
+   "lang": "ar"
+  },
+  {
+   "id": "4AP-hg-o16",
+   "unit": "الجغرافيا",
+   "topic": "أبحث في خريطة عن موقع مدينتي - قريتي",
+   "topicFr": "Situer ma ville ou mon village sur une carte",
+   "levelId": "4AP",
+   "subjectId": "hg",
+   "lang": "ar"
+  },
+  {
+   "id": "4AP-hg-o17",
+   "unit": "التربية على المواطنة",
+   "topic": "أعي ذاتي كإنسان",
+   "topicFr": "Prendre conscience de soi",
+   "levelId": "4AP",
+   "subjectId": "hg",
+   "lang": "ar"
+  },
+  {
+   "id": "4AP-hg-o18",
+   "unit": "التربية على المواطنة",
+   "topic": "أحافظ على ذاتي",
+   "topicFr": "Prendre soin de soi",
+   "levelId": "4AP",
+   "subjectId": "hg",
+   "lang": "ar"
+  },
+  {
+   "id": "4AP-hg-o19",
+   "unit": "التربية على المواطنة",
+   "topic": "أعي مخاطر التدخين على الصحة",
+   "topicFr": "Les dangers du tabac",
+   "levelId": "4AP",
+   "subjectId": "hg",
+   "lang": "ar"
+  }
+ ],
+ "d-4ap-hg-3": [
+  {
+   "id": "4AP-hg-o20",
+   "unit": "التربية على المواطنة",
+   "topic": "أقدر الآخر كما هو",
+   "topicFr": "Respecter l'autre",
+   "levelId": "4AP",
+   "subjectId": "hg",
+   "lang": "ar"
+  },
+  {
+   "id": "4AP-hg-o21",
+   "unit": "التربية على المواطنة",
+   "topic": "أحافظ على سلامتي على الطريق",
+   "topicFr": "La sécurité routière",
+   "levelId": "4AP",
+   "subjectId": "hg",
+   "lang": "ar"
+  },
+  {
+   "id": "4AP-hg-o22",
+   "unit": "التربية على المواطنة",
+   "topic": "القاعدة والقانون",
+   "topicFr": "La règle et la loi",
+   "levelId": "4AP",
+   "subjectId": "hg",
+   "lang": "ar"
+  },
+  {
+   "id": "4AP-hg-o23",
+   "unit": "التربية على المواطنة",
+   "topic": "كيف أصغي بشكل نشيط وأتواصل",
+   "topicFr": "L'écoute active",
+   "levelId": "4AP",
+   "subjectId": "hg",
+   "lang": "ar"
+  },
+  {
+   "id": "4AP-hg-o24",
+   "unit": "التربية على المواطنة",
+   "topic": "الرغبات والحاجيات والحقوق",
+   "topicFr": "Désirs, besoins et droits",
+   "levelId": "4AP",
+   "subjectId": "hg",
+   "lang": "ar"
+  },
+  {
+   "id": "4AP-hg-o25",
+   "unit": "التربية على المواطنة",
+   "topic": "أهمية العمل الجماعي - كيف أشتغل في مجموعات",
+   "topicFr": "Le travail en groupe",
+   "levelId": "4AP",
+   "subjectId": "hg",
+   "lang": "ar"
+  },
+  {
+   "id": "4AP-hg-o26",
+   "unit": "التربية على المواطنة",
+   "topic": "كيف أبحث وأنظم المعطيات",
+   "topicFr": "Chercher et organiser l'information",
+   "levelId": "4AP",
+   "subjectId": "hg",
+   "lang": "ar"
+  },
+  {
+   "id": "4AP-hg-1",
+   "unit": "Compléments",
+   "topic": "Le Maroc : relief et climat",
+   "topicFr": null,
+   "levelId": "4AP",
+   "subjectId": "hg",
+   "lang": "ar"
+  },
+  {
+   "id": "4AP-hg-2",
+   "unit": "Compléments",
+   "topic": "Les Idrissides",
+   "topicFr": null,
+   "levelId": "4AP",
+   "subjectId": "hg",
+   "lang": "ar"
+  },
+  {
+   "id": "4AP-hg-3",
+   "unit": "Compléments",
+   "topic": "Droits et devoirs de l’enfant",
+   "topicFr": null,
+   "levelId": "4AP",
+   "subjectId": "hg",
+   "lang": "ar"
+  }
+ ],
+ "d-3ac-math-1": [
+  {
+   "id": "3AC-math-3",
+   "unit": "Semestre 1",
+   "topic": "Développement et factorisation (identités remarquables)",
+   "topicFr": null,
+   "levelId": "3AC",
+   "subjectId": "math",
+   "lang": "fr"
+  },
+  {
+   "id": "3AC-math-o1",
+   "unit": "Semestre 1",
+   "topic": "Puissances",
+   "topicFr": null,
+   "levelId": "3AC",
+   "subjectId": "math",
+   "lang": "fr"
+  },
+  {
+   "id": "3AC-math-o2",
+   "unit": "Semestre 1",
+   "topic": "Racines carrées",
+   "topicFr": null,
+   "levelId": "3AC",
+   "subjectId": "math",
+   "lang": "fr"
+  },
+  {
+   "id": "3AC-math-2",
+   "unit": "Semestre 1",
+   "topic": "Théorème de Thalès",
+   "topicFr": null,
+   "levelId": "3AC",
+   "subjectId": "math",
+   "lang": "fr"
+  },
+  {
+   "id": "3AC-math-o3",
+   "unit": "Semestre 1",
+   "topic": "Théorème de Pythagore",
+   "topicFr": null,
+   "levelId": "3AC",
+   "subjectId": "math",
+   "lang": "fr"
+  },
+  {
+   "id": "3AC-math-o4",
+   "unit": "Semestre 1",
+   "topic": "Ordre et opérations",
+   "topicFr": null,
+   "levelId": "3AC",
+   "subjectId": "math",
+   "lang": "fr"
+  },
+  {
+   "id": "3AC-math-6",
+   "unit": "Semestre 1",
+   "topic": "Triangles rectangles et trigonométrie",
+   "topicFr": null,
+   "levelId": "3AC",
+   "subjectId": "math",
+   "lang": "fr"
+  },
+  {
+   "id": "3AC-math-o5",
+   "unit": "Semestre 1",
+   "topic": "Angles inscrits et angles au centre",
+   "topicFr": null,
+   "levelId": "3AC",
+   "subjectId": "math",
+   "lang": "fr"
+  },
+  {
+   "id": "3AC-math-o6",
+   "unit": "Semestre 1",
+   "topic": "Triangles isométriques et triangles semblables",
+   "topicFr": null,
+   "levelId": "3AC",
+   "subjectId": "math",
+   "lang": "fr"
+  }
+ ],
+ "d-3ac-math-2": [
+  {
+   "id": "3AC-math-1",
+   "unit": "Semestre 2",
+   "topic": "Équations et inéquations",
+   "topicFr": null,
+   "levelId": "3AC",
+   "subjectId": "math",
+   "lang": "fr"
+  },
+  {
+   "id": "3AC-math-o7",
+   "unit": "Semestre 2",
+   "topic": "Vecteurs et translation",
+   "topicFr": null,
+   "levelId": "3AC",
+   "subjectId": "math",
+   "lang": "fr"
+  },
+  {
+   "id": "3AC-math-o8",
+   "unit": "Semestre 2",
+   "topic": "Repère dans le plan",
+   "topicFr": null,
+   "levelId": "3AC",
+   "subjectId": "math",
+   "lang": "fr"
+  },
+  {
+   "id": "3AC-math-o9",
+   "unit": "Semestre 2",
+   "topic": "Équation d'une droite",
+   "topicFr": null,
+   "levelId": "3AC",
+   "subjectId": "math",
+   "lang": "fr"
+  },
+  {
+   "id": "3AC-math-5",
+   "unit": "Semestre 2",
+   "topic": "Fonction linéaire et fonction affine",
+   "topicFr": null,
+   "levelId": "3AC",
+   "subjectId": "math",
+   "lang": "fr"
+  },
+  {
+   "id": "3AC-math-4",
+   "unit": "Semestre 2",
+   "topic": "Systèmes de deux équations à deux inconnues",
+   "topicFr": null,
+   "levelId": "3AC",
+   "subjectId": "math",
+   "lang": "fr"
+  },
+  {
+   "id": "3AC-math-o10",
+   "unit": "Semestre 2",
+   "topic": "Géométrie dans l'espace (volumes, agrandissement et réduction)",
+   "topicFr": null,
+   "levelId": "3AC",
+   "subjectId": "math",
+   "lang": "fr"
+  },
+  {
+   "id": "3AC-math-7",
+   "unit": "Semestre 2",
+   "topic": "Statistiques",
+   "topicFr": null,
+   "levelId": "3AC",
+   "subjectId": "math",
+   "lang": "fr"
+  }
+ ],
+ "d-2ac-math-1": [
+  {
+   "id": "2AC-math-o1",
+   "unit": "Semestre 1",
+   "topic": "Opérations sur les nombres relatifs",
+   "topicFr": null,
+   "levelId": "2AC",
+   "subjectId": "math",
+   "lang": "fr"
+  },
+  {
+   "id": "2AC-math-o2",
+   "unit": "Semestre 1",
+   "topic": "Introduction aux nombres rationnels",
+   "topicFr": null,
+   "levelId": "2AC",
+   "subjectId": "math",
+   "lang": "fr"
+  },
+  {
+   "id": "2AC-math-o3",
+   "unit": "Semestre 1",
+   "topic": "Addition et soustraction des nombres rationnels",
+   "topicFr": null,
+   "levelId": "2AC",
+   "subjectId": "math",
+   "lang": "fr"
+  },
+  {
+   "id": "2AC-math-o4",
+   "unit": "Semestre 1",
+   "topic": "Symétrie axiale",
+   "topicFr": null,
+   "levelId": "2AC",
+   "subjectId": "math",
+   "lang": "fr"
+  },
+  {
+   "id": "2AC-math-o5",
+   "unit": "Semestre 1",
+   "topic": "Multiplication et division des nombres rationnels",
+   "topicFr": null,
+   "levelId": "2AC",
+   "subjectId": "math",
+   "lang": "fr"
+  },
+  {
+   "id": "2AC-math-o6",
+   "unit": "Semestre 1",
+   "topic": "Triangles et droites parallèles",
+   "topicFr": null,
+   "levelId": "2AC",
+   "subjectId": "math",
+   "lang": "fr"
+  },
+  {
+   "id": "2AC-math-o7",
+   "unit": "Semestre 1",
+   "topic": "Les quatre opérations sur les nombres rationnels",
+   "topicFr": null,
+   "levelId": "2AC",
+   "subjectId": "math",
+   "lang": "fr"
+  },
+  {
+   "id": "2AC-math-4",
+   "unit": "Semestre 1",
+   "topic": "Les puissances",
+   "topicFr": null,
+   "levelId": "2AC",
+   "subjectId": "math",
+   "lang": "fr"
+  },
+  {
+   "id": "2AC-math-o8",
+   "unit": "Semestre 1",
+   "topic": "Droites remarquables dans un triangle",
+   "topicFr": null,
+   "levelId": "2AC",
+   "subjectId": "math",
+   "lang": "fr"
+  }
+ ],
+ "d-2ac-math-2": [
+  {
+   "id": "2AC-math-2",
+   "unit": "Semestre 2",
+   "topic": "Calcul littéral",
+   "topicFr": null,
+   "levelId": "2AC",
+   "subjectId": "math",
+   "lang": "fr"
+  },
+  {
+   "id": "2AC-math-o9",
+   "unit": "Semestre 2",
+   "topic": "Triangle rectangle et cercle",
+   "topicFr": null,
+   "levelId": "2AC",
+   "subjectId": "math",
+   "lang": "fr"
+  },
+  {
+   "id": "2AC-math-1",
+   "unit": "Semestre 2",
+   "topic": "Théorème de Pythagore et cosinus d'un angle aigu",
+   "topicFr": null,
+   "levelId": "2AC",
+   "subjectId": "math",
+   "lang": "fr"
+  },
+  {
+   "id": "2AC-math-3",
+   "unit": "Semestre 2",
+   "topic": "Équations",
+   "topicFr": null,
+   "levelId": "2AC",
+   "subjectId": "math",
+   "lang": "fr"
+  },
+  {
+   "id": "2AC-math-o10",
+   "unit": "Semestre 2",
+   "topic": "Vecteurs et translation",
+   "topicFr": null,
+   "levelId": "2AC",
+   "subjectId": "math",
+   "lang": "fr"
+  },
+  {
+   "id": "2AC-math-o11",
+   "unit": "Semestre 2",
+   "topic": "Ordre et opérations",
+   "topicFr": null,
+   "levelId": "2AC",
+   "subjectId": "math",
+   "lang": "fr"
+  },
+  {
+   "id": "2AC-math-5",
+   "unit": "Semestre 2",
+   "topic": "Proportionnalité",
+   "topicFr": null,
+   "levelId": "2AC",
+   "subjectId": "math",
+   "lang": "fr"
+  },
+  {
+   "id": "2AC-math-6",
+   "unit": "Semestre 2",
+   "topic": "Statistiques",
+   "topicFr": null,
+   "levelId": "2AC",
+   "subjectId": "math",
+   "lang": "fr"
+  },
+  {
+   "id": "2AC-math-o12",
+   "unit": "Semestre 2",
+   "topic": "Prisme droit, pyramide et cône de révolution",
+   "topicFr": null,
+   "levelId": "2AC",
+   "subjectId": "math",
+   "lang": "fr"
+  }
+ ],
+ "d-1ac-math-1": [
+  {
+   "id": "1AC-math-2",
+   "unit": "Semestre 1 / Activités numériques et géométriques",
+   "topic": "Opérations sur les nombres entiers et décimaux",
+   "topicFr": null,
+   "levelId": "1AC",
+   "subjectId": "math",
+   "lang": "fr"
+  },
+  {
+   "id": "1AC-math-o1",
+   "unit": "Semestre 1 / Activités numériques et géométriques",
+   "topic": "Nombres en écriture fractionnaire",
+   "topicFr": null,
+   "levelId": "1AC",
+   "subjectId": "math",
+   "lang": "fr"
+  },
+  {
+   "id": "1AC-math-3",
+   "unit": "Semestre 1 / Activités numériques et géométriques",
+   "topic": "Opérations sur les nombres en écriture fractionnaire",
+   "topicFr": null,
+   "levelId": "1AC",
+   "subjectId": "math",
+   "lang": "fr"
+  },
+  {
+   "id": "1AC-math-o2",
+   "unit": "Semestre 1 / Activités numériques et géométriques",
+   "topic": "Notions de base de la géométrie dans le plan",
+   "topicFr": null,
+   "levelId": "1AC",
+   "subjectId": "math",
+   "lang": "fr"
+  },
+  {
+   "id": "1AC-math-o3",
+   "unit": "Semestre 1 / Activités numériques et géométriques",
+   "topic": "Inégalité triangulaire et médiatrice d'un segment",
+   "topicFr": null,
+   "levelId": "1AC",
+   "subjectId": "math",
+   "lang": "fr"
+  },
+  {
+   "id": "1AC-math-o4",
+   "unit": "Semestre 1 / Activités numériques et géométriques",
+   "topic": "Angles",
+   "topicFr": null,
+   "levelId": "1AC",
+   "subjectId": "math",
+   "lang": "fr"
+  },
+  {
+   "id": "1AC-math-1",
+   "unit": "Semestre 1 / Activités numériques et géométriques",
+   "topic": "Nombres relatifs : présentation et comparaison",
+   "topicFr": null,
+   "levelId": "1AC",
+   "subjectId": "math",
+   "lang": "fr"
+  },
+  {
+   "id": "1AC-math-o5",
+   "unit": "Semestre 1 / Activités numériques et géométriques",
+   "topic": "Nombres relatifs : addition et soustraction",
+   "topicFr": null,
+   "levelId": "1AC",
+   "subjectId": "math",
+   "lang": "fr"
+  }
+ ],
+ "d-1ac-math-2": [
+  {
+   "id": "1AC-math-o6",
+   "unit": "Semestre 1 / Activités numériques et géométriques",
+   "topic": "Nombres relatifs : multiplication et division",
+   "topicFr": null,
+   "levelId": "1AC",
+   "subjectId": "math",
+   "lang": "fr"
+  },
+  {
+   "id": "1AC-math-4",
+   "unit": "Semestre 1 / Activités numériques et géométriques",
+   "topic": "Puissances",
+   "topicFr": null,
+   "levelId": "1AC",
+   "subjectId": "math",
+   "lang": "fr"
+  },
+  {
+   "id": "1AC-math-o7",
+   "unit": "Semestre 2 / Activités numériques, géométriques, graphiques et statistiques",
+   "topic": "Triangles",
+   "topicFr": null,
+   "levelId": "1AC",
+   "subjectId": "math",
+   "lang": "fr"
+  },
+  {
+   "id": "1AC-math-7",
+   "unit": "Semestre 2 / Activités numériques, géométriques, graphiques et statistiques",
+   "topic": "Bissectrice et hauteur d'un triangle (droites remarquables)",
+   "topicFr": null,
+   "levelId": "1AC",
+   "subjectId": "math",
+   "lang": "fr"
+  },
+  {
+   "id": "1AC-math-5",
+   "unit": "Semestre 2 / Activités numériques, géométriques, graphiques et statistiques",
+   "topic": "Développement et factorisation",
+   "topicFr": null,
+   "levelId": "1AC",
+   "subjectId": "math",
+   "lang": "fr"
+  },
+  {
+   "id": "1AC-math-6",
+   "unit": "Semestre 2 / Activités numériques, géométriques, graphiques et statistiques",
+   "topic": "Symétrie centrale",
+   "topicFr": null,
+   "levelId": "1AC",
+   "subjectId": "math",
+   "lang": "fr"
+  },
+  {
+   "id": "1AC-math-o8",
+   "unit": "Semestre 2 / Activités numériques, géométriques, graphiques et statistiques",
+   "topic": "Équations",
+   "topicFr": null,
+   "levelId": "1AC",
+   "subjectId": "math",
+   "lang": "fr"
+  }
+ ],
+ "d-1ac-math-3": [
+  {
+   "id": "1AC-math-o9",
+   "unit": "Semestre 2 / Activités numériques, géométriques, graphiques et statistiques",
+   "topic": "Parallélogramme",
+   "topicFr": null,
+   "levelId": "1AC",
+   "subjectId": "math",
+   "lang": "fr"
+  },
+  {
+   "id": "1AC-math-o10",
+   "unit": "Semestre 2 / Activités numériques, géométriques, graphiques et statistiques",
+   "topic": "Quadrilatères particuliers",
+   "topicFr": null,
+   "levelId": "1AC",
+   "subjectId": "math",
+   "lang": "fr"
+  },
+  {
+   "id": "1AC-math-o11",
+   "unit": "Semestre 2 / Activités numériques, géométriques, graphiques et statistiques",
+   "topic": "Angles formés par deux droites parallèles et une sécante",
+   "topicFr": null,
+   "levelId": "1AC",
+   "subjectId": "math",
+   "lang": "fr"
+  },
+  {
+   "id": "1AC-math-o12",
+   "unit": "Semestre 2 / Activités numériques, géométriques, graphiques et statistiques",
+   "topic": "Droite graduée et repérage dans le plan",
+   "topicFr": null,
+   "levelId": "1AC",
+   "subjectId": "math",
+   "lang": "fr"
+  },
+  {
+   "id": "1AC-math-o13",
+   "unit": "Semestre 2 / Activités numériques, géométriques, graphiques et statistiques",
+   "topic": "Cercle",
+   "topicFr": null,
+   "levelId": "1AC",
+   "subjectId": "math",
+   "lang": "fr"
+  },
+  {
+   "id": "1AC-math-o14",
+   "unit": "Semestre 2 / Activités numériques, géométriques, graphiques et statistiques",
+   "topic": "Proportionnalité",
+   "topicFr": null,
+   "levelId": "1AC",
+   "subjectId": "math",
+   "lang": "fr"
+  },
+  {
+   "id": "1AC-math-o15",
+   "unit": "Semestre 2 / Activités numériques, géométriques, graphiques et statistiques",
+   "topic": "Statistiques",
+   "topicFr": null,
+   "levelId": "1AC",
+   "subjectId": "math",
+   "lang": "fr"
+  },
+  {
+   "id": "1AC-math-o16",
+   "unit": "Semestre 2 / Activités numériques, géométriques, graphiques et statistiques",
+   "topic": "Prisme droit et cylindre de révolution",
+   "topicFr": null,
+   "levelId": "1AC",
+   "subjectId": "math",
+   "lang": "fr"
+  }
+ ],
+ "d-3ac-pc-1": [
+  {
+   "id": "3AC-pc-o1",
+   "unit": "Semestre 1 / Les matériaux",
+   "topic": "Quelques matériaux utilisés au quotidien",
+   "topicFr": null,
+   "levelId": "3AC",
+   "subjectId": "pc",
+   "lang": "fr"
+  },
+  {
+   "id": "3AC-pc-o2",
+   "unit": "Semestre 1 / Les matériaux",
+   "topic": "Les atomes et les ions",
+   "topicFr": null,
+   "levelId": "3AC",
+   "subjectId": "pc",
+   "lang": "fr"
+  },
+  {
+   "id": "3AC-pc-o3",
+   "unit": "Semestre 1 / Les matériaux",
+   "topic": "Oxydation des métaux dans l'air",
+   "topicFr": null,
+   "levelId": "3AC",
+   "subjectId": "pc",
+   "lang": "fr"
+  },
+  {
+   "id": "3AC-pc-o4",
+   "unit": "Semestre 1 / Les matériaux",
+   "topic": "Combustion des matériaux organiques dans l'air",
+   "topicFr": null,
+   "levelId": "3AC",
+   "subjectId": "pc",
+   "lang": "fr"
+  },
+  {
+   "id": "3AC-pc-3",
+   "unit": "Semestre 1 / Les matériaux",
+   "topic": "Les solutions acides et basiques",
+   "topicFr": null,
+   "levelId": "3AC",
+   "subjectId": "pc",
+   "lang": "fr"
+  },
+  {
+   "id": "3AC-pc-o5",
+   "unit": "Semestre 1 / Les matériaux",
+   "topic": "Tests de reconnaissance de quelques ions",
+   "topicFr": null,
+   "levelId": "3AC",
+   "subjectId": "pc",
+   "lang": "fr"
+  },
+  {
+   "id": "3AC-pc-o6",
+   "unit": "Semestre 1 / Les matériaux",
+   "topic": "Réactions de quelques métaux avec les solutions acides et basiques",
+   "topicFr": null,
+   "levelId": "3AC",
+   "subjectId": "pc",
+   "lang": "fr"
+  },
+  {
+   "id": "3AC-pc-o7",
+   "unit": "Semestre 1 / Les matériaux",
+   "topic": "Dangers de quelques matériaux sur la santé et l'environnement",
+   "topicFr": null,
+   "levelId": "3AC",
+   "subjectId": "pc",
+   "lang": "fr"
+  },
+  {
+   "id": "3AC-pc-o8",
+   "unit": "Semestre 2 / Mécanique et électricité",
+   "topic": "Le mouvement et le repos",
+   "topicFr": null,
+   "levelId": "3AC",
+   "subjectId": "pc",
+   "lang": "fr"
+  }
+ ],
+ "d-3ac-pc-2": [
+  {
+   "id": "3AC-pc-o9",
+   "unit": "Semestre 2 / Mécanique et électricité",
+   "topic": "La vitesse moyenne",
+   "topicFr": null,
+   "levelId": "3AC",
+   "subjectId": "pc",
+   "lang": "fr"
+  },
+  {
+   "id": "3AC-pc-o10",
+   "unit": "Semestre 2 / Mécanique et électricité",
+   "topic": "Les actions mécaniques",
+   "topicFr": null,
+   "levelId": "3AC",
+   "subjectId": "pc",
+   "lang": "fr"
+  },
+  {
+   "id": "3AC-pc-o11",
+   "unit": "Semestre 2 / Mécanique et électricité",
+   "topic": "Les forces",
+   "topicFr": null,
+   "levelId": "3AC",
+   "subjectId": "pc",
+   "lang": "fr"
+  },
+  {
+   "id": "3AC-pc-o12",
+   "unit": "Semestre 2 / Mécanique et électricité",
+   "topic": "Équilibre d'un solide soumis à deux forces",
+   "topicFr": null,
+   "levelId": "3AC",
+   "subjectId": "pc",
+   "lang": "fr"
+  },
+  {
+   "id": "3AC-pc-2",
+   "unit": "Semestre 2 / Mécanique et électricité",
+   "topic": "Le poids et la masse",
+   "topicFr": null,
+   "levelId": "3AC",
+   "subjectId": "pc",
+   "lang": "fr"
+  },
+  {
+   "id": "3AC-pc-1",
+   "unit": "Semestre 2 / Mécanique et électricité",
+   "topic": "La résistance électrique et la loi d'Ohm",
+   "topicFr": null,
+   "levelId": "3AC",
+   "subjectId": "pc",
+   "lang": "fr"
+  },
+  {
+   "id": "3AC-pc-o13",
+   "unit": "Semestre 2 / Mécanique et électricité",
+   "topic": "La puissance électrique",
+   "topicFr": null,
+   "levelId": "3AC",
+   "subjectId": "pc",
+   "lang": "fr"
+  },
+  {
+   "id": "3AC-pc-o14",
+   "unit": "Semestre 2 / Mécanique et électricité",
+   "topic": "L'énergie électrique",
+   "topicFr": null,
+   "levelId": "3AC",
+   "subjectId": "pc",
+   "lang": "fr"
+  }
+ ],
+ "d-2ac-pc-1": [
+  {
+   "id": "2AC-pc-o1",
+   "unit": "Semestre 1 / La matière et l'environnement (l'air)",
+   "topic": "L'air qui nous entoure",
+   "topicFr": null,
+   "levelId": "2AC",
+   "subjectId": "pc",
+   "lang": "fr"
+  },
+  {
+   "id": "2AC-pc-o2",
+   "unit": "Semestre 1 / La matière et l'environnement (l'air)",
+   "topic": "Quelques propriétés de l'air et ses constituants",
+   "topicFr": null,
+   "levelId": "2AC",
+   "subjectId": "pc",
+   "lang": "fr"
+  },
+  {
+   "id": "2AC-pc-o3",
+   "unit": "Semestre 1 / La matière et l'environnement (l'air)",
+   "topic": "Les molécules et les atomes",
+   "topicFr": null,
+   "levelId": "2AC",
+   "subjectId": "pc",
+   "lang": "fr"
+  },
+  {
+   "id": "2AC-pc-3",
+   "unit": "Semestre 1 / La matière et l'environnement (l'air)",
+   "topic": "Les combustions",
+   "topicFr": null,
+   "levelId": "2AC",
+   "subjectId": "pc",
+   "lang": "fr"
+  },
+  {
+   "id": "2AC-pc-o4",
+   "unit": "Semestre 1 / La matière et l'environnement (l'air)",
+   "topic": "Les réactions chimiques",
+   "topicFr": null,
+   "levelId": "2AC",
+   "subjectId": "pc",
+   "lang": "fr"
+  },
+  {
+   "id": "2AC-pc-o5",
+   "unit": "Semestre 1 / La matière et l'environnement (l'air)",
+   "topic": "Les lois de la réaction chimique",
+   "topicFr": null,
+   "levelId": "2AC",
+   "subjectId": "pc",
+   "lang": "fr"
+  },
+  {
+   "id": "2AC-pc-o6",
+   "unit": "Semestre 1 / La matière et l'environnement (l'air)",
+   "topic": "Les substances naturelles et synthétiques",
+   "topicFr": null,
+   "levelId": "2AC",
+   "subjectId": "pc",
+   "lang": "fr"
+  },
+  {
+   "id": "2AC-pc-o7",
+   "unit": "Semestre 1 / La matière et l'environnement (l'air)",
+   "topic": "La pollution de l'air",
+   "topicFr": null,
+   "levelId": "2AC",
+   "subjectId": "pc",
+   "lang": "fr"
+  },
+  {
+   "id": "2AC-pc-o8",
+   "unit": "Semestre 2 / La lumière et l'image ; l'électricité",
+   "topic": "Les sources et les récepteurs de la lumière",
+   "topicFr": null,
+   "levelId": "2AC",
+   "subjectId": "pc",
+   "lang": "fr"
+  }
+ ],
+ "d-2ac-pc-2": [
+  {
+   "id": "2AC-pc-o9",
+   "unit": "Semestre 2 / La lumière et l'image ; l'électricité",
+   "topic": "Lumière et couleurs : dispersion de la lumière",
+   "topicFr": null,
+   "levelId": "2AC",
+   "subjectId": "pc",
+   "lang": "fr"
+  },
+  {
+   "id": "2AC-pc-o10",
+   "unit": "Semestre 2 / La lumière et l'image ; l'électricité",
+   "topic": "La propagation de la lumière",
+   "topicFr": null,
+   "levelId": "2AC",
+   "subjectId": "pc",
+   "lang": "fr"
+  },
+  {
+   "id": "2AC-pc-o11",
+   "unit": "Semestre 2 / La lumière et l'image ; l'électricité",
+   "topic": "Applications de la propagation rectiligne de la lumière",
+   "topicFr": null,
+   "levelId": "2AC",
+   "subjectId": "pc",
+   "lang": "fr"
+  },
+  {
+   "id": "2AC-pc-o12",
+   "unit": "Semestre 2 / La lumière et l'image ; l'électricité",
+   "topic": "Les lentilles minces : l'image formée par une lentille convergente",
+   "topicFr": null,
+   "levelId": "2AC",
+   "subjectId": "pc",
+   "lang": "fr"
+  },
+  {
+   "id": "2AC-pc-o13",
+   "unit": "Semestre 2 / La lumière et l'image ; l'électricité",
+   "topic": "Étude de quelques instruments optiques",
+   "topicFr": null,
+   "levelId": "2AC",
+   "subjectId": "pc",
+   "lang": "fr"
+  },
+  {
+   "id": "2AC-pc-o14",
+   "unit": "Semestre 2 / La lumière et l'image ; l'électricité",
+   "topic": "Le courant électrique alternatif sinusoïdal",
+   "topicFr": null,
+   "levelId": "2AC",
+   "subjectId": "pc",
+   "lang": "fr"
+  },
+  {
+   "id": "2AC-pc-o15",
+   "unit": "Semestre 2 / La lumière et l'image ; l'électricité",
+   "topic": "L'installation électrique domestique",
+   "topicFr": null,
+   "levelId": "2AC",
+   "subjectId": "pc",
+   "lang": "fr"
+  },
+  {
+   "id": "2AC-pc-1",
+   "unit": "Compléments",
+   "topic": "Circuits en série et en dérivation",
+   "topicFr": null,
+   "levelId": "2AC",
+   "subjectId": "pc",
+   "lang": "fr"
+  },
+  {
+   "id": "2AC-pc-2",
+   "unit": "Compléments",
+   "topic": "L’intensité du courant électrique",
+   "topicFr": null,
+   "levelId": "2AC",
+   "subjectId": "pc",
+   "lang": "fr"
+  }
+ ],
+ "d-1ac-pc-1": [
+  {
+   "id": "1AC-pc-o1",
+   "unit": "Semestre 1 / La matière et l'environnement",
+   "topic": "L'eau dans notre environnement",
+   "topicFr": null,
+   "levelId": "1AC",
+   "subjectId": "pc",
+   "lang": "fr"
+  },
+  {
+   "id": "1AC-pc-1",
+   "unit": "Semestre 1 / La matière et l'environnement",
+   "topic": "Les états physiques de la matière",
+   "topicFr": null,
+   "levelId": "1AC",
+   "subjectId": "pc",
+   "lang": "fr"
+  },
+  {
+   "id": "1AC-pc-o2",
+   "unit": "Semestre 1 / La matière et l'environnement",
+   "topic": "Mesure du volume des solides et des liquides",
+   "topicFr": null,
+   "levelId": "1AC",
+   "subjectId": "pc",
+   "lang": "fr"
+  },
+  {
+   "id": "1AC-pc-o3",
+   "unit": "Semestre 1 / La matière et l'environnement",
+   "topic": "Mesure de la masse des solides et des liquides",
+   "topicFr": null,
+   "levelId": "1AC",
+   "subjectId": "pc",
+   "lang": "fr"
+  },
+  {
+   "id": "1AC-pc-2",
+   "unit": "Semestre 1 / La matière et l'environnement",
+   "topic": "La masse volumique",
+   "topicFr": null,
+   "levelId": "1AC",
+   "subjectId": "pc",
+   "lang": "fr"
+  },
+  {
+   "id": "1AC-pc-o4",
+   "unit": "Semestre 1 / La matière et l'environnement",
+   "topic": "La pression et la pression atmosphérique",
+   "topicFr": null,
+   "levelId": "1AC",
+   "subjectId": "pc",
+   "lang": "fr"
+  },
+  {
+   "id": "1AC-pc-o5",
+   "unit": "Semestre 1 / La matière et l'environnement",
+   "topic": "Le modèle particulaire de la matière",
+   "topicFr": null,
+   "levelId": "1AC",
+   "subjectId": "pc",
+   "lang": "fr"
+  }
+ ],
+ "d-1ac-pc-2": [
+  {
+   "id": "1AC-pc-o6",
+   "unit": "Semestre 1 / La matière et l'environnement",
+   "topic": "La chaleur et les changements d'état physique de la matière",
+   "topicFr": null,
+   "levelId": "1AC",
+   "subjectId": "pc",
+   "lang": "fr"
+  },
+  {
+   "id": "1AC-pc-o7",
+   "unit": "Semestre 1 / La matière et l'environnement",
+   "topic": "Les mélanges",
+   "topicFr": null,
+   "levelId": "1AC",
+   "subjectId": "pc",
+   "lang": "fr"
+  },
+  {
+   "id": "1AC-pc-o8",
+   "unit": "Semestre 1 / La matière et l'environnement",
+   "topic": "La dissolution dans l'eau",
+   "topicFr": null,
+   "levelId": "1AC",
+   "subjectId": "pc",
+   "lang": "fr"
+  },
+  {
+   "id": "1AC-pc-o9",
+   "unit": "Semestre 1 / La matière et l'environnement",
+   "topic": "La séparation des constituants d'un mélange",
+   "topicFr": null,
+   "levelId": "1AC",
+   "subjectId": "pc",
+   "lang": "fr"
+  },
+  {
+   "id": "1AC-pc-o10",
+   "unit": "Semestre 1 / La matière et l'environnement",
+   "topic": "Le corps pur et ses caractéristiques",
+   "topicFr": null,
+   "levelId": "1AC",
+   "subjectId": "pc",
+   "lang": "fr"
+  },
+  {
+   "id": "1AC-pc-o11",
+   "unit": "Semestre 1 / La matière et l'environnement",
+   "topic": "Le traitement des eaux",
+   "topicFr": null,
+   "levelId": "1AC",
+   "subjectId": "pc",
+   "lang": "fr"
+  },
+  {
+   "id": "1AC-pc-o12",
+   "unit": "Semestre 2 / L'électricité",
+   "topic": "L'électricité qui nous entoure",
+   "topicFr": null,
+   "levelId": "1AC",
+   "subjectId": "pc",
+   "lang": "fr"
+  }
+ ],
+ "d-1ac-pc-3": [
+  {
+   "id": "1AC-pc-3",
+   "unit": "Semestre 2 / L'électricité",
+   "topic": "Le circuit électrique simple",
+   "topicFr": null,
+   "levelId": "1AC",
+   "subjectId": "pc",
+   "lang": "fr"
+  },
+  {
+   "id": "1AC-pc-o13",
+   "unit": "Semestre 2 / L'électricité",
+   "topic": "Les conducteurs et les isolants",
+   "topicFr": null,
+   "levelId": "1AC",
+   "subjectId": "pc",
+   "lang": "fr"
+  },
+  {
+   "id": "1AC-pc-o14",
+   "unit": "Semestre 2 / L'électricité",
+   "topic": "Montage en série et montage en parallèle",
+   "topicFr": null,
+   "levelId": "1AC",
+   "subjectId": "pc",
+   "lang": "fr"
+  },
+  {
+   "id": "1AC-pc-o15",
+   "unit": "Semestre 2 / L'électricité",
+   "topic": "Le courant électrique continu",
+   "topicFr": null,
+   "levelId": "1AC",
+   "subjectId": "pc",
+   "lang": "fr"
+  },
+  {
+   "id": "1AC-pc-o16",
+   "unit": "Semestre 2 / L'électricité",
+   "topic": "La loi des nœuds et la loi d'additivité des tensions",
+   "topicFr": null,
+   "levelId": "1AC",
+   "subjectId": "pc",
+   "lang": "fr"
+  },
+  {
+   "id": "1AC-pc-o17",
+   "unit": "Semestre 2 / L'électricité",
+   "topic": "La résistance électrique",
+   "topicFr": null,
+   "levelId": "1AC",
+   "subjectId": "pc",
+   "lang": "fr"
+  },
+  {
+   "id": "1AC-pc-o18",
+   "unit": "Semestre 2 / L'électricité",
+   "topic": "Prévention des dangers du courant électrique",
+   "topicFr": null,
+   "levelId": "1AC",
+   "subjectId": "pc",
+   "lang": "fr"
+  }
+ ],
+ "d-3ac-svt-1": [
+  {
+   "id": "3AC-svt-o1",
+   "unit": "Semestre 1 / Les fonctions de nutrition et l'éducation nutritionnelle",
+   "topic": "Les aliments",
+   "topicFr": null,
+   "levelId": "3AC",
+   "subjectId": "svt",
+   "lang": "fr"
+  },
+  {
+   "id": "2AC-svt-1",
+   "unit": "Semestre 1 / Les fonctions de nutrition et l'éducation nutritionnelle",
+   "topic": "La digestion et l'absorption intestinale",
+   "topicFr": null,
+   "levelId": "3AC",
+   "subjectId": "svt",
+   "lang": "fr"
+  },
+  {
+   "id": "3AC-svt-o2",
+   "unit": "Semestre 1 / Les fonctions de nutrition et l'éducation nutritionnelle",
+   "topic": "L'éducation nutritionnelle et l'hygiène de l'appareil digestif",
+   "topicFr": null,
+   "levelId": "3AC",
+   "subjectId": "svt",
+   "lang": "fr"
+  },
+  {
+   "id": "3AC-svt-o3",
+   "unit": "Semestre 1 / Les fonctions de nutrition et l'éducation nutritionnelle",
+   "topic": "L'appareil respiratoire et les échanges gazeux (poumons et organes)",
+   "topicFr": null,
+   "levelId": "3AC",
+   "subjectId": "svt",
+   "lang": "fr"
+  },
+  {
+   "id": "3AC-svt-o4",
+   "unit": "Semestre 1 / Les fonctions de nutrition et l'éducation nutritionnelle",
+   "topic": "Les maladies respiratoires",
+   "topicFr": null,
+   "levelId": "3AC",
+   "subjectId": "svt",
+   "lang": "fr"
+  },
+  {
+   "id": "3AC-svt-o5",
+   "unit": "Semestre 1 / Les fonctions de nutrition et l'éducation nutritionnelle",
+   "topic": "Composition et rôle du sang",
+   "topicFr": null,
+   "levelId": "3AC",
+   "subjectId": "svt",
+   "lang": "fr"
+  },
+  {
+   "id": "3AC-svt-o6",
+   "unit": "Semestre 1 / Les fonctions de nutrition et l'éducation nutritionnelle",
+   "topic": "Fonctionnement cardiaque et circulation du sang",
+   "topicFr": null,
+   "levelId": "3AC",
+   "subjectId": "svt",
+   "lang": "fr"
+  },
+  {
+   "id": "3AC-svt-o7",
+   "unit": "Semestre 1 / Les fonctions de nutrition et l'éducation nutritionnelle",
+   "topic": "Hygiène du cœur et de l'appareil circulatoire",
+   "topicFr": null,
+   "levelId": "3AC",
+   "subjectId": "svt",
+   "lang": "fr"
+  },
+  {
+   "id": "3AC-svt-o8",
+   "unit": "Semestre 1 / Les fonctions de nutrition et l'éducation nutritionnelle",
+   "topic": "L'excrétion urinaire (composition de l'urine, appareil urinaire)",
+   "topicFr": null,
+   "levelId": "3AC",
+   "subjectId": "svt",
+   "lang": "fr"
+  }
+ ],
+ "d-3ac-svt-2": [
+  {
+   "id": "3AC-svt-2",
+   "unit": "Semestre 2 / La communication nerveuse et musculaire ; l'immunité",
+   "topic": "Le système nerveux : sensibilité consciente, motricité volontaire et involontaire",
+   "topicFr": null,
+   "levelId": "3AC",
+   "subjectId": "svt",
+   "lang": "fr"
+  },
+  {
+   "id": "3AC-svt-o9",
+   "unit": "Semestre 2 / La communication nerveuse et musculaire ; l'immunité",
+   "topic": "Le système musculaire",
+   "topicFr": null,
+   "levelId": "3AC",
+   "subjectId": "svt",
+   "lang": "fr"
+  },
+  {
+   "id": "3AC-svt-o10",
+   "unit": "Semestre 2 / La communication nerveuse et musculaire ; l'immunité",
+   "topic": "Les micro-organismes",
+   "topicFr": null,
+   "levelId": "3AC",
+   "subjectId": "svt",
+   "lang": "fr"
+  },
+  {
+   "id": "3AC-svt-1",
+   "unit": "Semestre 2 / La communication nerveuse et musculaire ; l'immunité",
+   "topic": "La réponse immunitaire non spécifique et spécifique",
+   "topicFr": null,
+   "levelId": "3AC",
+   "subjectId": "svt",
+   "lang": "fr"
+  },
+  {
+   "id": "3AC-svt-o11",
+   "unit": "Semestre 2 / La communication nerveuse et musculaire ; l'immunité",
+   "topic": "Les organes lymphoïdes et la coopération cellulaire",
+   "topicFr": null,
+   "levelId": "3AC",
+   "subjectId": "svt",
+   "lang": "fr"
+  },
+  {
+   "id": "3AC-svt-o12",
+   "unit": "Semestre 2 / La communication nerveuse et musculaire ; l'immunité",
+   "topic": "Aider l'organisme à lutter contre une infection",
+   "topicFr": null,
+   "levelId": "3AC",
+   "subjectId": "svt",
+   "lang": "fr"
+  },
+  {
+   "id": "3AC-svt-o13",
+   "unit": "Semestre 2 / La communication nerveuse et musculaire ; l'immunité",
+   "topic": "Les dysfonctionnements du système immunitaire",
+   "topicFr": null,
+   "levelId": "3AC",
+   "subjectId": "svt",
+   "lang": "fr"
+  },
+  {
+   "id": "3AC-svt-3",
+   "unit": "Compléments",
+   "topic": "La génétique (initiation)",
+   "topicFr": null,
+   "levelId": "3AC",
+   "subjectId": "svt",
+   "lang": "fr"
+  }
+ ],
+ "d-2ac-svt-1": [
+  {
+   "id": "2AC-svt-o1",
+   "unit": "Semestre 1 / Les phénomènes géologiques internes",
+   "topic": "La tectonique des plaques",
+   "topicFr": null,
+   "levelId": "2AC",
+   "subjectId": "svt",
+   "lang": "fr"
+  },
+  {
+   "id": "2AC-svt-o2",
+   "unit": "Semestre 1 / Les phénomènes géologiques internes",
+   "topic": "Les séismes",
+   "topicFr": null,
+   "levelId": "2AC",
+   "subjectId": "svt",
+   "lang": "fr"
+  },
+  {
+   "id": "2AC-svt-o3",
+   "unit": "Semestre 1 / Les phénomènes géologiques internes",
+   "topic": "Les volcans",
+   "topicFr": null,
+   "levelId": "2AC",
+   "subjectId": "svt",
+   "lang": "fr"
+  },
+  {
+   "id": "2AC-svt-o4",
+   "unit": "Semestre 1 / Les phénomènes géologiques internes",
+   "topic": "La formation des roches magmatiques",
+   "topicFr": null,
+   "levelId": "2AC",
+   "subjectId": "svt",
+   "lang": "fr"
+  },
+  {
+   "id": "2AC-svt-o5",
+   "unit": "Semestre 1 / Les phénomènes géologiques internes",
+   "topic": "Les déformations tectoniques",
+   "topicFr": null,
+   "levelId": "2AC",
+   "subjectId": "svt",
+   "lang": "fr"
+  },
+  {
+   "id": "1BAC-svt-3",
+   "unit": "Semestre 1 / Les phénomènes géologiques internes",
+   "topic": "La formation des chaînes de montagnes",
+   "topicFr": null,
+   "levelId": "2AC",
+   "subjectId": "svt",
+   "lang": "fr"
+  }
+ ],
+ "d-2ac-svt-2": [
+  {
+   "id": "2AC-svt-o6",
+   "unit": "Semestre 2 / La reproduction et l'hérédité",
+   "topic": "La reproduction chez les animaux",
+   "topicFr": null,
+   "levelId": "2AC",
+   "subjectId": "svt",
+   "lang": "fr"
+  },
+  {
+   "id": "2AC-svt-3",
+   "unit": "Semestre 2 / La reproduction et l'hérédité",
+   "topic": "La reproduction chez les végétaux",
+   "topicFr": null,
+   "levelId": "2AC",
+   "subjectId": "svt",
+   "lang": "fr"
+  },
+  {
+   "id": "2AC-svt-o7",
+   "unit": "Semestre 2 / La reproduction et l'hérédité",
+   "topic": "La reproduction chez l'Homme",
+   "topicFr": null,
+   "levelId": "2AC",
+   "subjectId": "svt",
+   "lang": "fr"
+  },
+  {
+   "id": "2AC-svt-o8",
+   "unit": "Semestre 2 / La reproduction et l'hérédité",
+   "topic": "L'hérédité humaine",
+   "topicFr": null,
+   "levelId": "2AC",
+   "subjectId": "svt",
+   "lang": "fr"
+  },
+  {
+   "id": "2AC-svt-1",
+   "unit": "Compléments",
+   "topic": "La digestion et l’absorption",
+   "topicFr": null,
+   "levelId": "2AC",
+   "subjectId": "svt",
+   "lang": "fr"
+  },
+  {
+   "id": "2AC-svt-2",
+   "unit": "Compléments",
+   "topic": "La respiration et la circulation sanguine",
+   "topicFr": null,
+   "levelId": "2AC",
+   "subjectId": "svt",
+   "lang": "fr"
+  }
+ ],
+ "d-1ac-svt-1": [
+  {
+   "id": "1AC-svt-o1",
+   "unit": "Semestre 1 / L'interaction des êtres vivants avec leur milieu",
+   "topic": "Introduction aux SVT",
+   "topicFr": null,
+   "levelId": "1AC",
+   "subjectId": "svt",
+   "lang": "fr"
+  },
+  {
+   "id": "1AC-svt-o2",
+   "unit": "Semestre 1 / L'interaction des êtres vivants avec leur milieu",
+   "topic": "L'exploration des milieux naturels",
+   "topicFr": null,
+   "levelId": "1AC",
+   "subjectId": "svt",
+   "lang": "fr"
+  },
+  {
+   "id": "1AC-svt-2",
+   "unit": "Semestre 1 / L'interaction des êtres vivants avec leur milieu",
+   "topic": "La respiration dans différents milieux",
+   "topicFr": null,
+   "levelId": "1AC",
+   "subjectId": "svt",
+   "lang": "fr"
+  },
+  {
+   "id": "1AC-svt-o3",
+   "unit": "Semestre 1 / L'interaction des êtres vivants avec leur milieu",
+   "topic": "L'alimentation des êtres vivants",
+   "topicFr": null,
+   "levelId": "1AC",
+   "subjectId": "svt",
+   "lang": "fr"
+  },
+  {
+   "id": "1AC-svt-1",
+   "unit": "Semestre 1 / L'interaction des êtres vivants avec leur milieu",
+   "topic": "Les relations trophiques et les équilibres naturels",
+   "topicFr": null,
+   "levelId": "1AC",
+   "subjectId": "svt",
+   "lang": "fr"
+  },
+  {
+   "id": "1AC-svt-o4",
+   "unit": "Semestre 1 / L'interaction des êtres vivants avec leur milieu",
+   "topic": "La classification des êtres vivants et les équilibres naturels",
+   "topicFr": null,
+   "levelId": "1AC",
+   "subjectId": "svt",
+   "lang": "fr"
+  }
+ ],
+ "d-1ac-svt-2": [
+  {
+   "id": "1AC-svt-o5",
+   "unit": "Semestre 2 / Les phénomènes géologiques externes",
+   "topic": "La sortie géologique (carte topographique)",
+   "topicFr": null,
+   "levelId": "1AC",
+   "subjectId": "svt",
+   "lang": "fr"
+  },
+  {
+   "id": "1AC-svt-o6",
+   "unit": "Semestre 2 / Les phénomènes géologiques externes",
+   "topic": "La formation des roches sédimentaires",
+   "topicFr": null,
+   "levelId": "1AC",
+   "subjectId": "svt",
+   "lang": "fr"
+  },
+  {
+   "id": "1AC-svt-o7",
+   "unit": "Semestre 2 / Les phénomènes géologiques externes",
+   "topic": "Construction d'une échelle des temps géologiques (fossilisation)",
+   "topicFr": null,
+   "levelId": "1AC",
+   "subjectId": "svt",
+   "lang": "fr"
+  },
+  {
+   "id": "1AC-svt-o8",
+   "unit": "Semestre 2 / Les phénomènes géologiques externes",
+   "topic": "Les ressources hydriques",
+   "topicFr": null,
+   "levelId": "1AC",
+   "subjectId": "svt",
+   "lang": "fr"
+  },
+  {
+   "id": "1AC-svt-3",
+   "unit": "Compléments",
+   "topic": "Les roches et le sol",
+   "topicFr": null,
+   "levelId": "1AC",
+   "subjectId": "svt",
+   "lang": "fr"
+  }
+ ]
+}

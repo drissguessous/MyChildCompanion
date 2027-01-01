@@ -4,7 +4,7 @@
  */
 import { getLevel } from './curriculum';
 import { EXAMS } from './exams';
-import { CHAPTERS } from './index';
+import { levelChapters } from './index';
 import type { Question } from './types';
 import { gradeAll, toScale, type Answers } from '../lib/grading';
 import { bilanRef, resolveActivity } from '../lib/activities';
@@ -68,6 +68,9 @@ function makeAttempt(
   };
 }
 
+/** Une quinzaine de cours répartis sur toutes les matières : assez pour la démo, sans alourdir le stockage. */
+const demoSample = <T,>(all: T[], n = 15) => all.filter((_, i) => i % Math.max(1, Math.floor(all.length / n)) === 0).slice(0, n);
+
 export function buildDemoState(parent: AppState['parent']): AppState {
   const now = new Date().toISOString();
   const children: Child[] = [
@@ -109,7 +112,7 @@ export function buildDemoState(parent: AppState['parent']): AppState {
   for (const child of children) {
     const { skill, seed } = profiles[child.id];
     const rand = rng(seed);
-    const chapters = CHAPTERS.filter((c) => c.levelId === child.levelId);
+    const chapters = demoSample(levelChapters(child.levelId));
     const exams = EXAMS.filter((e) => e.levelId === child.levelId);
     readLessons[child.id] = chapters.map((c) => c.id);
     let day = 20;

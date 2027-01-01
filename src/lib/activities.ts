@@ -3,10 +3,10 @@
  * en une liste de questions, à partir de leur identifiant. Permet de recalculer
  * un corrigé à tout moment sans stocker les questions générées.
  */
-import { CHAPTERS, getChapter, getExam } from '../data';
-import { LEVELS } from '../data/curriculum';
-import type { ExamSection, Lang, Question, SubjectId } from '../data/types';
-import { generate, getSkill, skillsFor } from './generators';
+import { getChapter, getExam, levelChapters, type ProgrammeOptions } from '../data';
+import { BASE_LEVEL_IDS, getLevel } from '../data/curriculum';
+import type { Chapter, ExamSection, Lang, Question, SubjectId } from '../data/types';
+import { generate, getSkill, rng, skillsFor } from './generators';
 
 export type ActivityKind = 'exercice' | 'examen' | 'entrainement' | 'bilan';
 
@@ -22,7 +22,7 @@ export interface Activity {
   durationMin?: number;
 }
 
-const LEVEL_ORDER = LEVELS.map((l) => l.id);
+const LEVEL_ORDER = BASE_LEVEL_IDS;
 export const UNIT_SEP = '::';
 
 function hash(s: string) {
@@ -33,13 +33,24 @@ function hash(s: string) {
 
 /** refId d'un entraînement : `${skillId}:${seed}:${levelId}` */
 export const practiceRef = (skillId: string, levelId: string, seed = Date.now() % 1_000_000) => `${skillId}:${seed}:${levelId}`;
-/** refId d'un bilan : `bilan:${levelId}:${seed}` */
-export const bilanRef = (levelId: string, seed = Date.now() % 1_000_000) => `bilan:${levelId}:${seed}`;
+/** refId d'un bilan : `bilan:${levelId}:${seed}[:options]` (options : `ar`, `p`) */
+export const bilanRef = (levelId: string, seed = Date.now() % 1_000_000, opts: ProgrammeOptions = {}) =>
+  `bilan:${levelId}:${seed}${opts.lang === 'ar' || opts.pioneer ? `:${opts.lang === 'ar' ? 'ar' : ''}${opts.pioneer ? 'p' : ''}` : ''}`;
 
-export function bilanQuestions(levelId: string, seed: number): ExamSection[] {
-  const chapters = CHAPTERS.filter((c) => c.levelId === levelId);
+/** Nombre de questions de cours d'un bilan, réparties entre les matières (environ 30 minutes). */
+const BILAN_COURSE_QUESTIONS = 20;
+
+export function bilanQuestions(levelId: string, seed: number, opts: ProgrammeOptions = {}): ExamSection[] {
   const { current, review } = skillsFor(levelId, LEVEL_ORDER);
-  const fromCourses: Question[] = chapters.flatMap((c) =>
+  const r = rng(seed + 17);
+  // Un cours tiré au hasard par matière, à tour de rôle, avec deux questions par cours
+  const pools = getLevel(levelId).subjects
+    .map((s) => levelChapters(levelId, s, opts).filter((c) => c.exercises.some((q) => q.type !== 'open')))
+    .filter((p) => p.length);
+  const picked: Chapter[] = [];
+  while (picked.length < BILAN_COURSE_QUESTIONS / 2 && pools.some((p) => p.length))
+    for (const p of pools) if (p.length && picked.length < BILAN_COURSE_QUESTIONS / 2) picked.push(p.splice(Math.floor(r() * p.length), 1)[0]);
+  const fromCourses: Question[] = picked.flatMap((c) =>
     c.exercises.filter((q) => q.type !== 'open').slice(0, 2).map((q) => ({ ...q, id: `${c.id}${UNIT_SEP}${q.id}` })),
   );
   const fromSkills = (skills: typeof current, n: number): Question[] =>
@@ -79,7 +90,7 @@ export function resolveActivity(kind: ActivityKind, refId: string): Activity | u
     const questions = generate(skillId, Number(seedStr) || 1, 8);
     return { kind, refId, title: skill.title, levelId: levelId ?? skill.levels[0], subjectId: skill.subjectId, lang: 'fr', sections: [{ title: '', questions }], questions };
   }
-  const [, levelId, seedStr] = refId.split(':');
-  const sections = bilanQuestions(levelId, Number(seedStr) || 1);
+  const [, levelId, seedStr, o = ''] = refId.split(':');
+  const sections = bilanQuestions(levelId, Number(seedStr) || 1, { lang: o.startsWith('ar') ? 'ar' : 'fr', pioneer: o.endsWith('p') });
   return { kind, refId, title: 'Bilan de positionnement', levelId, lang: 'fr', sections, questions: sections.flatMap((s) => s.questions), durationMin: 30 };
 }

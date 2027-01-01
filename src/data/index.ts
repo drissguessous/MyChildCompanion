@@ -1,17 +1,20 @@
 import { CYCLE_LABEL, getLevel, LEVELS, SUBJECTS } from './curriculum';
 import { EXAMS } from './exams';
 import type { Chapter, Exam, SubjectId } from './types';
-import { CHAPTERS } from './chapters';
-import { PROGRAMME } from './programme';
+import { CHAPTERS, getChapter } from './chapters';
+import { levelChapters, PROGRAMME, type ProgrammeOptions } from './programme';
 
-export { CHAPTERS };
+export { CHAPTERS, getChapter, levelChapters };
+export type { ProgrammeOptions };
 
-export const getChapter = (id: string) => CHAPTERS.find((c) => c.id === id);
 export const getExam = (id: string) => EXAMS.find((e) => e.id === id);
-export const chaptersFor = (levelId: string, subjectId: SubjectId) =>
-  CHAPTERS.filter((c) => c.levelId === levelId && c.subjectId === subjectId);
-export const examsFor = (levelId: string, subjectId?: SubjectId) =>
-  EXAMS.filter((e) => e.levelId === levelId && (!subjectId || e.subjectId === subjectId));
+export const chaptersFor = (levelId: string, subjectId: SubjectId, opts?: ProgrammeOptions) => levelChapters(levelId, subjectId, opts);
+/** Examens du niveau ou de la filière ; une filière reprend ceux des matières communes. */
+export const examsFor = (levelId: string, subjectId?: SubjectId) => {
+  const level = getLevel(levelId);
+  return EXAMS.filter((e) => (!subjectId || e.subjectId === subjectId) && level.subjects.includes(e.subjectId)
+    && (e.levelId === levelId || (level.from?.[e.subjectId] === e.levelId && !(e.tracks && !e.tracks.includes(levelId)))));
+};
 
 // ───────────── Recherche ─────────────
 
@@ -47,6 +50,8 @@ function buildIndex(): SearchItem[] {
     for (const subjectId of Object.keys(PROGRAMME[level.id] ?? {}) as SubjectId[]) {
       for (const topic of PROGRAMME[level.id][subjectId] ?? []) {
         const ch = topic.chapterId ? getChapter(topic.chapterId) : undefined;
+        // Une leçon commune à plusieurs filières n'apparaît qu'une fois, à son niveau d'origine
+        if (ch && ch.levelId !== level.id) continue;
         if (ch) linked.add(ch.id);
         const extra = ch
           ? [...ch.objectives, ...ch.lesson.map((b) => ('text' in b ? b.text : b.items.join(' ')))].join(' ')
@@ -98,7 +103,7 @@ export function search(f: SearchFilters): SearchItem[] {
   const terms = normalize(f.query).split(' ').filter(Boolean);
   const levelOrder = new Map(LEVELS.map((l, i) => [l.id, i]));
   return SEARCH_INDEX.filter((it) => {
-    if (f.levelId && it.levelId !== f.levelId) return false;
+    if (f.levelId && it.levelId !== f.levelId && !(getLevel(f.levelId).from?.[it.subjectId] === it.levelId)) return false;
     if (f.cycle && getLevel(it.levelId).cycle !== f.cycle) return false;
     if (f.subjectId && it.subjectId !== f.subjectId) return false;
     if (f.kind === 'disponible' && !it.available) return false;

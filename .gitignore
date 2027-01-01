@@ -42,3 +42,5 @@ yarn-error.*
 /android
 # brouillons de rédaction (ajoutés explicitement une fois validés)
 src/data/content/gen-o-*.ts
+src/data/content/gen-d-*.ts
+src/data/content/gen-x-*.ts

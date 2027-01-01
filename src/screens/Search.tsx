@@ -3,6 +3,7 @@ import { Text, TextInput, View } from 'react-native';
 import { search, type SearchFilters } from '../data';
 import { getLevel, LEVELS, SUBJECTS } from '../data/curriculum';
 import type { SubjectId } from '../data/types';
+import { PROGRAMME } from '../data/programme';
 import { useI18n } from '../i18n';
 import { useApp } from '../store/AppContext';
 import { Badge, Card, Chip, Muted, Row, Screen, styles as kit } from '../ui/kit';
@@ -25,7 +26,7 @@ export function Search() {
   const set = (p: Partial<SearchFilters>) => setF((x) => ({ ...x, ...p }));
   const results = useMemo(() => search(f), [f]);
   const levels = LEVELS.filter((l) => !f.cycle || l.cycle === f.cycle);
-  const subjects = Array.from(new Set((f.levelId ? [getLevel(f.levelId)] : levels).flatMap((l) => l.subjects))) as SubjectId[];
+  const subjects = Array.from(new Set((f.levelId ? [getLevel(f.levelId)] : levels).flatMap((l) => Object.keys(PROGRAMME[l.id] ?? {})))) as SubjectId[];
   const shown = results.slice(0, 80);
 
   return (
@@ -50,7 +51,7 @@ export function Search() {
       <Row style={{ marginBottom: 10 }}>
         <Chip label={t('Tous')} active={!f.levelId} onPress={() => set({ levelId: undefined })} />
         {levels.map((l) => (
-          <Chip key={l.id} label={child?.levelId === l.id ? `${l.id} ★` : l.id} active={f.levelId === l.id} onPress={() => set({ levelId: l.id, subjectId: undefined })} />
+          <Chip key={l.id} label={`${l.base ?? l.id}${l.cycle === 'lycee' ? ` · ${l.short}` : ''}${child?.levelId === l.id ? ' ★' : ''}`} active={f.levelId === l.id} onPress={() => set({ levelId: l.id, subjectId: undefined })} />
         ))}
       </Row>
       <Muted style={{ marginBottom: 6 }}>{t('Matière')}</Muted>

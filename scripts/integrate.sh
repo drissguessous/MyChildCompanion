@@ -1,23 +1,23 @@
 #!/usr/bin/env bash
-# Usage : scripts/integrate.sh groupe1 groupe2 … — valide, raccorde, teste, commite et pousse.
-set -e
+# Usage : scripts/integrate.sh lot1 lot2 … — valide, raccorde, teste, commite et pousse. NOPUSH=1 pour ne pas pousser.
 cd "$(dirname "$0")/.."
 ok=()
 for g in "$@"; do
-  if npx tsx scripts/validate-chapters.mts "src/data/content/gen-$g.ts" scripts/content-manifest-official.json "$g" >/tmp/claude-0/val-$g.txt 2>&1; then ok+=("$g"); else echo "✗ $g"; tail -3 /tmp/claude-0/val-$g.txt; fi
+  f="src/data/content/gen-$g.ts"
+  if [[ $g == x-* ]]; then cmd=(npx tsx scripts/validate-exams.mts "$f"); elif [[ $g == d-* ]]; then cmd=(npx tsx scripts/validate-chapters.mts "$f" scripts/content-manifest-detail.json "$g"); else cmd=(npx tsx scripts/validate-chapters.mts "$f" scripts/content-manifest-official.json "$g"); fi
+  if r=$("${cmd[@]}" 2>&1); then ok+=("$g"); else echo "✗ $g : $(echo "$r" | tail -4 | tr '\n' ' ' | cut -c1-400)"; fi
 done
 [ ${#ok[@]} -eq 0 ] && exit 1
+cp scripts/content-done.json /tmp/content-done.bak
 node -e "const f='scripts/content-done.json',fs=require('fs');const d=new Set(JSON.parse(fs.readFileSync(f)));process.argv.slice(1).forEach(g=>d.add(g));fs.writeFileSync(f,JSON.stringify([...d],null,1))" "${ok[@]}"
-node scripts/wire-generated.mjs
-# erreurs de types hors brouillons en cours de rédaction
-errs=$(npx tsc --noEmit 2>&1 | grep "error TS" | grep -v "src/data/content/gen-" || true)
-for g in "${ok[@]}"; do errs+=$(npx tsc --noEmit 2>&1 | grep "gen-$g.ts" || true); done
-[ -n "$errs" ] && { echo "$errs"; exit 1; }
-(npm run -s check:tone && npm run -s check:i18n && npm run -s check:content) 2>&1 | grep -E "✓|✗|Arabe"
-git add -f scripts src/data/chapters.ts src/data/content/links.ts $(printf "src/data/content/gen-%s.ts " "${ok[@]}")
-git commit -q -m "Contenu officiel : ${ok[*]}
-
-Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
-Claude-Session: https://claude.ai/code/session_01NNmXD8RXdxjkkPUGWunqpd"
-git push -q 2>&1 | grep -vi "moved\|location" | tail -1 || true
+node scripts/wire-generated.mjs || exit 1
+all=$(npx tsc --noEmit 2>&1 | grep "error TS")
+errs=$(echo "$all" | grep -v "src/data/content/gen-"; for g in "${ok[@]}"; do echo "$all" | grep "gen-$g.ts"; done)
+if [ -n "$(echo "$errs" | tr -d '[:space:]')" ]; then echo "$errs" | head; cp /tmp/content-done.bak scripts/content-done.json; node scripts/wire-generated.mjs; exit 1; fi
+r=$( (npm run -s check:tone && npm run -s check:i18n && npm run -s check:content) 2>&1) || { echo "$r" | tail -8; cp /tmp/content-done.bak scripts/content-done.json; node scripts/wire-generated.mjs; exit 1; }
+echo "$r" | grep "Contenu"
+git add scripts src/data/chapters.ts src/data/exams-generated.ts src/data/programme/index.ts
+git add -f $(printf "src/data/content/gen-%s.ts " "${ok[@]}")
+git commit -q -m "Contenu : ${ok[*]}"
+[ -z "$NOPUSH" ] && { git pull -q --rebase && git push -q 2>&1 | grep -i "error\|reject"; }
 echo "✓ intégré : ${ok[*]}"

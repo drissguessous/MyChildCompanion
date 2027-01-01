@@ -1,8 +1,9 @@
+import { GENERATED_EXAMS } from './exams-generated';
 import type { Exam } from './types';
 
 const CALME = 'Lis chaque question jusqu’au bout. Commence par ce que tu sais faire. Tu as le droit de revenir en arrière.';
 
-export const EXAMS: Exam[] = [
+const BASE_EXAMS: Exam[] = [
   {
     id: 'EX-1AP-math', levelId: '1AP', subjectId: 'math', title: 'Contrôle — nombres jusqu’à 20', lang: 'fr', durationMin: 20, kind: 'controle', instructions: CALME,
     sections: [
@@ -221,3 +222,5 @@ export const EXAMS: Exam[] = [
     ],
   },
 ];
+
+export const EXAMS: Exam[] = [...BASE_EXAMS, ...GENERATED_EXAMS];

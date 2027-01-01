@@ -2,7 +2,9 @@ import React, { useEffect, useRef, useState } from 'react';
 import { Animated, Easing, Platform, Pressable, Text, View } from 'react-native';
 import * as coach from '../coach/coach';
 import { MOODS, type MoodId } from '../coach/messages';
-import { CHAPTERS, chaptersFor } from '../data';
+import { chaptersFor, levelChapters } from '../data';
+import { topicsFor } from '../data/programme';
+import { optionsOf } from '../lib/options';
 import { getLevel, LEVELS, SUBJECTS } from '../data/curriculum';
 import { useI18n } from '../i18n';
 import { skillsFor } from '../lib/generators';
@@ -70,7 +72,7 @@ export function taskRoute(task: PlanTask, child: Child): Route {
     case 'exercice': return { name: 'Quiz', mode: 'exercice', refId: task.ref };
     case 'examen': return { name: 'Quiz', mode: 'examen', refId: task.ref };
     case 'entrainement': return { name: 'Quiz', mode: 'entrainement', refId: practiceRef(task.ref, child.levelId) };
-    case 'bilan': return { name: 'Quiz', mode: 'bilan', refId: bilanRef(child.levelId) };
+    case 'bilan': return { name: 'Quiz', mode: 'bilan', refId: bilanRef(child.levelId, undefined, optionsOf(child)) };
   }
 }
 
@@ -89,12 +91,13 @@ export function missionFor(state: AppState, child: Child): { tasks: PlanTask[]; 
   const read = new Set(state.readLessons[child.id] ?? []);
   const tasks: PlanTask[] = [];
   if (!mine.some((a) => a.kind === 'bilan')) tasks.push({ id: 'm-bilan', kind: 'bilan', ref: 'bilan', title: 'Bilan de positionnement' });
-  const unread = CHAPTERS.find((c) => c.levelId === child.levelId && !read.has(c.id));
+  const courses = levelChapters(child.levelId, undefined, optionsOf(child));
+  const unread = courses.find((c) => !read.has(c.id));
   if (unread) tasks.push({ id: `m-l-${unread.id}`, kind: 'lesson', ref: unread.id, title: unread.title });
   const skills = skillsFor(child.levelId, LEVELS.map((l) => l.id));
   const skill = [...skills.current, ...skills.review][new Date().getDate() % Math.max(1, skills.current.length + skills.review.length)];
   if (skill) tasks.push({ id: `m-s-${skill.id}`, kind: 'entrainement', ref: skill.id, title: skill.title });
-  const ch = CHAPTERS.find((c) => c.levelId === child.levelId && read.has(c.id) && !doneToday.has(`exercice:${c.id}`));
+  const ch = courses.find((c) => read.has(c.id) && !doneToday.has(`exercice:${c.id}`));
   if (tasks.length < 3 && ch) tasks.push({ id: `m-e-${ch.id}`, kind: 'exercice', ref: ch.id, title: ch.title });
   const done = new Set(tasks.filter((tk) =>
     tk.kind === 'lesson' ? read.has(tk.ref) && false : doneToday.has(`${tk.kind}:${tk.ref}`) || (tk.kind === 'bilan' && mine.some((a) => a.kind === 'bilan')),
@@ -189,9 +192,9 @@ export function Home() {
       <H style={{ fontSize: 18, marginTop: 4 }}>{t('Mes matières')}</H>
       <Muted style={{ marginBottom: 8 }}>{levelName(level)}</Muted>
       <Row gap={12} style={{ marginBottom: 16 }}>
-        {level.subjects.map((sid) => {
+        {level.subjects.filter((sid) => topicsFor(level.id, sid, optionsOf(child)).length > 0).map((sid) => {
           const s = SUBJECTS[sid];
-          const n = chaptersFor(level.id, sid).length;
+          const n = chaptersFor(level.id, sid, optionsOf(child)).length;
           return (
             <Pressable
               key={sid}
