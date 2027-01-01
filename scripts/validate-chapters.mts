@@ -29,7 +29,8 @@ function checkDetail(c: Chapter, where: string) {
   if (qcm.length > 3 && new Set(qcm.map((q) => (q as { answer: number }).answer)).size < 2) fail(`${where}: la bonne réponse des QCM est toujours à la même place`);
   const e = expected?.find((x) => x.id === c.id) as { lang?: string } | undefined;
   if (e?.lang && e.lang !== 'zgh' && e.lang !== c.lang) fail(`${where}: langue attendue ${e.lang}`);
-  if (/<[a-z]+>|\*\*|(?<![A-Z0-9])\$(?![A-Z]{1,2}\$?\d|\d)[^$]+\$|\\frac/.test(text)) fail(`${where}: balises ou LaTeX interdits dans le texte`);
+  const noRef = text.replace(/\$?\b[A-Z]{1,2}\$?\d+/g, '').replace(/[«"( ]\$[»"). ,]/g, ' '); // $B$7 est une référence de tableur, pas du LaTeX
+  if (/<[a-z]+>|\*\*|\$[^$]+\$|\\frac/.test(noRef)) fail(`${where}: balises ou LaTeX interdits dans le texte`);
 }
 const ids = new Set<string>();
 for (const c of chapters) {
