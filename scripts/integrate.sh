@@ -11,13 +11,14 @@ done
 cp scripts/content-done.json /tmp/content-done.bak
 node -e "const f='scripts/content-done.json',fs=require('fs');const d=new Set(JSON.parse(fs.readFileSync(f)));process.argv.slice(1).forEach(g=>d.add(g));fs.writeFileSync(f,JSON.stringify([...d],null,1))" "${ok[@]}"
 node scripts/wire-generated.mjs || exit 1
+npx tsx scripts/build-packs.mts || exit 1
 all=$(npx tsc --noEmit 2>&1 | grep "error TS")
 errs=$(echo "$all" | grep -v "src/data/content/gen-"; for g in "${ok[@]}"; do echo "$all" | grep "gen-$g.ts"; done)
-if [ -n "$(echo "$errs" | tr -d '[:space:]')" ]; then echo "$errs" | head; cp /tmp/content-done.bak scripts/content-done.json; node scripts/wire-generated.mjs; exit 1; fi
-r=$( (npm run -s check:tone && npm run -s check:i18n && npm run -s check:content) 2>&1) || { echo "$r" | tail -8; cp /tmp/content-done.bak scripts/content-done.json; node scripts/wire-generated.mjs; exit 1; }
+if [ -n "$(echo "$errs" | tr -d '[:space:]')" ]; then echo "$errs" | head; cp /tmp/content-done.bak scripts/content-done.json; node scripts/wire-generated.mjs; npx tsx scripts/build-packs.mts; exit 1; fi
+r=$( (npm run -s check:tone && npm run -s check:i18n && npm run -s check:content) 2>&1) || { echo "$r" | tail -8; cp /tmp/content-done.bak scripts/content-done.json; node scripts/wire-generated.mjs; npx tsx scripts/build-packs.mts; exit 1; }
 echo "$r" | grep "Contenu"
 git add -u src/data/content
-git add scripts src/data/chapters.ts src/data/exams-generated.ts src/data/programme
+git add scripts src/data/content/all.ts src/data/programme
 git add -f $(printf "src/data/content/gen-%s.ts " "${ok[@]}")
 git commit -q -m "Contenu : ${ok[*]}"
 [ -z "$NOPUSH" ] && { git pull -q --rebase && git push -q 2>&1 | grep -i "error\|reject"; }

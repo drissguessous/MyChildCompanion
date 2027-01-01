@@ -1,12 +1,14 @@
 // Vérifie la cohérence du contenu et la logique (correction, générateurs, plan, démo).
 // Exécuté avec tsx : npx tsx scripts/check-content.mjs
-import { hintFor, SKILL_HINTS, wordsToNumber, matchChoice, matchTrueFalse, CHAPTERS, EXAMS_LIST, PROGRAMME, SKILLS, generate, gradeAll, buildDemoState, resolveActivity, buildPlan, masteryFromBilan, bilanRef, plannedReminders, translate } from './check-entry.ts';
+import { ALL_PACKS, loadPacks, hintFor, SKILL_HINTS, wordsToNumber, matchChoice, matchTrueFalse, CHAPTERS, EXAMS_LIST, PROGRAMME, SKILLS, generate, gradeAll, buildDemoState, resolveActivity, buildPlan, masteryFromBilan, bilanRef, plannedReminders, translate } from './check-entry.ts';
 
+await loadPacks(ALL_PACKS);
 let errors = 0;
 const fail = (m) => { console.error('✗ ' + m); errors++; };
 const right = (q) => q.type === 'qcm' || q.type === 'tf' ? q.answer : q.type === 'number' ? String(q.answer).replace('.', ',') : q.type === 'text' ? q.accept[0] : 'x';
 
 const ids = new Set();
+for (const c of CHAPTERS) if (!c.lesson.length || !c.exercises.length || c.exercises.length !== c.count) fail(`${c.id}: contenu non chargé`);
 for (const c of CHAPTERS) {
   if (ids.has(c.id)) fail(`chapitre en double ${c.id}`); ids.add(c.id);
   const qids = new Set();

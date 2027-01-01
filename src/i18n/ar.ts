@@ -299,6 +299,8 @@ export const AR: Record<string, string> = {
   'Respirer d’abord': 'التنفس أولا',
   'Respirer ensemble': 'لنتنفس معا',
   'Retour': 'رجوع',
+  'Réessayer': 'إعادة المحاولة',
+  'Ce contenu n’a pas pu être chargé. Vérifie la connexion Internet puis réessaie.': 'تعذر تحميل هذا المحتوى. تحقق من الاتصال بالإنترنت ثم أعد المحاولة.',
   'Réessayer les questions à revoir': 'إعادة الأسئلة التي تحتاج مراجعة',
   'Réglages': 'الإعدادات',
   'Régulier': 'مواظب',

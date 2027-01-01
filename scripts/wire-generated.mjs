@@ -13,28 +13,24 @@ const exp = (f, type) => {
 // Cours : les lots détaillés (d-…) passent en dernier et remplacent l'ancienne version de même identifiant.
 const files = pick(/^gen-(?!x-).*\.ts$/);
 const lots = [...files.filter((f) => !f.startsWith('gen-d-')), ...files.filter((f) => f.startsWith('gen-d-'))].map((f) => exp(f, 'Chapter'));
-writeFileSync(join(root, 'src/data/chapters.ts'), `/** Généré par scripts/wire-generated.mjs : ne pas modifier à la main. */
-import { COLLEGE_CHAPTERS } from './content/college';
-import { EXTRA_CHAPTERS } from './content/extra';
-${lots.map(([f, e]) => `import { ${e} } from './content/${f}';`).join('\n')}
-import { LYCEE_CHAPTERS } from './content/lycee';
-import { PRIMAIRE_CHAPTERS } from './content/primaire';
-import type { Chapter } from './types';
+const exams = pick(/^gen-x-.*\.ts$/).map((f) => exp(f, 'Exam'));
+// Contenu complet : sert seulement à fabriquer les paquets (scripts/build-packs.mts) et aux contrôles, jamais à l'application.
+writeFileSync(join(dir, 'all.ts'), `/** Généré par scripts/wire-generated.mjs : ne pas modifier à la main. */
+import { BASE_EXAMS } from './base-exams';
+import { COLLEGE_CHAPTERS } from './college';
+import { EXTRA_CHAPTERS } from './extra';
+${[...lots, ...exams].map(([f, e]) => `import { ${e} } from './${f}';`).join('\n')}
+import { LYCEE_CHAPTERS } from './lycee';
+import { PRIMAIRE_CHAPTERS } from './primaire';
+import type { Chapter, Exam } from '../types';
 
 const REMOVED = new Set<string>(${JSON.stringify(JSON.parse(readFileSync(join(root, 'scripts/content-removed.json'), 'utf8')))});
 const BY_ID = new Map<string, Chapter>();
 for (const lot of [PRIMAIRE_CHAPTERS, COLLEGE_CHAPTERS, LYCEE_CHAPTERS, EXTRA_CHAPTERS${lots.map(([, e]) => `, ${e}`).join('')}])
   for (const c of lot) if (!REMOVED.has(c.id)) BY_ID.set(c.id, c);
 
-export const CHAPTERS: Chapter[] = [...BY_ID.values()];
-export const getChapter = (id: string): Chapter | undefined => BY_ID.get(id);
-`);
-const exams = pick(/^gen-x-.*\.ts$/).map((f) => exp(f, 'Exam'));
-writeFileSync(join(root, 'src/data/exams-generated.ts'), `/** Généré par scripts/wire-generated.mjs : ne pas modifier à la main. */
-${exams.map(([f, e]) => `import { ${e} } from './content/${f}';`).join('\n')}
-import type { Exam } from './types';
-
-export const GENERATED_EXAMS: Exam[] = [${exams.map(([, e]) => `...${e}`).join(', ')}];
+export const ALL_CHAPTERS: Chapter[] = [...BY_ID.values()];
+export const ALL_EXAMS: Exam[] = [...BASE_EXAMS${exams.map(([, e]) => `, ...${e}`).join('')}];
 `);
 const pdir = join(root, 'src/data/programme');
 const progs = readdirSync(pdir).filter((f) => f.endsWith('.json') && f !== 'ready.json')

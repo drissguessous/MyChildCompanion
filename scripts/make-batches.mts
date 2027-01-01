@@ -5,7 +5,8 @@
  */
 import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
-import { CHAPTERS, getChapter } from '../src/data/chapters.ts';
+import { ALL_CHAPTERS as CHAPTERS } from '../src/data/content/all.ts';
+const getChapter = (id: string) => CHAPTERS.find((c) => c.id === id);
 import { ALL_LEVEL_IDS, getLevel, SUBJECTS } from '../src/data/curriculum.ts';
 
 const [out, lvlArg, subArg, ar] = process.argv.slice(2);

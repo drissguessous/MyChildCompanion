@@ -89,6 +89,10 @@ export interface Chapter {
   objectives: string[];
   lesson: Block[];
   exercises: Question[];
+  /** Nombre d'exercices, connu avant le chargement du contenu. */
+  count?: number;
+  /** Au moins un exercice corrigé automatiquement. */
+  auto?: boolean;
 }
 
 export interface ExamSection {
@@ -108,4 +112,5 @@ export interface Exam {
   /** Si présent : seules filières concernées par ce sujet. */
   tracks?: string[];
   sections: ExamSection[];
+  count?: number;
 }

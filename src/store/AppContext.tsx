@@ -1,6 +1,7 @@
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import React, { createContext, useCallback, useContext, useEffect, useMemo, useRef, useState } from 'react';
-import { buildDemoState } from '../data/simulation';
+import { loadPacks } from '../data/chapters';
+import { buildDemoState, demoPacks } from '../data/simulation';
 import { hashSecret, newRecoveryCode, normalizeRecovery, randomHex } from '../lib/security';
 import type { Lang } from '../coach/messages';
 import { completeInPlan, type Plan, type TaskKind } from '../lib/plan';
@@ -115,6 +116,7 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
 
   const loadDemo = useCallback(async () => {
     // Pas de mot de passe imposé : le parent crée le sien au premier accès à l'espace parent.
+    await loadPacks(demoPacks());
     setState((prev) => ({ ...buildDemoState(undefined), lang: prev.lang }));
     setUnlockedUntil(0);
   }, []);

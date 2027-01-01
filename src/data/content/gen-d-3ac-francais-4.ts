@@ -22,7 +22,7 @@ export const GEN_D_3AC_FRANCAIS_4: Chapter[] = [
       { type: 'p', text: 'Après « de peur que » et « de crainte que », on ajoute souvent, dans la langue soignée, un petit « ne » qui n’est pas une négation : « Elle cache la lettre de peur que son frère ne la lise » veut dire qu’elle ne souhaite pas qu’il la lise.' },
       { type: 'h', text: '4. Le but avec un nom' },
       { type: 'p', text: 'On peut aussi utiliser un groupe nominal : « pour », « en vue de ». Exemples : « Ils s’entraînent en vue du tournoi. », « Elle travaille pour la réussite de ses enfants. »' },
-      { type: 'h', text: '5. La méthode en trois questions' },
+      { type: 'h', text: '5. La méthode en trois étapes' },
       { type: 'list', items: ['Étape 1 : je repère les deux actions.', 'Étape 2 : je cherche qui fait chaque action.', 'Étape 3 : même personne → pour, afin de + infinitif ; personnes différentes → pour que, afin que + subjonctif.'] },
       { type: 'example', text: 'Exemple 1 (facile). Relier : « Karim se lève tôt. Il veut arriver à l’heure. » Les deux actions ont le même sujet, Karim. On emploie l’infinitif : « Karim se lève tôt afin d’arriver à l’heure. »' },
       { type: 'example', text: 'Exemple 2 (moyen). Relier : « La mère donne de l’argent à Karim. Elle veut que Karim achète du pain. » Qui donne ? La mère. Qui achète ? Karim. Les sujets sont différents : « La mère donne de l’argent à Karim pour qu’il achète du pain. »' },

@@ -1,6 +1,5 @@
 // Point d'entrée Node (sans React Native) pour les vérifications.
-export { CHAPTERS } from '../src/data';
-export { EXAMS as EXAMS_LIST } from '../src/data/exams';
+export { ALL_PACKS, CHAPTERS, EXAMS as EXAMS_LIST, loadPacks } from '../src/data/chapters';
 export { PROGRAMME } from '../src/data/programme';
 export { SKILLS, generate } from '../src/lib/generators';
 export { gradeAll } from '../src/lib/grading';

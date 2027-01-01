@@ -3,11 +3,11 @@
  * (notes, humeurs, étoiles), pour les démos et les tests du front-end.
  */
 import { getLevel } from './curriculum';
-import { EXAMS } from './exams';
+import { EXAMS, packOf } from './chapters';
 import { levelChapters } from './index';
 import type { Question } from './types';
 import { gradeAll, toScale, type Answers } from '../lib/grading';
-import { bilanRef, resolveActivity } from '../lib/activities';
+import { bilanRef, packsForActivity, resolveActivity } from '../lib/activities';
 import { buildPlan, masteryFromBilan, type Plan } from '../lib/plan';
 import type { AppState, Attempt, Child, MoodEntry } from '../store/types';
 
@@ -70,6 +70,11 @@ function makeAttempt(
 
 /** Une quinzaine de cours répartis sur toutes les matières : assez pour la démo, sans alourdir le stockage. */
 const demoSample = <T,>(all: T[], n = 15) => all.filter((_, i) => i % Math.max(1, Math.floor(all.length / n)) === 0).slice(0, n);
+
+/** Paquets de contenu à charger avant `buildDemoState`. */
+export const demoPacks = () => [...new Set(Object.entries({ '4AP': 11, '2AC': 23, '2BAC': 37 }).flatMap(([lvl, seed]) => [
+  ...[...demoSample(levelChapters(lvl)), ...EXAMS.filter((e) => e.levelId === lvl)].map(packOf), ...packsForActivity('bilan', bilanRef(lvl, seed * 7)),
+]))];
 
 export function buildDemoState(parent: AppState['parent']): AppState {
   const now = new Date().toISOString();

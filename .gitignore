@@ -44,3 +44,5 @@ yarn-error.*
 src/data/content/gen-o-*.ts
 src/data/content/gen-d-*.ts
 src/data/content/gen-x-*.ts
+# paquets de contenu, fabriqués par scripts/build-packs.mts
+src/data/packs/

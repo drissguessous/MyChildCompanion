@@ -1,4 +1,5 @@
 import { NotoSansTifinagh_400Regular, useFonts } from '@expo-google-fonts/noto-sans-tifinagh';
+import { Platform } from 'react-native';
 import { StatusBar } from 'expo-status-bar';
 import React, { useEffect } from 'react';
 import { syncReminders } from './src/lib/reminders';
@@ -18,10 +19,18 @@ import { AppProvider, useApp } from './src/store/AppContext';
 import { NavProvider, useNav, type Route } from './src/ui/nav';
 import { IllustratedAvatar } from './src/ui/Illustrated';
 import { C } from './src/ui/theme';
+import { NeedContent } from './src/ui/NeedContent';
+import { levelPacks, getChapter } from './src/data';
+import { loadPacks, packOf } from './src/data/chapters';
+import { packsForActivity } from './src/lib/activities';
+import { optionsOf } from './src/lib/options';
 
 function Router() {
   const { route } = useNav();
-  const { child } = useApp();
+  const { child, state } = useApp();
+  const ofAttempt = (id?: string) => { const a = state.attempts.find((x) => x.id === id); return a ? packsForActivity(a.kind, a.refId) : []; };
+  // un bilan ou un examen commencé peut porter sur d'autres cours que celui qui s'ouvre
+  const ofDrafts = (mode: string) => Object.entries((child && state.drafts?.[child.id]) ?? {}).flatMap(([k, d]) => (mode === 'bilan' && k.startsWith('bilan:') ? packsForActivity('bilan', d.refId) : []));
   const needsChild = ['Home', 'Subject', 'Lesson', 'Quiz', 'Result', 'Exams', 'Search', 'Personalize', 'Breathing', 'Practice', 'Plan', 'Badges', 'Family'];
   if (needsChild.includes(route.name) && !child) return <Profiles />;
   switch (route.name) {
@@ -32,10 +41,17 @@ function Router() {
     case 'Personalize': return <Personalize />;
     case 'Home': return <Home />;
     case 'Subject': return <SubjectScreen subjectId={route.subjectId} />;
-    case 'Lesson': return <Lesson key={route.chapterId} chapterId={route.chapterId} />;
-    case 'Quiz': return <Quiz key={`${route.mode}-${route.refId}`} mode={route.mode} refId={route.refId} resume={route.resume} />;
-    case 'Result': return <Result attemptId={route.attemptId} />;
-    case 'Correction': return <Correction attemptId={route.attemptId} />;
+    case 'Lesson': {
+      const ch = getChapter(route.chapterId);
+      return <NeedContent packs={ch ? [packOf(ch)] : []}><Lesson key={route.chapterId} chapterId={route.chapterId} /></NeedContent>;
+    }
+    case 'Quiz': return (
+      <NeedContent packs={[...packsForActivity(route.mode, route.refId), ...ofDrafts(route.mode)]}>
+        <Quiz key={`${route.mode}-${route.refId}`} mode={route.mode} refId={route.refId} resume={route.resume} />
+      </NeedContent>
+    );
+    case 'Result': return <NeedContent packs={ofAttempt(route.attemptId)}><Result attemptId={route.attemptId} /></NeedContent>;
+    case 'Correction': return <NeedContent packs={ofAttempt(route.attemptId)}><Correction attemptId={route.attemptId} /></NeedContent>;
     case 'Exams': return <Exams />;
     case 'Search': return <Search />;
     case 'Grades': return <Grades childId={route.childId} />;
@@ -45,7 +61,7 @@ function Router() {
     case 'ParentSettings': return <ParentSettings />;
     case 'About': return <About />;
     case 'Practice': return <Practice />;
-    case 'Plan': return <PlanScreen fromAttempt={route.fromAttempt} />;
+    case 'Plan': return <NeedContent packs={ofAttempt(route.fromAttempt)}><PlanScreen fromAttempt={route.fromAttempt} /></NeedContent>;
     case 'Badges': return <Badges />;
     case 'Family': return <Family />;
   }
@@ -60,6 +76,19 @@ function ReminderSync() {
     const id = setTimeout(() => { syncReminders(state).catch(() => undefined); }, 800);
     return () => clearTimeout(id);
   }, [ready, key]); // eslint-disable-line react-hooks/exhaustive-deps
+  return null;
+}
+
+/** Sur le web, récupère en arrière-plan les cours du niveau de l'enfant pour qu'ils restent disponibles hors connexion. */
+function ContentPrefetch() {
+  const { child } = useApp();
+  const packs = child ? levelPacks(child.levelId, optionsOf(child)).join('|') : '';
+  useEffect(() => {
+    if (Platform.OS !== 'web' || !packs) return;
+    let on = true;
+    const id = setTimeout(async () => { for (const k of packs.split('|')) { if (!on) return; await loadPacks([k]).catch(() => undefined); } }, 3000);
+    return () => { on = false; clearTimeout(id); };
+  }, [packs]);
   return null;
 }
 
@@ -97,6 +126,7 @@ export default function App() {
         <StatusBar style="dark" />
         <ReminderSync />
         <VoiceSync />
+          <ContentPrefetch />
         <Root />
       </AppProvider>
     </SafeAreaProvider>

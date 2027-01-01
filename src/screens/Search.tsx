@@ -1,6 +1,7 @@
-import React, { useMemo, useState } from 'react';
+import React, { useEffect, useMemo, useState } from 'react';
 import { Text, TextInput, View } from 'react-native';
-import { search, type SearchFilters } from '../data';
+import { levelPacks, search, type SearchFilters } from '../data';
+import { loadPacks } from '../data/chapters';
 import { getLevel, LEVELS, SUBJECTS } from '../data/curriculum';
 import type { SubjectId } from '../data/types';
 import { PROGRAMME } from '../data/programme';
@@ -24,7 +25,11 @@ export function Search() {
   const { t, subject, cycle } = useI18n();
   const [f, setF] = useState<SearchFilters>({ query: '', levelId: child?.levelId });
   const set = (p: Partial<SearchFilters>) => setF((x) => ({ ...x, ...p }));
-  const results = useMemo(() => search(f), [f]);
+  const [texts, setTexts] = useState(0);
+  // Cherche aussi dans le texte des cours du niveau choisi, dès qu'il est chargé
+  const deep = f.query.trim().length > 2 ? f.levelId : undefined;
+  useEffect(() => { if (deep) loadPacks(levelPacks(deep)).then(() => setTexts((n) => n + 1), () => undefined); }, [deep]);
+  const results = useMemo(() => search(f), [f, texts]); // eslint-disable-line react-hooks/exhaustive-deps
   const levels = LEVELS.filter((l) => !f.cycle || l.cycle === f.cycle);
   const subjects = Array.from(new Set((f.levelId ? [getLevel(f.levelId)] : levels).flatMap((l) => Object.keys(PROGRAMME[l.id] ?? {})))) as SubjectId[];
   const shown = results.slice(0, 80);
