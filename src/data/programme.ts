@@ -89,4 +89,8 @@ export const hasArabicSciences = (levelId: string) => {
 type Programme = Record<string, Partial<Record<SubjectId, Topic[]>>>;
 export const PROGRAMME: Programme = Object.fromEntries(LEVELS.map((l) => [l.id, Object.fromEntries(l.subjects.map((s) => [s, topicsFor(l.id, s)]).filter(([, t]) => t.length))]));
 
-export const confidenceOf = (levelId: string, subjectId: SubjectId) => RAW[levelId]?.[subjectId]?.conf;
+/** Programme établi sur peu de sources concordantes : à signaler à l'élève. */
+export function isIndicative(levelId: string, sub: SubjectId, pioneer?: boolean): boolean {
+  const source = LEVELS.find((l) => l.id === levelId)?.from?.[sub] ?? levelId;
+  return ((pioneer && RAW[source + PIONEER]?.[sub]) || RAW[source]?.[sub])?.conf === 'low';
+}

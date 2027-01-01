@@ -357,6 +357,7 @@ export const AR: Record<string, string> = {
   '{n} élève(s)': '{n} تلميذ(ة)',
   '{n} élève(s) déjà inscrit(s) à ce niveau ne seront pas ajoutés.': '{n} تلميذ(ة) مسجل في هذا المستوى لن تتم إضافته.',
   'Élève': 'التلميذ',
+  'Programme indicatif : l’ordre et le détail des leçons peuvent différer de ta classe. Suis d’abord ton professeur.': 'برنامج استئناسي: قد يختلف ترتيب الدروس وتفاصيلها عن قسمك. اتبع أستاذك أولا.',
   'Réessayer': 'إعادة المحاولة',
   'Ce contenu n’a pas pu être chargé. Vérifie la connexion Internet puis réessaie.': 'تعذر تحميل هذا المحتوى. تحقق من الاتصال بالإنترنت ثم أعد المحاولة.',
   'Réessayer les questions à revoir': 'إعادة الأسئلة التي تحتاج مراجعة',

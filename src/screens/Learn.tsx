@@ -2,7 +2,7 @@ import React, { useEffect, useState } from 'react';
 import { Text, View } from 'react-native';
 import { examsFor, getChapter } from '../data';
 import { getLevel, LEVELS, SUBJECTS } from '../data/curriculum';
-import { topicsFor } from '../data/programme';
+import { isIndicative, topicsFor } from '../data/programme';
 import type { Block, SubjectId } from '../data/types';
 import { useI18n } from '../i18n';
 import { practiceRef } from '../lib/activities';
@@ -40,6 +40,7 @@ export function SubjectScreen({ subjectId }: { subjectId: SubjectId }) {
   return (
     <Screen title={`${s.icon} ${subject(subjectId)}`}>
       <Muted style={{ marginBottom: 12 }}>{levelName(level)} · {t('programme Massar')}</Muted>
+      {isIndicative(level.id, subjectId, optionsOf(child).pioneer) && <Muted style={{ marginBottom: 12 }}>ℹ️ {t('Programme indicatif : l’ordre et le détail des leçons peuvent différer de ta classe. Suis d’abord ton professeur.')}</Muted>}
       {topics.map((tp, i) => {
         const best = tp.chapterId ? bestGrade(mine, (a) => a.refId === tp.chapterId) : undefined;
         const header = tp.unit && tp.unit !== topics[i - 1]?.unit;
