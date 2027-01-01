@@ -289,7 +289,7 @@ export const GEN_D_2BACSMB_SI_4: Chapter[] = [
         'Calculer I/v, puis σmax, et comparer à Rpe ; ou chercher I/v ≥ Mf max/Rpe pour dimensionner.',
         'Calculer la flèche et la comparer à la limite.',
       ] },
-      { type: 'example', text: 'Exemple 3. Un axe cylindrique encastré reçoit F = 800 N à 150 mm de l’encastrement. Rpe = 100 MPa.\nMf max = 800 × 150 = 120 000 N·mm.\nπ·d³/32 ≥ 120 000/100 = 1200 mm³, donc d ≥ ∛(32 × 1200/π) ≈ 23,0 mm.\nLa valeur exacte est 23,04 mm : on choisit 25 mm.\nVérification : σmax = 32 × 120 000/(π × 25³) ≈ 78,2 MPa.\nFlèche : I = π × 25⁴/64 ≈ 19 175 mm⁴ ; f = 800 × 150³/(3 × 210 000 × 19 175) ≈ 0,22 mm.' },
+      { type: 'example', text: 'Exemple 3. Un axe cylindrique encastré reçoit F = 800 N à 150 mm de l’encastrement. Rpe = 100 MPa.\nMf max = 800 × 150 = 120 000 N·mm.\nπ·d³/32 ≥ 120 000/100 = 1200 mm³, donc d ≥ ∛(32 × 1200/π) ≈ 23,04 mm.\nUn axe de 23 mm serait donc juste trop petit : on choisit 25 mm.\nVérification : σmax = 32 × 120 000/(π × 25³) ≈ 78,2 MPa.\nFlèche : I = π × 25⁴/64 ≈ 19 175 mm⁴ ; f = 800 × 150³/(3 × 210 000 × 19 175) ≈ 0,22 mm.' },
       { type: 'example', text: 'Exemple 4. Une poutre en acier de portée 3 m porte q = 2 N/mm, poids propre compris. On impose Rpe = 120 MPa et f ≤ L/300 = 10 mm.\nMf max = 2 × 3000²/8 = 2 250 000 N·mm ; il faut I/v ≥ 18 750 mm³.\nIPE 80 (I = 801 000 mm⁴, I/v = 20 000 mm³) : σmax = 112,5 MPa, résistance correcte ; mais f ≈ 12,5 mm, trop grande.\nIPE 100 (I = 1 710 000 mm⁴, I/v = 34 200 mm³) : σmax ≈ 65,8 MPa et f ≈ 5,9 mm. On retient l’IPE 100 : c’est la flèche qui a décidé.' },
       { type: 'h', text: '6. Erreurs fréquentes' },
       { type: 'list', items: [
