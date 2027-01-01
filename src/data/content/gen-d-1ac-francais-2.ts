@@ -30,7 +30,7 @@ export const GEN_D_1AC_FRANCAIS_2: Chapter[] = [
         'Un adjectif déjà terminé par -e ne change pas : un homme sage, une femme sage',
       ] },
       { type: 'p', text: 'Pour former le pluriel, on ajoute en général un -s. Un adjectif terminé par -s ou -x ne change pas au masculin pluriel : un ogre gros et peureux, des ogres gros et peureux. L’adjectif en -eau prend un -x (de beaux chevaux) et la plupart des adjectifs en -al font -aux (un palais royal, des palais royaux).' },
-      { type: 'rule', text: 'Un adjectif de couleur s’accorde : des yeux noirs. Il reste invariable s’il vient d’un nom (des yeux marron) ou s’il est formé de deux mots (des yeux bleu clair).' },
+      { type: 'rule', text: 'Un adjectif de couleur s’accorde : des yeux noirs. Il reste invariable s’il vient d’un nom (des yeux marron ; exceptions : rose, mauve, fauve, pourpre et écarlate s’accordent) ou s’il est formé de deux mots (des yeux bleu clair).' },
       { type: 'h', text: '3. Choisir l’adjectif juste' },
       { type: 'list', items: [
         'Taille et allure : immense, minuscule, trapu, svelte, voûté',

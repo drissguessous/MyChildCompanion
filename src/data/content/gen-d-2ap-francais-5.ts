@@ -38,7 +38,7 @@ export const GEN_D_2AP_FRANCAIS_5: Chapter[] = [
       { id: 'q6', type: 'qcm', prompt: 'Quelle phrase est bien écrite ?', choices: ['le chat est noir', 'Le chat noir est', 'Le chat est noir.'], answer: 2, explanation: 'Il y a une majuscule au début, les mots sont dans le bon ordre et il y a un point à la fin.' },
       { id: 'q7', type: 'text', prompt: 'Complète avec petit ou petite : « La souris est … . »', accept: ['petite'], explanation: 'On dit « la souris ». C’est un nom féminin, alors on écrit « petite » avec un e.' },
       { id: 'q8', type: 'tf', prompt: 'La phrase « Le chien est quatre pattes » est correcte.', answer: false, explanation: 'On dit « a » pour les parties du corps : Le chien a quatre pattes.' },
-      { id: 'q9', type: 'open', points: 2, prompt: 'Écris deux phrases pour décrire un animal que tu aimes.', modelAnswer: 'Le chameau est grand. Il a une bosse sur le dos.', explanation: 'Dans la première phrase, j’utilise « est ». Dans la deuxième, j’utilise « a ». Je vérifie les majuscules et les points.' },
+      { id: 'q9', type: 'open', points: 2, prompt: 'Écris deux phrases pour décrire un animal que tu aimes.', modelAnswer: 'Le dromadaire est grand. Il a une bosse sur le dos.', explanation: 'Dans la première phrase, j’utilise « est ». Dans la deuxième, j’utilise « a ». Je vérifie les majuscules et les points.' },
     ],
   },
   {

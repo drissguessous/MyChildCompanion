@@ -34,7 +34,7 @@ export const GEN_D_2BAC_FRANCAIS_2: Chapter[] = [
         "type": "list",
         "items": [
           "Un homme revenu de loin : dans sa jeunesse, il a quitté le village, voyagé, connu la misère et les ennuis. Les villageois en racontent plusieurs versions et il ne les confirme pas.",
-          "Un homme enraciné : il est revenu sur la terre de ses ancêtres, cultive ses arbres, va à la mosquée et au souk. Une échoppe à Mazagan, l’ancien nom d’El Jadida, lui assure un petit revenu.",
+          "Un homme enraciné : il est revenu sur la terre de ses ancêtres, cultive ses arbres, va à la mosquée et au souk. Une échoppe à Mazagan, l’ancien nom d’El Jadida, lui assure un revenu régulier, qui permet au couple de vivre à l’aise.",
           "Un lettré : il sait lire et écrire, rend service aux habitants et compose un long poème en tifinagh à la gloire d’un saint méconnu.",
           "Un esprit critique : il condamne les parvenus, l’étalage des richesses, la vente des objets anciens.",
           "Un homme mesuré : il refuse l’engrais chimique, mais accepte une lampe à gaz, un réchaud ou un lecteur de cassettes."
