@@ -542,7 +542,7 @@ export const GEN_D_2BAC_SVT_1: Chapter[] = [
       'Comparer les voies de régénération de l’ATP selon l’effort',
     ],
     lesson: [
-      { type: 'p', text: 'Yassine court 100 m à toute vitesse ; sa sœur Salma fait le semi-marathon. Les deux utilisent leurs muscles, qui transforment l’énergie chimique des aliments en mouvement et en chaleur. Mais leurs muscles ne renouvellent pas l’énergie de la même façon. Comment un muscle se raccourcit-il, et d’où vient l’ATP nécessaire ?' },
+      { type: 'p', text: 'Ayman court 100 m à toute vitesse ; sa sœur Zahra fait le semi-marathon. Les deux utilisent leurs muscles, qui transforment l’énergie chimique des aliments en mouvement et en chaleur. Mais leurs muscles ne renouvellent pas l’énergie de la même façon. Comment un muscle se raccourcit-il, et d’où vient l’ATP nécessaire ?' },
       { type: 'h', text: '1. Ce que montre le sarcomère' },
       { type: 'p', text: 'On compare des photographies de sarcomères au repos et contractés. La distance entre deux stries Z diminue, la bande claire I et la zone H se réduisent, mais la bande sombre A garde sa longueur. Les filaments n’ont donc pas raccourci : ils ont glissé.' },
       { type: 'rule', text: 'La contraction résulte du glissement des filaments fins d’actine entre les filaments épais de myosine, vers le centre du sarcomère. La longueur des filaments ne change pas.' },

@@ -12,7 +12,7 @@ const B = '[A-Za-zÀ-ÿ]';
 let changed = 0, skipped = 0;
 for (const f of process.argv.slice(2)) {
   const src = readFileSync(f, 'utf8');
-  const marks = [...src.matchAll(/(?<![\w])id:\s*['"]((?:EX-)?\d?[A-Z][A-Z0-9]*-([a-z]+)-[^'"]+)['"]/g)];
+  const marks = [...src.matchAll(/(?<![\w])id"?:\s*['"]((?:EX-)?\d?[A-Z][A-Z0-9]*-([a-z]+)-[^'"]+)['"]/g)];
   if (!marks.length) { console.log('repères absents', f); continue; }
   let out = src.slice(0, marks[0].index);
   marks.forEach((m, i) => {
