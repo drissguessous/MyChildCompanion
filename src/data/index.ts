@@ -36,6 +36,7 @@ export function normalize(s: string): string {
     .normalize('NFD')
     .replace(/[̀-ͯ]/g, '') // accents latins
     .replace(/[ً-ْ]/g, '') // harakat arabes
+    .replace(/[\u2066-\u2069]/g, '') // isolation des calculs
     .replace(/[’']/g, ' ')
     .replace(/\s+/g, ' ')
     .trim();

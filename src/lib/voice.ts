@@ -116,6 +116,7 @@ export function detectLang(text: string, fallback: VoiceLang = 'fr'): VoiceLang 
 
 /** Nettoie le texte pour la synthèse et rend les notations prononçables dans la langue lue. */
 export function speakable(text: string, lang: VoiceLang = 'fr'): string {
+  text = text.replace(/[\u2066-\u2069]/g, '').replace(/(\d)\u00a0(?=\d)/g, '$1');
   const W = {
     fr: { on: ' sur ', times: ' fois ', div: ' divisé par ', minus: ' moins ', sq: ' au carré', cube: ' au cube', root: ' racine de ', approx: ' environ ', deg: ' degrés', gt: ' plus grand que ', lt: ' plus petit que ', eq: ' égale ', arrow: ', puis ', pow: ' puissance ' },
     ar: { on: ' على ', times: ' ضرب ', div: ' قسمة ', minus: ' ناقص ', sq: ' مربع', cube: ' مكعب', root: ' جذر ', approx: ' تقريبا ', deg: ' درجة', gt: ' أكبر من ', lt: ' أصغر من ', eq: ' يساوي ', arrow: '، ثم ', pow: ' أس ' },
