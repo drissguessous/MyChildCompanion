@@ -58,7 +58,7 @@ export function SubjectScreen({ subjectId }: { subjectId: SubjectId }) {
           </View>
         );
       })}
-      {topics.length === 0 && <P>{t('Le programme de cette matière arrive bientôt.')}</P>}
+      {topics.length === 0 && <P>{t('Aucun cours dans cette matière pour ce niveau.')}</P>}
       {skills.length > 0 && (
         <>
           <H style={{ fontSize: 18, marginTop: 12 }}>♾️ {t('Entraînement illimité')}</H>
@@ -168,7 +168,7 @@ export function Exams() {
           </Card>
         );
       })}
-      {exams.length === 0 && <P>{t('Les examens blancs de ce niveau arrivent bientôt. En attendant, entraîne-toi avec les exercices des cours.')}</P>}
+      {exams.length === 0 && <P>{t('Pas d’examen blanc pour ce niveau. Entraîne-toi avec les exercices des cours.')}</P>}
       <Btn kind="ghost" small icon="🔎" label={t('Chercher un examen d’un autre niveau')} onPress={() => nav.push({ name: 'Search' })} />
     </Screen>
   );

@@ -35,7 +35,7 @@ export function Practice() {
       {current.map(card)}
       {review.length > 0 && <H style={{ fontSize: 18, marginTop: 8 }}>{t('Mise à niveau : les bases')}</H>}
       {review.map(card)}
-      {current.length + review.length === 0 && <P>{t('L’entraînement de ce niveau arrive bientôt.')}</P>}
+      {current.length + review.length === 0 && <P>{t('Pas d’entraînement illimité à ce niveau. Les exercices des cours sont là pour toi.')}</P>}
     </Screen>
   );
 }
@@ -175,7 +175,7 @@ export function Family() {
   const { current, review } = skillsFor(child.levelId, LEVELS.map((l) => l.id));
   const pool = [...current, ...review];
   const done = (state.familyDone[child.id] ?? []).includes(week);
-  if (!pool.length) return <Screen title={t('Défi famille')}><P>{t('Le défi famille de ce niveau arrive bientôt.')}</P></Screen>;
+  if (!pool.length) return <Screen title={t('Défi famille')}><P>{t('Le défi famille concerne les niveaux plus jeunes.')}</P></Screen>;
   const skill = pool[week % pool.length];
   const q = generate(skill.id, week * 31 + child.name.length, 1)[0];
   return (

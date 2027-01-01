@@ -213,7 +213,7 @@ export function Home() {
             >
               <Text style={{ fontSize: 28 }}>{s.icon}</Text>
               <T style={{ fontSize: 16, fontWeight: '800', color: C.ink, marginTop: 4 }}>{subject(sid)}</T>
-              <Muted>{n > 0 ? t('{n} cours prêt(s)', { n }) : t('Programme · bientôt')}</Muted>
+              <Muted>{n > 0 ? t('{n} cours prêt(s)', { n }) : t('Programme')}</Muted>
             </Pressable>
           );
         })}

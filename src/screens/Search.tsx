@@ -13,10 +13,8 @@ import { C } from '../ui/theme';
 
 const KINDS: { id: SearchFilters['kind']; label: string }[] = [
   { id: undefined, label: 'Tout' },
-  { id: 'disponible', label: 'Disponible' },
   { id: 'cours', label: 'Cours' },
   { id: 'examen', label: 'Examens' },
-  { id: 'theme', label: 'Thèmes à venir' },
 ];
 
 export function Search() {
